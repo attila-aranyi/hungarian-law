@@ -1,0 +1,41 @@
+# Checks on every push and pull request:
+#  - checks: no sorry / native_decide / axioms in any Lean file;
+#  - build: kernel-checks every theorem with `lake build`.
+name: Lean
+
+on:
+  push:
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: No sorry, native_decide or axioms
+        run: python3 -I tools/check_lean_source.py
+
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      # Installs elan and the toolchain pinned in lean-toolchain. No .lake cache: a cache
+      # hit would skip the kernel checks this job exists to run.
+      - uses: leanprover/lean-action@v1
+        with:
+          auto-config: false
+          use-github-cache: false
+      - name: Build (kernel-checks every theorem)
+        run: lake build
