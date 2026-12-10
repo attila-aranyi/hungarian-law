@@ -9,26 +9,34 @@ list of references that point at nothing.
 > contain errors. For the authoritative text, use the Magyar Közlöny and the
 > [Nemzeti Jogszabálytár](https://njt.jog.gov.hu).
 
-**Status: pilot.** The Ptk. (2013. évi V. törvény) *as promulgated* in Magyar Közlöny
-2013/31 is in: 8 könyv, 34 rész, 120 cím, 174 fejezet, 1,596 §, with their bekezdések and
-pontok. 228 internal references were extracted and the kernel proves that **all 228 resolve**
-(no dangling reference). See [Ptk. pilot](#ptk-pilot) for what that does and does not mean.
+**Status: pilot, three codes as enacted.** Each is parsed from the official Magyar Közlöny
+PDF, *as promulgated* (not the consolidated text in force today):
 
-## Ptk. pilot
+| Act | § | References checked | Dangling |
+|---|---:|---:|---:|
+| Ptk. (2013. évi V. törvény), MK 2013/31 | 1,596 | 235 internal | **0** |
+| Btk. (2012. évi C. törvény), MK 2012/92 | 465 | 717 internal | **0** |
+| Pp. (2016. évi CXXX. törvény), MK 2016/190 | 633 | 654 internal + 8 to the Ptk. | **0** |
 
-- Source: the official PDF of Magyar Közlöny 2013/31 (`tools/fetch.py`, SHA-256 checked),
-  parsed by `tools/parse_ptk.py`. This is the text as enacted in 2013, not the consolidated
-  text in force today.
-- The enacted Ptk. almost never cites its own §§ by number: apart from the § headings, the
-  form "6:8. §" does not occur in its body text. Its internal references are relative:
-  "az (1) bekezdés", "a (2) bekezdés b) pontja", meaning a bekezdés or pont of the same §.
-  All 228 found are of that kind, and all resolve.
-- Not checked yet: "e §" (6 times), "az előző §" (1), "e bekezdés" and the like, and
-  descriptive references ("a szerződésszegés általános szabályai").
-- One false positive was found by hand and fixed: in 8:6. § "a Szerződés 54. cikke (3)
-  bekezdésének g) pontja" cites an EU treaty article, not the Ptk.
-- A clean result is the expected outcome for a freshly enacted code. Dangling references
-  appear after amendments, which is why the consolidated text matters (see the roadmap).
+The Lean kernel proves each fault list (`decide +kernel`). A reference counts as resolving
+when its §, and the bekezdés, pont or alpont it names, exist.
+
+### Reading the zeros
+
+- Codes are checked carefully before promulgation, so an enacted text with no dangling
+  internal reference is the expected result. Dangling references come from **later
+  amendments** (a § repealed or renumbered while citations of it stay). Finding those needs
+  the consolidated text, which the Nemzeti Jogszabálytár holds and whose terms forbid bulk
+  processing without MKIFK Zrt.'s permission (see docs/plan.md).
+- The Pp. → Ptk. references are checked against the Ptk. *as enacted in 2013*, not as it
+  stood in 2016.
+- The enacted Ptk. barely cites its own §§ by number; its references are mostly relative
+  ("az (1) bekezdés").
+- References are found by a pattern parser (`tools/parse_mk.py`); prose such as "e §",
+  "az előző §" or "a szerződésszegés általános szabályai" is not checked. Two false
+  positives were found by hand and fixed: an EU treaty article ("54. cikke (3) bekezdése",
+  Ptk. 8:6. §) and a continued citation ("a 109. § (2) bekezdés a) pontja és a (3) bekezdés
+  b) pontja", Btk. 123. §).
 
 ## What it proves, and what it does not
 
@@ -47,18 +55,19 @@ it finds, and how many of its findings are real, is measured by hand on samples.
 |---|---|
 | `HuLaw/Basic.lean` | Hand-written types and checks (tree, nodes, references, fault lists) |
 | `HuLaw/Example/Toy.lean` | A toy act with made-up references, one dangling on purpose |
-| `HuLaw/D/A2013_5.lean` | Generated: the Ptk.'s structure as a balanced tree |
-| `HuLaw/C/A2013_5.lean` | Generated: its internal references and the fault-list theorems |
-| `tools/fetch.py`, `tools/parse_ptk.py`, `tools/generate.py` | Download, parse, write Lean |
-| `results/ptk.json` | The parsed structure and references, for review |
+| `acts/*.json` | Which Magyar Közlöny issue each act comes from |
+| `HuLaw/D/*.lean` | Generated: each act's structure as a balanced tree |
+| `HuLaw/C/*.lean` | Generated: its references and the fault-list theorems |
+| `tools/fetch.py`, `tools/parse_mk.py`, `tools/generate.py` | Download, parse, write Lean |
+| `results/*.json` | The parsed structure and every reference with its source text, for review |
 | `docs/plan.md` | Sources, scope and conventions |
 
 ## Build
 
 ```
 python3 -I tools/fetch.py                                    # needs magyarkozlony.hu
-python3 -I tools/parse_ptk.py .cache/mk/2013-031.pdf results/ptk.json   # needs pdftotext
-python3 -I tools/generate.py results/ptk.json A2013_5
+for a in A2013_5 A2012_100 A2016_130; do python3 -I tools/parse_mk.py acts/$a.json; done  # pdftotext
+python3 -I tools/generate.py A2013_5 A2012_100 A2016_130
 python3 -I tools/check_lean_source.py
 lake build
 ```
