@@ -35,6 +35,7 @@ ORDER = [k for k, _ in CONT]
 PAGEHDR = re.compile(r"M A G Y A R\s+K Ö Z L Ö N Y")
 BEK = re.compile(r"^ {0,14}\((\d+)([a-z]?)\)\s+(.*)$")
 PONT = re.compile(r"^ {0,22}([a-z])([a-z]?)\)\s+(.*)$")
+NPONT = re.compile(r"^ {0,22}(\d+)\.\s+(?!§)(.*)$")
 AMEND = re.compile(r"helyébe a következő|szövegrész lép|helyébe .{0,40}lép\b|kiegészül|hatályát veszti|"
                    r"hatályon kívül helyez|módosul|szöveg lép")
 LETTERS = "abcdefghijklmnopqrstuvwxyz"
@@ -61,13 +62,21 @@ def parse(pdf, title_marker):
             n, suf = int(m.group(1)), m.group(2)
             if (suf and n == sec["bn"]) or (not suf and n == sec["bn"] + 1):
                 sec["bn"], sec["bek"] = n, m.group(1) + suf
-                sec["p"], sec["ap"] = None, None
+                sec["p"], sec["ap"], sec["np"] = None, None, 0
                 add_sub(sec["bek"])
                 return m.group(3)
+        m = NPONT.match(l)
+        if m and int(m.group(1)) == sec["np"] + 1 and (sec["np"] or sec["p"] is None):
+            sec["np"] = int(m.group(1))
+            sec["p"], sec["ap"] = None, None
+            add_sub((sec["bek"] + "." if sec["bek"] else "") + m.group(1))
+            return m.group(1) + ". " + m.group(2)
         m = PONT.match(l)
         if m:
             a, b = m.group(1), m.group(2)
             pre = sec["bek"] + "." if sec["bek"] else ""
+            if sec["np"]:
+                pre += str(sec["np"]) + "."
             if not b and a == LETTERS[LETTERS.index(sec["p"]) + 1 if sec["p"] else 0]:
                 sec["p"], sec["ap"] = a, None
                 add_sub(pre + a)
@@ -101,7 +110,7 @@ def parse(pdf, title_marker):
         if m:
             parent = next((cur[k] for k in reversed(ORDER) if cur[k] is not None), None)
             nodes.append({"kind": "szakasz", "nr": m.group(1), "parent": parent, "subs": []})
-            sec = {"node": len(nodes) - 1, "nr": m.group(1), "text": [], "bek": None, "bn": 0, "p": None, "ap": None}
+            sec = {"node": len(nodes) - 1, "nr": m.group(1), "text": [], "bek": None, "bn": 0, "p": None, "ap": None, "np": 0}
             secs.append(sec)
             rest = re.sub(r"^\[[^\]]*\]?\s*", "", m.group(2))
             if rest.strip():
@@ -120,11 +129,13 @@ def parse(pdf, title_marker):
 
 LIST = r"(?:,|\s+és|\s+vagy|\s+illetve)?\s*"
 BEKS = r"((?:\s*\(\d+[a-z]?\)(?:\s*[–-]\s*\(\d+[a-z]?\))?" + LIST + r")+bekezdés\w*)?"
+NPONTS = r"((?:\s*\d+\.(?:\s*[–-]\s*\d+\.)?" + LIST + r")+pont\w*)?"
 PONTS = r"((?:\s*[a-z]\)(?:\s*[–-]\s*[a-z]\))?" + LIST + r")+pont\w*)?"
-APS = r"((?:\s*[a-z]{2}\)(?:\s*[–-]\s*[a-z]{2}\))?" + LIST + r")+alpont\w*)?"
-SECS = NUM + r"((?:\.?\s*(?:[–-]|,|\s+és|\s+vagy|\s+illetve)\s*" + NUM + r")*)\.\s*§(?:-\w+)?"
-EXPL = re.compile(SECS + BEKS + PONTS + APS)
-REL = re.compile(r"(?<![§\w)])\s*" + BEKS[:-1] + PONTS + APS)
+APS = r"((?:\s*[a-z]{1,2}\)(?:\s*[–-]\s*[a-z]{1,2}\))?" + LIST + r")+alpont\w*)?"
+NUMNC = NUM.replace("(", "(?:", 1)
+SECS = NUM + r"((?:\.?\s*(?:[–-]|,|\s+és|\s+vagy|\s+illetve)\s*" + NUMNC + r")*)\.\s*§(?:-\w+)?"
+EXPL = re.compile(SECS + BEKS + NPONTS + PONTS + APS)
+REL = re.compile(r"(?<![§\w)])\s*" + BEKS[:-1] + NPONTS + PONTS + APS)
 OTHER_ACT = re.compile(r"(törvény\w*|rendelet\w*|irányelv\w*|cikk\w*|[A-ZÁÉÍÓÖŐÚÜŰ][\wáéíóöőúüű]{0,7}\.)\s*$")
 
 
@@ -166,9 +177,27 @@ def letter_list(s, w):
     return out
 
 
-def subs_of(beks, ponts, aps):
+def num_list(s):
+    out = []
+    for a, b in re.findall(r"(\d+)\.(?:\s*[–-]\s*(\d+)\.)?", s or ""):
+        out += [str(i) for i in range(int(a), int(b) + 1)] if b else [a]
+    return out
+
+
+def subs_of(beks, nps, ponts, aps):
     if not beks:
         beks = [""]
+    if nps:
+        # "(1) bekezdés 11. pont b) alpont": numbered points, letters below them
+        out = []
+        for b in beks:
+            pre = b + "." if b else ""
+            for n in nps:
+                if aps and len(nps) == 1:
+                    out += [pre + n + "." + a for a in aps]
+                else:
+                    out.append(pre + n)
+        return out
     out = []
     for b in beks:
         pre = b + "." if b else ""
@@ -194,7 +223,8 @@ def refs(secs, is_ptk):
         for m in EXPL.finditer(text):
             before = text[max(0, m.start() - 30):m.start()]
             targets = expand(m.group(1), m.group(2))
-            subs = subs_of(bek_list(m.group(3)), letter_list(m.group(4), 1), letter_list(m.group(5), 2))
+            aps = letter_list(m.group(6), 1) if m.group(4) else letter_list(m.group(6), 2)
+            subs = subs_of(bek_list(m.group(3)), num_list(m.group(4)), letter_list(m.group(5), 1), aps)
             span_targets = []
             for t in targets:
                 ptk = ":" in t
@@ -223,7 +253,8 @@ def refs(secs, is_ptk):
                 if len(prev[-1][2]) != 1:
                     continue
                 (act, target), kind = prev[-1][2][0], "cont: "
-            for sub in subs_of(bek_list(m.group(1)), letter_list(m.group(2), 1), letter_list(m.group(3), 2)):
+            aps = letter_list(m.group(4), 1) if m.group(2) else letter_list(m.group(4), 2)
+            for sub in subs_of(bek_list(m.group(1)), num_list(m.group(2)), letter_list(m.group(3), 1), aps):
                 out.append({"site": s["nr"], "act": act, "target": target, "sub": sub, "text": kind + m.group(0).strip()})
     return out, skipped_amend, external
 

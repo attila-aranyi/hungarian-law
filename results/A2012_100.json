@@ -3824,7 +3824,8 @@
 "subs": [
 "1",
 "2",
-"3"
+"3",
+"3.1"
 ]
 },
 {
@@ -5758,21 +5759,110 @@
 "parent": 505,
 "subs": [
 "1",
-"1.a",
-"1.b",
-"1.c",
-"1.d",
-"1.e",
-"1.f",
-"1.g",
-"1.h",
-"1.i",
-"1.j",
-"1.k",
-"1.l",
-"1.m",
-"1.n",
-"1.o",
+"1.1",
+"1.2",
+"1.3",
+"1.4",
+"1.5",
+"1.5.a",
+"1.5.b",
+"1.5.c",
+"1.5.d",
+"1.6",
+"1.7",
+"1.8",
+"1.9",
+"1.10",
+"1.10.a",
+"1.10.b",
+"1.10.c",
+"1.10.d",
+"1.10.e",
+"1.11",
+"1.11.a",
+"1.11.b",
+"1.11.c",
+"1.11.d",
+"1.11.e",
+"1.11.f",
+"1.11.g",
+"1.11.h",
+"1.11.i",
+"1.11.j",
+"1.11.k",
+"1.12",
+"1.12.a",
+"1.12.b",
+"1.12.c",
+"1.12.d",
+"1.12.e",
+"1.12.f",
+"1.12.g",
+"1.12.h",
+"1.12.i",
+"1.12.j",
+"1.12.k",
+"1.12.l",
+"1.12.m",
+"1.12.n",
+"1.12.o",
+"1.13",
+"1.13.a",
+"1.13.b",
+"1.13.c",
+"1.13.d",
+"1.14",
+"1.14.a",
+"1.14.b",
+"1.14.c",
+"1.14.d",
+"1.14.e",
+"1.15",
+"1.16",
+"1.17",
+"1.18",
+"1.18.a",
+"1.18.b",
+"1.18.c",
+"1.19",
+"1.20",
+"1.21",
+"1.21.a",
+"1.21.b",
+"1.21.c",
+"1.21.d",
+"1.21.e",
+"1.22",
+"1.23",
+"1.23.a",
+"1.23.b",
+"1.23.c",
+"1.23.d",
+"1.23.e",
+"1.23.f",
+"1.24",
+"1.25",
+"1.26",
+"1.26.a",
+"1.26.b",
+"1.26.c",
+"1.26.d",
+"1.26.e",
+"1.26.f",
+"1.26.g",
+"1.26.h",
+"1.26.i",
+"1.26.j",
+"1.26.k",
+"1.26.l",
+"1.27",
+"1.28",
+"1.29",
+"1.30",
+"1.31",
+"1.31.a",
+"1.31.b",
+"1.31.c",
 "2",
 "3",
 "4",
@@ -5899,7 +5989,7 @@
 "site": "1",
 "act": "self",
 "target": "2",
-"sub": "",
+"sub": "2",
 "text": "2. § (2) bekezdés"
 },
 {
@@ -5941,7 +6031,14 @@
 "site": "16",
 "act": "self",
 "target": "160",
-"sub": "",
+"sub": "1",
+"text": "160. § (1)–(2) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "160",
+"sub": "2",
 "text": "160. § (1)–(2) bekezdés"
 },
 {
@@ -5955,21 +6052,49 @@
 "site": "16",
 "act": "self",
 "target": "164",
-"sub": "",
+"sub": "8",
 "text": "164. § (8) bekezdés"
 },
 {
 "site": "16",
 "act": "self",
 "target": "365",
-"sub": "",
+"sub": "1",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "365",
+"sub": "2",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "365",
+"sub": "3",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "365",
+"sub": "4",
 "text": "365. § (1)–(4) bekezdés"
 },
 {
 "site": "16",
 "act": "self",
 "target": "366",
-"sub": "",
+"sub": "2",
+"text": "366. § (2)–(3) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "366",
+"sub": "3",
 "text": "366. § (2)–(3) bekezdés"
 },
 {
@@ -6046,21 +6171,35 @@
 "site": "35",
 "act": "self",
 "target": "44",
-"sub": "",
+"sub": "1",
+"text": "44. § (1)–(2) bekezdése"
+},
+{
+"site": "35",
+"act": "self",
+"target": "44",
+"sub": "2",
 "text": "44. § (1)–(2) bekezdése"
 },
 {
 "site": "35",
 "act": "self",
 "target": "90",
-"sub": "",
+"sub": "2",
 "text": "90. § (2) bekezdése"
 },
 {
 "site": "37",
 "act": "self",
 "target": "314",
-"sub": "",
+"sub": "1",
+"text": "314. § (1)–(2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "314",
+"sub": "2",
 "text": "314. § (1)–(2) bekezdés"
 },
 {
@@ -6081,21 +6220,42 @@
 "site": "37",
 "act": "self",
 "target": "318",
-"sub": "",
+"sub": "1",
+"text": "318. § (1)–(2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "318",
+"sub": "2",
 "text": "318. § (1)–(2) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "320",
-"sub": "",
+"sub": "1",
+"text": "320. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "320",
+"sub": "2",
+"text": "320. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "320",
+"sub": "3",
 "text": "320. § (1)–(3) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "321",
-"sub": "",
+"sub": "1",
 "text": "321. § (1) bekezdés"
 },
 {
@@ -6109,105 +6269,273 @@
 "site": "37",
 "act": "self",
 "target": "325",
-"sub": "",
+"sub": "1",
+"text": "325. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "325",
+"sub": "2",
+"text": "325. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "325",
+"sub": "3",
 "text": "325. § (1)–(3) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "326",
-"sub": "",
+"sub": "1",
+"text": "326. § (1)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "326",
+"sub": "2",
+"text": "326. § (1)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "326",
+"sub": "3",
+"text": "326. § (1)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "326",
+"sub": "4",
+"text": "326. § (1)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "326",
+"sub": "5",
+"text": "326. § (1)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "326",
+"sub": "6",
 "text": "326. § (1)–(6) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "329",
-"sub": "",
+"sub": "1",
+"text": "329. § (1)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "329",
+"sub": "2",
+"text": "329. § (1)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "329",
+"sub": "3",
+"text": "329. § (1)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "329",
+"sub": "4",
 "text": "329. § (1)–(4) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "330",
-"sub": "",
+"sub": "1",
+"text": "330. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "330",
+"sub": "2",
+"text": "330. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "330",
+"sub": "3",
 "text": "330. § (1)–(3) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "160",
-"sub": "",
+"sub": "2",
 "text": "160. § (2) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "2",
+"text": "176. § (2)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "176",
+"sub": "3",
 "text": "176. § (2)–(3) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "177",
-"sub": "",
+"sub": "1",
+"text": "177. § (1)–(2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "177",
+"sub": "2",
 "text": "177. § (1)–(2) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "178",
-"sub": "",
+"sub": "2",
 "text": "178. § (2) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "179",
-"sub": "",
+"sub": "2",
 "text": "179. § (2) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "2",
+"text": "190. § (2)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "190",
+"sub": "3",
+"text": "190. § (2)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "190",
+"sub": "4",
 "text": "190. § (2)–(4) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "192",
-"sub": "",
+"sub": "2",
+"text": "192. § (2)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "192",
+"sub": "3",
+"text": "192. § (2)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "192",
+"sub": "4",
+"text": "192. § (2)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "192",
+"sub": "5",
+"text": "192. § (2)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "192",
+"sub": "6",
 "text": "192. § (2)–(6) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "197",
-"sub": "",
+"sub": "2",
+"text": "197. § (2)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "197",
+"sub": "3",
+"text": "197. § (2)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "197",
+"sub": "4",
 "text": "197. § (2)–(4) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "322",
-"sub": "",
+"sub": "2",
+"text": "322. § (2)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "322",
+"sub": "3",
 "text": "322. § (2)–(3) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "327",
-"sub": "",
+"sub": "3",
 "text": "327. § (3) bekezdés"
 },
 {
 "site": "37",
 "act": "self",
 "target": "365",
-"sub": "",
+"sub": "3",
+"text": "365. § (3)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "365",
+"sub": "4",
 "text": "365. § (3)–(4) bekezdés"
 },
 {
@@ -6221,7 +6549,7 @@
 "site": "39",
 "act": "self",
 "target": "38",
-"sub": "",
+"sub": "3",
 "text": "38. § (3) bekezdés"
 },
 {
@@ -6235,56 +6563,70 @@
 "site": "41",
 "act": "self",
 "target": "81",
-"sub": "",
+"sub": "4",
 "text": "81. § (4) bekezdése"
 },
 {
 "site": "41",
 "act": "self",
 "target": "90",
-"sub": "",
+"sub": "2",
 "text": "90. § (2) bekezdése"
 },
 {
 "site": "44",
 "act": "self",
 "target": "142",
-"sub": "",
+"sub": "1",
 "text": "142. § (1) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "143",
-"sub": "",
+"sub": "1",
 "text": "143. § (1) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "144",
-"sub": "",
+"sub": "1",
+"text": "144. § (1) és (3) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "144",
+"sub": "3",
 "text": "144. § (1) és (3) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "148",
-"sub": "",
+"sub": "2",
 "text": "148. § (2) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "149",
-"sub": "",
+"sub": "1",
+"text": "149. § (1)–(2) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "149",
+"sub": "2",
 "text": "149. § (1)–(2) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "155",
-"sub": "",
+"sub": "1",
 "text": "155. § (1) bekezdés"
 },
 {
@@ -6298,77 +6640,84 @@
 "site": "44",
 "act": "self",
 "target": "160",
-"sub": "",
+"sub": "2",
 "text": "160. § (2) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "3",
+"text": "190. § (3)–(4) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "190",
+"sub": "4",
 "text": "190. § (3)–(4) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "192",
-"sub": "",
+"sub": "6",
 "text": "192. § (6) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "254",
-"sub": "",
+"sub": "1",
 "text": "254. § (1) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "257",
-"sub": "",
+"sub": "2",
 "text": "257. § (2) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "284",
-"sub": "",
+"sub": "4",
 "text": "284. § (4) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "314",
-"sub": "",
+"sub": "1",
 "text": "314. § (1) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "320",
-"sub": "",
+"sub": "2",
 "text": "320. § (2) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "322",
-"sub": "",
+"sub": "3",
 "text": "322. § (3) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "442",
-"sub": "",
+"sub": "4",
 "text": "442. § (4) bekezdés"
 },
 {
 "site": "44",
 "act": "self",
 "target": "445",
-"sub": "",
+"sub": "5",
 "text": "445. § (5) bekezdés"
 },
 {
@@ -6431,7 +6780,7 @@
 "site": "70",
 "act": "self",
 "target": "69",
-"sub": "",
+"sub": "1",
 "text": "69. § (1) bekezdés"
 },
 {
@@ -6459,7 +6808,14 @@
 "site": "73",
 "act": "self",
 "target": "72",
-"sub": "",
+"sub": "1.a",
+"text": "72. § (1) bekezdés a) és c) pontjában"
+},
+{
+"site": "73",
+"act": "self",
+"target": "72",
+"sub": "1.c",
 "text": "72. § (1) bekezdés a) és c) pontjában"
 },
 {
@@ -6508,14 +6864,14 @@
 "site": "75",
 "act": "self",
 "target": "74",
-"sub": "",
+"sub": "1",
 "text": "74. § (1) bekezdése"
 },
 {
 "site": "75",
 "act": "self",
 "target": "74",
-"sub": "",
+"sub": "5.b",
 "text": "74. § (5) bekezdés b) pontjában"
 },
 {
@@ -6578,21 +6934,42 @@
 "site": "84",
 "act": "self",
 "target": "83",
-"sub": "",
+"sub": "1",
 "text": "83. § (1)–(2) bekezdése"
 },
 {
 "site": "84",
 "act": "self",
 "target": "83",
-"sub": "",
+"sub": "2",
 "text": "83. § (1)–(2) bekezdése"
 },
 {
 "site": "84",
 "act": "self",
 "target": "83",
-"sub": "",
+"sub": "1",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "2",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "1",
+"text": "83. § (1)–(2) bekezdés"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "2",
 "text": "83. § (1)–(2) bekezdés"
 },
 {
@@ -6620,28 +6997,35 @@
 "site": "87",
 "act": "self",
 "target": "86",
-"sub": "",
+"sub": "1",
 "text": "86. § (1) bekezdésében"
 },
 {
 "site": "89",
 "act": "self",
 "target": "81",
-"sub": "",
+"sub": "3",
 "text": "81. § (3) bekezdése"
 },
 {
 "site": "89",
 "act": "self",
 "target": "83",
-"sub": "",
+"sub": "1",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "89",
+"act": "self",
+"target": "83",
+"sub": "2",
 "text": "83. § (1)–(2) bekezdése"
 },
 {
 "site": "89",
 "act": "self",
 "target": "82",
-"sub": "",
+"sub": "1",
 "text": "82. § (1) bekezdése"
 },
 {
@@ -6655,28 +7039,35 @@
 "site": "90",
 "act": "self",
 "target": "33",
-"sub": "",
+"sub": "4",
 "text": "33. § (4) bekezdése"
 },
 {
 "site": "90",
 "act": "self",
 "target": "82",
-"sub": "",
+"sub": "1",
 "text": "82. § (1) bekezdése"
 },
 {
 "site": "91",
 "act": "self",
 "target": "81",
-"sub": "",
+"sub": "3",
 "text": "81. § (3) bekezdése"
 },
 {
 "site": "91",
 "act": "self",
 "target": "83",
-"sub": "",
+"sub": "1",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "91",
+"act": "self",
+"target": "83",
+"sub": "2",
 "text": "83. § (1)–(2) bekezdése"
 },
 {
@@ -6704,14 +7095,35 @@
 "site": "101",
 "act": "self",
 "target": "100",
-"sub": "",
+"sub": "1.f",
+"text": "100. § (1) bekezdés f)–i) pontjaiban"
+},
+{
+"site": "101",
+"act": "self",
+"target": "100",
+"sub": "1.g",
+"text": "100. § (1) bekezdés f)–i) pontjaiban"
+},
+{
+"site": "101",
+"act": "self",
+"target": "100",
+"sub": "1.h",
+"text": "100. § (1) bekezdés f)–i) pontjaiban"
+},
+{
+"site": "101",
+"act": "self",
+"target": "100",
+"sub": "1.i",
 "text": "100. § (1) bekezdés f)–i) pontjaiban"
 },
 {
 "site": "107",
 "act": "self",
 "target": "29",
-"sub": "",
+"sub": "1",
 "text": "29. § (1) bekezdésében"
 },
 {
@@ -6746,7 +7158,7 @@
 "site": "116",
 "act": "self",
 "target": "66",
-"sub": "",
+"sub": "1",
 "text": "66. § (1) bekezdésében"
 },
 {
@@ -6760,35 +7172,35 @@
 "site": "123",
 "act": "self",
 "target": "109",
-"sub": "",
+"sub": "3.a",
 "text": "109. § (3) bekezdés a) pontja"
 },
 {
 "site": "123",
 "act": "self",
 "target": "109",
-"sub": "",
+"sub": "2.a",
 "text": "109. § (2) bekezdés a) pontja"
 },
 {
 "site": "123",
 "act": "self",
 "target": "109",
-"sub": "",
+"sub": "2.b",
 "text": "109. § (2) bekezdés b) pontja"
 },
 {
 "site": "123",
 "act": "self",
 "target": "81",
-"sub": "",
+"sub": "4",
 "text": "81. § (4) bekezdése"
 },
 {
 "site": "123",
 "act": "self",
 "target": "90",
-"sub": "",
+"sub": "2",
 "text": "90. § (2) bekezdése"
 },
 {
@@ -6844,7 +7256,7 @@
 "site": "131",
 "act": "self",
 "target": "66",
-"sub": "",
+"sub": "1",
 "text": "66. § (1) bekezdésben"
 },
 {
@@ -6956,7 +7368,7 @@
 "site": "160",
 "act": "self",
 "target": "142",
-"sub": "",
+"sub": "1.a",
 "text": "142. § (1) bekezdés a) pont"
 },
 {
@@ -6970,35 +7382,35 @@
 "site": "160",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "4",
 "text": "190. § (4) bekezdés"
 },
 {
 "site": "160",
 "act": "self",
 "target": "445",
-"sub": "",
+"sub": "5.a",
 "text": "445. § (5) bekezdés a) pont"
 },
 {
 "site": "160",
 "act": "self",
 "target": "314",
-"sub": "",
+"sub": "1",
 "text": "314. § (1) bekezdés"
 },
 {
 "site": "160",
 "act": "self",
 "target": "320",
-"sub": "",
+"sub": "2",
 "text": "320. § (2) bekezdés"
 },
 {
 "site": "160",
 "act": "self",
 "target": "442",
-"sub": "",
+"sub": "4",
 "text": "442. § (4) bekezdés"
 },
 {
@@ -7355,14 +7767,42 @@
 "site": "180",
 "act": "self",
 "target": "178",
-"sub": "",
+"sub": "1",
+"text": "178. § (1) és (5)–(6) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "178",
+"sub": "5",
+"text": "178. § (1) és (5)–(6) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "178",
+"sub": "6",
 "text": "178. § (1) és (5)–(6) bekezdés"
 },
 {
 "site": "180",
 "act": "self",
 "target": "179",
-"sub": "",
+"sub": "1",
+"text": "179. § (1)–(2) és (6) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "179",
+"sub": "2",
+"text": "179. § (1)–(2) és (6) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "179",
+"sub": "6",
 "text": "179. § (1)–(2) és (6) bekezdés"
 },
 {
@@ -7796,21 +8236,21 @@
 "site": "207",
 "act": "self",
 "target": "196",
-"sub": "",
+"sub": "1",
 "text": "196. § (1) bekezdésében"
 },
 {
 "site": "207",
 "act": "self",
 "target": "197",
-"sub": "",
+"sub": "1.a",
 "text": "197. § (1) bekezdés a) pontjában"
 },
 {
 "site": "207",
 "act": "self",
 "target": "205",
-"sub": "",
+"sub": "3",
 "text": "205. § (3) bekezdésében"
 },
 {
@@ -7999,7 +8439,7 @@
 "site": "231",
 "act": "self",
 "target": "218",
-"sub": "",
+"sub": "2",
 "text": "218. § (2) bekezdése"
 },
 {
@@ -8342,7 +8782,7 @@
 "site": "272",
 "act": "self",
 "target": "268",
-"sub": "",
+"sub": "1.b",
 "text": "268. § (1) bekezdésének b) pontja"
 },
 {
@@ -8391,49 +8831,147 @@
 "site": "282",
 "act": "self",
 "target": "263",
-"sub": "",
+"sub": "1",
 "text": "263. § (1) bekezdés"
 },
 {
 "site": "282",
 "act": "self",
 "target": "160",
-"sub": "",
+"sub": "1",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "160",
+"sub": "2",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "160",
+"sub": "3",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "160",
+"sub": "5",
 "text": "160. § (1)–(3) és (5) bekezdés"
 },
 {
 "site": "282",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "1",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "190",
+"sub": "2",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "190",
+"sub": "3",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "190",
+"sub": "4",
 "text": "190. § (1)–(4) bekezdés"
 },
 {
 "site": "282",
 "act": "self",
 "target": "192",
-"sub": "",
+"sub": "1",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "192",
+"sub": "3",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "192",
+"sub": "4",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "192",
+"sub": "5",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "192",
+"sub": "6",
 "text": "192. § (1)–(6) bekezdés"
 },
 {
 "site": "282",
 "act": "self",
 "target": "314",
-"sub": "",
+"sub": "1",
+"text": "314. § (1)–(2) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "314",
+"sub": "2",
 "text": "314. § (1)–(2) bekezdés"
 },
 {
 "site": "282",
 "act": "self",
 "target": "318",
-"sub": "",
+"sub": "1",
+"text": "318. § (1)–(2) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "318",
+"sub": "2",
 "text": "318. § (1)–(2) bekezdés"
 },
 {
 "site": "282",
 "act": "self",
 "target": "320",
-"sub": "",
+"sub": "1",
+"text": "320. § (1)–(2) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "320",
+"sub": "2",
 "text": "320. § (1)–(2) bekezdés"
 },
 {
@@ -8881,7 +9419,7 @@
 "site": "300",
 "act": "self",
 "target": "299",
-"sub": "",
+"sub": "1",
 "text": "299. § (1) bekezdésében"
 },
 {
@@ -9042,28 +9580,91 @@
 "site": "314",
 "act": "self",
 "target": "160",
-"sub": "",
+"sub": "1",
+"text": "160. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "160",
+"sub": "2",
 "text": "160. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "164",
-"sub": "",
+"sub": "2",
+"text": "164. § (2)–(6) és (8) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "164",
+"sub": "3",
+"text": "164. § (2)–(6) és (8) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "164",
+"sub": "4",
+"text": "164. § (2)–(6) és (8) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "164",
+"sub": "5",
+"text": "164. § (2)–(6) és (8) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "164",
+"sub": "6",
+"text": "164. § (2)–(6) és (8) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "164",
+"sub": "8",
 "text": "164. § (2)–(6) és (8) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "165",
-"sub": "",
+"sub": "3",
 "text": "165. § (3) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "1",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "190",
+"sub": "2",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "190",
+"sub": "3",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "190",
+"sub": "4",
 "text": "190. § (1)–(4) bekezdés"
 },
 {
@@ -9077,28 +9678,77 @@
 "site": "314",
 "act": "self",
 "target": "232",
-"sub": "",
+"sub": "1",
+"text": "232. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "232",
+"sub": "2",
 "text": "232. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "233",
-"sub": "",
+"sub": "1",
+"text": "233. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "233",
+"sub": "2",
 "text": "233. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "250",
-"sub": "",
+"sub": "1",
+"text": "250. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "250",
+"sub": "2",
 "text": "250. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "310",
-"sub": "",
+"sub": "1",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "310",
+"sub": "2",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "310",
+"sub": "3",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "310",
+"sub": "4",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "310",
+"sub": "5",
 "text": "310. § (1)–(5) bekezdés"
 },
 {
@@ -9119,84 +9769,259 @@
 "site": "314",
 "act": "self",
 "target": "313",
-"sub": "",
+"sub": "1",
 "text": "313. § (1) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "320",
-"sub": "",
+"sub": "1",
+"text": "320. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "320",
+"sub": "2",
 "text": "320. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "322",
-"sub": "",
+"sub": "1",
+"text": "322. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "322",
+"sub": "2",
+"text": "322. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "322",
+"sub": "3",
 "text": "322. § (1)–(3) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "323",
-"sub": "",
+"sub": "1",
+"text": "323. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "323",
+"sub": "2",
+"text": "323. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "323",
+"sub": "3",
 "text": "323. § (1)–(3) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "324",
-"sub": "",
+"sub": "1",
+"text": "324. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "324",
+"sub": "2",
 "text": "324. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "325",
-"sub": "",
+"sub": "1",
+"text": "325. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "325",
+"sub": "2",
+"text": "325. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "325",
+"sub": "3",
 "text": "325. § (1)–(3) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "326",
-"sub": "",
+"sub": "1",
+"text": "326. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "326",
+"sub": "2",
+"text": "326. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "326",
+"sub": "3",
+"text": "326. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "326",
+"sub": "4",
+"text": "326. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "326",
+"sub": "5",
 "text": "326. § (1)–(5) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "329",
-"sub": "",
+"sub": "1",
+"text": "329. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "329",
+"sub": "2",
+"text": "329. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "329",
+"sub": "3",
 "text": "329. § (1)–(3) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "330",
-"sub": "",
+"sub": "1",
+"text": "330. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "330",
+"sub": "2",
 "text": "330. § (1)–(2) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "365",
-"sub": "",
+"sub": "1",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "365",
+"sub": "2",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "365",
+"sub": "3",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "365",
+"sub": "4",
 "text": "365. § (1)–(4) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "371",
-"sub": "",
+"sub": "1",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "371",
+"sub": "2",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "371",
+"sub": "3",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "371",
+"sub": "4",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "371",
+"sub": "5",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "371",
+"sub": "6",
 "text": "371. § (1)–(6) bekezdés"
 },
 {
 "site": "314",
 "act": "self",
 "target": "423",
-"sub": "",
+"sub": "1",
+"text": "423. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "423",
+"sub": "2",
+"text": "423. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "423",
+"sub": "3",
 "text": "423. § (1)–(3) bekezdés"
 },
 {
@@ -9364,14 +10189,70 @@
 "site": "340",
 "act": "self",
 "target": "164",
-"sub": "",
+"sub": "3",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "164",
+"sub": "4",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "164",
+"sub": "5",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "164",
+"sub": "6",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "164",
+"sub": "8",
 "text": "164. § (3)–(6) és (8) bekezdés"
 },
 {
 "site": "340",
 "act": "self",
 "target": "310",
-"sub": "",
+"sub": "1",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "310",
+"sub": "2",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "310",
+"sub": "3",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "310",
+"sub": "4",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "310",
+"sub": "5",
 "text": "310. § (1)–(5) bekezdés"
 },
 {
@@ -9399,7 +10280,42 @@
 "site": "340",
 "act": "self",
 "target": "371",
-"sub": "",
+"sub": "1",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "371",
+"sub": "2",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "371",
+"sub": "3",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "371",
+"sub": "4",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "371",
+"sub": "5",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "371",
+"sub": "6",
 "text": "371. § (1)–(6) bekezdés"
 },
 {
@@ -10491,28 +11407,42 @@
 "site": "458",
 "act": "self",
 "target": "127",
-"sub": "",
+"sub": "1",
 "text": "127. § (1) bekezdésében"
 },
 {
 "site": "459",
 "act": "self",
 "target": "142",
-"sub": "",
+"sub": "1",
 "text": "142. § (1) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "143",
-"sub": "",
+"sub": "1",
 "text": "143. § (1) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "144",
-"sub": "",
+"sub": "1",
+"text": "144. § (1)–(3) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "144",
+"sub": "2",
+"text": "144. § (1)–(3) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "144",
+"sub": "3",
 "text": "144. § (1)–(3) bekezdés"
 },
 {
@@ -10526,7 +11456,21 @@
 "site": "459",
 "act": "self",
 "target": "149",
-"sub": "",
+"sub": "1",
+"text": "149. § (1)–(2) és (4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "149",
+"sub": "2",
+"text": "149. § (1)–(2) és (4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "149",
+"sub": "4",
 "text": "149. § (1)–(2) és (4) bekezdés"
 },
 {
@@ -10540,7 +11484,28 @@
 "site": "459",
 "act": "self",
 "target": "160",
-"sub": "",
+"sub": "1",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "160",
+"sub": "2",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "160",
+"sub": "3",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "160",
+"sub": "5",
 "text": "160. § (1)–(3) és (5) bekezdés"
 },
 {
@@ -10554,21 +11519,105 @@
 "site": "459",
 "act": "self",
 "target": "164",
-"sub": "",
+"sub": "3",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "164",
+"sub": "4",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "164",
+"sub": "5",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "164",
+"sub": "6",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "164",
+"sub": "8",
 "text": "164. § (3)–(6) és (8) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "1",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "190",
+"sub": "2",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "190",
+"sub": "3",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "190",
+"sub": "4",
 "text": "190. § (1)–(4) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "192",
-"sub": "",
+"sub": "1",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "192",
+"sub": "3",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "192",
+"sub": "4",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "192",
+"sub": "5",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "192",
+"sub": "6",
 "text": "192. § (1)–(6) bekezdés"
 },
 {
@@ -10603,7 +11652,28 @@
 "site": "459",
 "act": "self",
 "target": "197",
-"sub": "",
+"sub": "1",
+"text": "197. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "197",
+"sub": "2",
+"text": "197. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "197",
+"sub": "3",
+"text": "197. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "197",
+"sub": "4",
 "text": "197. § (1)–(4) bekezdés"
 },
 {
@@ -10617,7 +11687,14 @@
 "site": "459",
 "act": "self",
 "target": "216",
-"sub": "",
+"sub": "2",
+"text": "216. § (2)–(3) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "216",
+"sub": "3",
 "text": "216. § (2)–(3) bekezdés"
 },
 {
@@ -10631,35 +11708,63 @@
 "site": "459",
 "act": "self",
 "target": "254",
-"sub": "",
+"sub": "1",
 "text": "254. § (1) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "256",
-"sub": "",
+"sub": "1",
+"text": "256. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "256",
+"sub": "2",
 "text": "256. § (1)–(2) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "301",
-"sub": "",
+"sub": "1",
+"text": "301. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "301",
+"sub": "2",
 "text": "301. § (1)–(2) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "302",
-"sub": "",
+"sub": "1",
+"text": "302. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "302",
+"sub": "2",
 "text": "302. § (1)–(2) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "303",
-"sub": "",
+"sub": "1",
+"text": "303. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "303",
+"sub": "2",
 "text": "303. § (1)–(2) bekezdés"
 },
 {
@@ -10673,7 +11778,28 @@
 "site": "459",
 "act": "self",
 "target": "310",
-"sub": "",
+"sub": "1",
+"text": "310. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "310",
+"sub": "2",
+"text": "310. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "310",
+"sub": "3",
+"text": "310. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "310",
+"sub": "5",
 "text": "310. § (1)–(3) és (5) bekezdés"
 },
 {
@@ -10694,28 +11820,63 @@
 "site": "459",
 "act": "self",
 "target": "313",
-"sub": "",
+"sub": "1",
 "text": "313. § (1) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "314",
-"sub": "",
+"sub": "1",
+"text": "314. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "314",
+"sub": "2",
 "text": "314. § (1)–(2) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "320",
-"sub": "",
+"sub": "1",
+"text": "320. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "320",
+"sub": "2",
 "text": "320. § (1)–(2) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "365",
-"sub": "",
+"sub": "1",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "365",
+"sub": "2",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "365",
+"sub": "3",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "365",
+"sub": "4",
 "text": "365. § (1)–(4) bekezdés"
 },
 {
@@ -10729,14 +11890,49 @@
 "site": "459",
 "act": "self",
 "target": "368",
-"sub": "",
+"sub": "1",
+"text": "368. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "368",
+"sub": "2",
 "text": "368. § (1)–(2) bekezdés"
 },
 {
 "site": "459",
 "act": "self",
 "target": "442",
-"sub": "",
+"sub": "2",
+"text": "442. § (2)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "442",
+"sub": "3",
+"text": "442. § (2)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "442",
+"sub": "4",
+"text": "442. § (2)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "442",
+"sub": "5",
+"text": "442. § (2)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "442",
+"sub": "6",
 "text": "442. § (2)–(6) bekezdés"
 },
 {

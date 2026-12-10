@@ -15,8 +15,8 @@ PDF, *as promulgated* (not the consolidated text in force today):
 | Act | § | References checked | Dangling |
 |---|---:|---:|---:|
 | Ptk. (2013. évi V. törvény), MK 2013/31 | 1,596 | 235 internal | **0** |
-| Btk. (2012. évi C. törvény), MK 2012/92 | 465 | 717 internal | **0** |
-| Pp. (2016. évi CXXX. törvény), MK 2016/190 | 633 | 654 internal + 8 to the Ptk. | **0** |
+| Btk. (2012. évi C. törvény), MK 2012/92 | 465 | 875 internal | **0** |
+| Pp. (2016. évi CXXX. törvény), MK 2016/190 | 633 | 731 internal + 15 to the Ptk. | **0** |
 
 The Lean kernel proves each fault list (`decide +kernel`). A reference counts as resolving
 when its §, and the bekezdés, pont or alpont it names, exist.

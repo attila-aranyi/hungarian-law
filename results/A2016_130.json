@@ -86,14 +86,39 @@
 "parent": 9,
 "subs": [
 "1",
-"1.a",
-"1.b",
-"1.c",
-"1.d",
-"1.e",
-"1.f",
-"1.g",
-"1.h",
+"1.1",
+"1.2",
+"1.3",
+"1.4",
+"1.4.a",
+"1.4.b",
+"1.4.c",
+"1.5",
+"1.6",
+"1.7",
+"1.8",
+"1.9",
+"1.9.a",
+"1.9.b",
+"1.9.c",
+"1.9.d",
+"1.9.e",
+"1.9.f",
+"1.9.g",
+"1.9.h",
+"1.10",
+"1.11",
+"1.12",
+"1.12.a",
+"1.12.b",
+"1.12.c",
+"1.13",
+"1.14",
+"1.15",
+"1.16",
+"1.17",
+"1.18",
+"1.19",
 "2"
 ]
 },
@@ -7049,7 +7074,39 @@
 "kind": "szakasz",
 "nr": "631",
 "parent": 684,
-"subs": []
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8",
+"9",
+"10",
+"11",
+"12",
+"13",
+"14",
+"15",
+"16",
+"17",
+"18",
+"19",
+"20",
+"21",
+"22",
+"23",
+"24",
+"25",
+"26",
+"27",
+"28",
+"29",
+"30",
+"31"
+]
 },
 {
 "kind": "szakasz",
@@ -7090,7 +7147,21 @@
 "site": "14",
 "act": "self",
 "target": "12",
-"sub": "",
+"sub": "a",
+"text": "12. § a), b) vagy c) pontja"
+},
+{
+"site": "14",
+"act": "self",
+"target": "12",
+"sub": "b",
+"text": "12. § a), b) vagy c) pontja"
+},
+{
+"site": "14",
+"act": "self",
+"target": "12",
+"sub": "c",
 "text": "12. § a), b) vagy c) pontja"
 },
 {
@@ -7118,7 +7189,35 @@
 "site": "18",
 "act": "self",
 "target": "12",
-"sub": "",
+"sub": "a",
+"text": "12. § a)–e) pontja"
+},
+{
+"site": "18",
+"act": "self",
+"target": "12",
+"sub": "b",
+"text": "12. § a)–e) pontja"
+},
+{
+"site": "18",
+"act": "self",
+"target": "12",
+"sub": "c",
+"text": "12. § a)–e) pontja"
+},
+{
+"site": "18",
+"act": "self",
+"target": "12",
+"sub": "d",
+"text": "12. § a)–e) pontja"
+},
+{
+"site": "18",
+"act": "self",
+"target": "12",
+"sub": "e",
 "text": "12. § a)–e) pontja"
 },
 {
@@ -7209,7 +7308,7 @@
 "site": "38",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "a",
 "text": "37. § a) pontja"
 },
 {
@@ -7223,14 +7322,21 @@
 "site": "38",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "a",
 "text": "37. § a) pontja"
 },
 {
 "site": "38",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "b",
+"text": "37. § b) és c) pontja"
+},
+{
+"site": "38",
+"act": "self",
+"target": "37",
+"sub": "c",
 "text": "37. § b) és c) pontja"
 },
 {
@@ -7251,14 +7357,28 @@
 "site": "39",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "b",
 "text": "37. § b) és c) pontja"
 },
 {
 "site": "39",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "c",
+"text": "37. § b) és c) pontja"
+},
+{
+"site": "39",
+"act": "self",
+"target": "37",
+"sub": "b",
+"text": "37. § b) és c) pontja"
+},
+{
+"site": "39",
+"act": "self",
+"target": "37",
+"sub": "c",
 "text": "37. § b) és c) pontja"
 },
 {
@@ -7286,7 +7406,7 @@
 "site": "44",
 "act": "self",
 "target": "41",
-"sub": "",
+"sub": "3",
 "text": "41. § (3) bekezdése"
 },
 {
@@ -7321,7 +7441,14 @@
 "site": "50",
 "act": "self",
 "target": "49",
-"sub": "",
+"sub": "2",
+"text": "49. § (2) és (4) bekezdését"
+},
+{
+"site": "50",
+"act": "self",
+"target": "49",
+"sub": "4",
 "text": "49. § (2) és (4) bekezdését"
 },
 {
@@ -7335,7 +7462,14 @@
 "site": "52",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "a",
+"text": "37. § a) és b) pontja"
+},
+{
+"site": "52",
+"act": "self",
+"target": "37",
+"sub": "b",
 "text": "37. § a) és b) pontja"
 },
 {
@@ -7349,7 +7483,7 @@
 "site": "52",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "b",
 "text": "37. § b) pontjára"
 },
 {
@@ -7363,7 +7497,14 @@
 "site": "53",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "a",
+"text": "37. § a) és b) pontja"
+},
+{
+"site": "53",
+"act": "self",
+"target": "37",
+"sub": "b",
 "text": "37. § a) és b) pontja"
 },
 {
@@ -7377,7 +7518,7 @@
 "site": "54",
 "act": "self",
 "target": "52",
-"sub": "",
+"sub": "2",
 "text": "52. § (2) bekezdése"
 },
 {
@@ -7391,7 +7532,7 @@
 "site": "54",
 "act": "self",
 "target": "52",
-"sub": "",
+"sub": "2",
 "text": "52. § (2) bekezdése"
 },
 {
@@ -7405,14 +7546,14 @@
 "site": "55",
 "act": "self",
 "target": "52",
-"sub": "",
+"sub": "2.b",
 "text": "52. § (2) bekezdés b) pontja"
 },
 {
 "site": "55",
 "act": "self",
 "target": "53",
-"sub": "",
+"sub": "b",
 "text": "53. § b) pontja"
 },
 {
@@ -7440,14 +7581,14 @@
 "site": "55",
 "act": "self",
 "target": "52",
-"sub": "",
+"sub": "2.a",
 "text": "52. § (2) bekezdés a) pontja"
 },
 {
 "site": "55",
 "act": "self",
 "target": "53",
-"sub": "",
+"sub": "a",
 "text": "53. § a) pontja"
 },
 {
@@ -7552,7 +7693,7 @@
 "site": "75",
 "act": "self",
 "target": "72",
-"sub": "",
+"sub": "1",
 "text": "72. § (1) bekezdésének"
 },
 {
@@ -7594,7 +7735,14 @@
 "site": "84",
 "act": "self",
 "target": "83",
-"sub": "",
+"sub": "2",
+"text": "83. § (2) és (3) bekezdésében"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "3",
 "text": "83. § (2) és (3) bekezdésében"
 },
 {
@@ -7636,7 +7784,7 @@
 "site": "87",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "a",
 "text": "37. § a) pontjában"
 },
 {
@@ -7867,14 +8015,14 @@
 "site": "108",
 "act": "self",
 "target": "103",
-"sub": "",
+"sub": "1",
 "text": "103. § (1) bekezdésében"
 },
 {
 "site": "108",
 "act": "self",
 "target": "103",
-"sub": "",
+"sub": "4",
 "text": "103. § (4) bekezdésében"
 },
 {
@@ -8007,7 +8155,7 @@
 "site": "119",
 "act": "self",
 "target": "79",
-"sub": "",
+"sub": "8",
 "text": "79. § (8) bekezdését"
 },
 {
@@ -8063,7 +8211,7 @@
 "site": "120",
 "act": "self",
 "target": "119",
-"sub": "",
+"sub": "1",
 "text": "119. § (1) bekezdésében"
 },
 {
@@ -8105,14 +8253,14 @@
 "site": "128",
 "act": "self",
 "target": "124",
-"sub": "",
+"sub": "2",
 "text": "124. § (2) bekezdésében"
 },
 {
 "site": "128",
 "act": "self",
 "target": "126",
-"sub": "",
+"sub": "1",
 "text": "126. § (1) bekezdése"
 },
 {
@@ -8126,7 +8274,7 @@
 "site": "128",
 "act": "self",
 "target": "126",
-"sub": "",
+"sub": "2",
 "text": "126. § (2) bekezdése"
 },
 {
@@ -8140,7 +8288,7 @@
 "site": "128",
 "act": "self",
 "target": "126",
-"sub": "",
+"sub": "1",
 "text": "126. § (1) bekezdése"
 },
 {
@@ -8217,21 +8365,21 @@
 "site": "139",
 "act": "self",
 "target": "138",
-"sub": "",
+"sub": "4.b",
 "text": "138. § (4) bekezdés b) pontjában"
 },
 {
 "site": "139",
 "act": "self",
 "target": "138",
-"sub": "",
+"sub": "4.b",
 "text": "138. § (4) bekezdés b) pontjában"
 },
 {
 "site": "140",
 "act": "self",
 "target": "138",
-"sub": "",
+"sub": "4",
 "text": "138. § (4) bekezdésében"
 },
 {
@@ -8322,7 +8470,14 @@
 "site": "148",
 "act": "self",
 "target": "146",
-"sub": "",
+"sub": "5",
+"text": "146. § (5) és (6) bekezdésének"
+},
+{
+"site": "148",
+"act": "self",
+"target": "146",
+"sub": "6",
 "text": "146. § (5) és (6) bekezdésének"
 },
 {
@@ -8378,21 +8533,28 @@
 "site": "158",
 "act": "self",
 "target": "157",
-"sub": "",
+"sub": "1.a",
 "text": "157. § (1) bekezdés a) és c) pontjában"
 },
 {
 "site": "158",
 "act": "self",
 "target": "157",
-"sub": "",
+"sub": "1.c",
+"text": "157. § (1) bekezdés a) és c) pontjában"
+},
+{
+"site": "158",
+"act": "self",
+"target": "157",
+"sub": "1.b",
 "text": "157. § (1) bekezdés b) pontjában"
 },
 {
 "site": "158",
 "act": "self",
 "target": "157",
-"sub": "",
+"sub": "1.a",
 "text": "157. § (1) bekezdés a) pontjában"
 },
 {
@@ -8420,7 +8582,7 @@
 "site": "161",
 "act": "self",
 "target": "159",
-"sub": "",
+"sub": "3",
 "text": "159. § (3) bekezdése"
 },
 {
@@ -8483,7 +8645,7 @@
 "site": "163",
 "act": "self",
 "target": "322",
-"sub": "",
+"sub": "2",
 "text": "322. § (2) bekezdése"
 },
 {
@@ -8546,7 +8708,21 @@
 "site": "164",
 "act": "self",
 "target": "163",
-"sub": "",
+"sub": "1",
+"text": "163. § (1)–(3) bekezdésében"
+},
+{
+"site": "164",
+"act": "self",
+"target": "163",
+"sub": "2",
+"text": "163. § (1)–(3) bekezdésében"
+},
+{
+"site": "164",
+"act": "self",
+"target": "163",
+"sub": "3",
 "text": "163. § (1)–(3) bekezdésében"
 },
 {
@@ -8644,7 +8820,7 @@
 "site": "176",
 "act": "self",
 "target": "24",
-"sub": "",
+"sub": "3",
 "text": "24. § (3) bekezdése"
 },
 {
@@ -8665,7 +8841,7 @@
 "site": "176",
 "act": "self",
 "target": "73",
-"sub": "",
+"sub": "3",
 "text": "73. § (3) bekezdése"
 },
 {
@@ -8777,14 +8953,14 @@
 "site": "181",
 "act": "self",
 "target": "203",
-"sub": "",
+"sub": "2",
 "text": "203. § (2) bekezdésének"
 },
 {
 "site": "182",
 "act": "self",
 "target": "181",
-"sub": "",
+"sub": "2",
 "text": "181. § (2) bekezdése"
 },
 {
@@ -8812,21 +8988,21 @@
 "site": "189",
 "act": "self",
 "target": "191",
-"sub": "",
+"sub": "4",
 "text": "191. § (4) bekezdésében"
 },
 {
 "site": "189",
 "act": "self",
 "target": "192",
-"sub": "",
+"sub": "2",
 "text": "192. § (2) bekezdésében"
 },
 {
 "site": "192",
 "act": "self",
 "target": "189",
-"sub": "",
+"sub": "5",
 "text": "189. § (5) bekezdésében"
 },
 {
@@ -8896,7 +9072,7 @@
 "site": "201",
 "act": "self",
 "target": "199",
-"sub": "",
+"sub": "5",
 "text": "199. § (5) bekezdése"
 },
 {
@@ -8910,21 +9086,35 @@
 "site": "206",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1",
+"text": "176. § (1) és (2) bekezdésében"
+},
+{
+"site": "206",
+"act": "self",
+"target": "176",
+"sub": "2",
 "text": "176. § (1) és (2) bekezdésében"
 },
 {
 "site": "206",
 "act": "self",
 "target": "178",
-"sub": "",
+"sub": "2",
 "text": "178. § (2) bekezdésének"
 },
 {
 "site": "208",
 "act": "self",
 "target": "181",
-"sub": "",
+"sub": "2",
+"text": "181. § (2) és (3) bekezdését"
+},
+{
+"site": "208",
+"act": "self",
+"target": "181",
+"sub": "3",
 "text": "181. § (2) és (3) bekezdését"
 },
 {
@@ -9015,42 +9205,77 @@
 "site": "211",
 "act": "self",
 "target": "206",
-"sub": "",
+"sub": "1.a",
 "text": "206. § (1) bekezdés a) és b) pontjában"
 },
 {
 "site": "211",
 "act": "self",
 "target": "206",
-"sub": "",
+"sub": "1.b",
+"text": "206. § (1) bekezdés a) és b) pontjában"
+},
+{
+"site": "211",
+"act": "self",
+"target": "206",
+"sub": "2",
+"text": "206. § (2)–(4) bekezdésében"
+},
+{
+"site": "211",
+"act": "self",
+"target": "206",
+"sub": "3",
+"text": "206. § (2)–(4) bekezdésében"
+},
+{
+"site": "211",
+"act": "self",
+"target": "206",
+"sub": "4",
 "text": "206. § (2)–(4) bekezdésében"
 },
 {
 "site": "212",
 "act": "self",
 "target": "203",
-"sub": "",
+"sub": "2",
 "text": "203. § (2) bekezdésének"
 },
 {
 "site": "213",
 "act": "self",
 "target": "187",
-"sub": "",
+"sub": "a",
 "text": "187. § a) vagy b) pontja"
 },
 {
 "site": "213",
 "act": "self",
 "target": "187",
-"sub": "",
+"sub": "b",
+"text": "187. § a) vagy b) pontja"
+},
+{
+"site": "213",
+"act": "self",
+"target": "187",
+"sub": "a",
+"text": "187. § a) vagy b) pontja"
+},
+{
+"site": "213",
+"act": "self",
+"target": "187",
+"sub": "b",
 "text": "187. § a) vagy b) pontja"
 },
 {
 "site": "213",
 "act": "self",
 "target": "209",
-"sub": "",
+"sub": "6",
 "text": "209. § (6) bekezdése"
 },
 {
@@ -9064,7 +9289,7 @@
 "site": "215",
 "act": "self",
 "target": "172",
-"sub": "",
+"sub": "2",
 "text": "172. § (2) bekezdése"
 },
 {
@@ -9211,14 +9436,14 @@
 "site": "223",
 "act": "self",
 "target": "121",
-"sub": "",
+"sub": "1.b",
 "text": "121. § (1) bekezdésének b) pontja"
 },
 {
 "site": "223",
 "act": "self",
 "target": "190",
-"sub": "",
+"sub": "2",
 "text": "190. § (2) bekezdésének"
 },
 {
@@ -9281,7 +9506,7 @@
 "site": "234",
 "act": "self",
 "target": "236",
-"sub": "",
+"sub": "1",
 "text": "236. § (1) bekezdésében"
 },
 {
@@ -9365,35 +9590,105 @@
 "site": "238",
 "act": "self",
 "target": "239",
-"sub": "",
+"sub": "1",
 "text": "239. § (1) bekezdése"
 },
 {
 "site": "239",
 "act": "self",
 "target": "238",
-"sub": "",
+"sub": "2",
 "text": "238. § (2) bekezdésében"
 },
 {
 "site": "240",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.a",
 "text": "176. § (1) bekezdés a)–i) pontja"
 },
 {
 "site": "240",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.b",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.c",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.d",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.e",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.f",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.g",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.h",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "1.i",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "2.a",
+"text": "176. § (2) bekezdés a)–c) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "2.b",
+"text": "176. § (2) bekezdés a)–c) pontja"
+},
+{
+"site": "240",
+"act": "self",
+"target": "176",
+"sub": "2.c",
 "text": "176. § (2) bekezdés a)–c) pontja"
 },
 {
 "site": "240",
 "act": "self",
 "target": "73",
-"sub": "",
+"sub": "1",
 "text": "73. § (1) bekezdése"
 },
 {
@@ -9484,21 +9779,28 @@
 "site": "243",
 "act": "self",
 "target": "240",
-"sub": "",
+"sub": "1.a",
+"text": "240. § (1) bekezdés a) és d) pontja"
+},
+{
+"site": "243",
+"act": "self",
+"target": "240",
+"sub": "1.d",
 "text": "240. § (1) bekezdés a) és d) pontja"
 },
 {
 "site": "243",
 "act": "self",
 "target": "241",
-"sub": "",
+"sub": "1.d",
 "text": "241. § (1) bekezdés d) pontja"
 },
 {
 "site": "243",
 "act": "self",
 "target": "178",
-"sub": "",
+"sub": "2",
 "text": "178. § (2) bekezdésének"
 },
 {
@@ -9596,28 +9898,42 @@
 "site": "248",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.j",
+"text": "176. § (1) bekezdés j) vagy k) pontja"
+},
+{
+"site": "248",
+"act": "self",
+"target": "176",
+"sub": "1.k",
 "text": "176. § (1) bekezdés j) vagy k) pontja"
 },
 {
 "site": "248",
 "act": "self",
 "target": "247",
-"sub": "",
+"sub": "1",
 "text": "247. § (1) bekezdésében"
 },
 {
 "site": "248",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.j",
+"text": "176. § (1) bekezdés j) vagy k) pontjában"
+},
+{
+"site": "248",
+"act": "self",
+"target": "176",
+"sub": "1.k",
 "text": "176. § (1) bekezdés j) vagy k) pontjában"
 },
 {
 "site": "248",
 "act": "self",
 "target": "247",
-"sub": "",
+"sub": "1",
 "text": "247. § (1) bekezdésében"
 },
 {
@@ -9638,21 +9954,21 @@
 "site": "251",
 "act": "self",
 "target": "220",
-"sub": "",
+"sub": "6",
 "text": "220. § (6) bekezdésének"
 },
 {
 "site": "254",
 "act": "self",
 "target": "255",
-"sub": "",
+"sub": "2",
 "text": "255. § (2) bekezdésében"
 },
 {
 "site": "254",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.b",
 "text": "176. § (1) bekezdés b) pontja"
 },
 {
@@ -9687,14 +10003,14 @@
 "site": "256",
 "act": "self",
 "target": "255",
-"sub": "",
+"sub": "2",
 "text": "255. § (2) bekezdésében"
 },
 {
 "site": "256",
 "act": "self",
 "target": "255",
-"sub": "",
+"sub": "2.b",
 "text": "255. § (2) bekezdés b) pontja"
 },
 {
@@ -9708,7 +10024,7 @@
 "site": "257",
 "act": "self",
 "target": "246",
-"sub": "",
+"sub": "4",
 "text": "246. § (4) bekezdését"
 },
 {
@@ -9757,28 +10073,28 @@
 "site": "261",
 "act": "self",
 "target": "255",
-"sub": "",
+"sub": "1",
 "text": "255. § (1) bekezdésében"
 },
 {
 "site": "261",
 "act": "self",
 "target": "256",
-"sub": "",
+"sub": "3",
 "text": "256. § (3) bekezdésében"
 },
 {
 "site": "261",
 "act": "self",
 "target": "255",
-"sub": "",
+"sub": "2",
 "text": "255. § (2) bekezdésében"
 },
 {
 "site": "261",
 "act": "self",
 "target": "255",
-"sub": "",
+"sub": "1",
 "text": "255. § (1) bekezdésében"
 },
 {
@@ -9890,21 +10206,42 @@
 "site": "278",
 "act": "self",
 "target": "276",
-"sub": "",
+"sub": "4",
+"text": "276. § (4) és (5) bekezdésében"
+},
+{
+"site": "278",
+"act": "self",
+"target": "276",
+"sub": "5",
 "text": "276. § (4) és (5) bekezdésében"
 },
 {
 "site": "282",
 "act": "self",
 "target": "281",
-"sub": "",
+"sub": "2.c",
 "text": "281. § (2) bekezdés c)–e) pontjában"
 },
 {
 "site": "282",
 "act": "self",
 "target": "281",
-"sub": "",
+"sub": "2.d",
+"text": "281. § (2) bekezdés c)–e) pontjában"
+},
+{
+"site": "282",
+"act": "self",
+"target": "281",
+"sub": "2.e",
+"text": "281. § (2) bekezdés c)–e) pontjában"
+},
+{
+"site": "282",
+"act": "self",
+"target": "281",
+"sub": "3",
 "text": "281. § (3) bekezdésében"
 },
 {
@@ -9981,35 +10318,42 @@
 "site": "291",
 "act": "self",
 "target": "289",
-"sub": "",
+"sub": "1",
 "text": "289. § (1) bekezdése"
 },
 {
 "site": "291",
 "act": "self",
 "target": "290",
-"sub": "",
+"sub": "1",
 "text": "290. § (1) bekezdése"
 },
 {
 "site": "293",
 "act": "self",
 "target": "285",
-"sub": "",
+"sub": "3",
 "text": "285. § (3) bekezdésében"
 },
 {
 "site": "293",
 "act": "self",
 "target": "284",
-"sub": "",
+"sub": "1",
+"text": "284. § (1) és (2) bekezdésében"
+},
+{
+"site": "293",
+"act": "self",
+"target": "284",
+"sub": "2",
 "text": "284. § (1) és (2) bekezdésében"
 },
 {
 "site": "293",
 "act": "self",
 "target": "294",
-"sub": "",
+"sub": "1",
 "text": "294. § (1) bekezdésében"
 },
 {
@@ -10044,7 +10388,7 @@
 "site": "296",
 "act": "self",
 "target": "291",
-"sub": "",
+"sub": "3",
 "text": "291. § (3) bekezdésében"
 },
 {
@@ -10079,7 +10423,28 @@
 "site": "301",
 "act": "self",
 "target": "12",
-"sub": "",
+"sub": "a",
+"text": "12. § a)–c) vagy e) pontjában"
+},
+{
+"site": "301",
+"act": "self",
+"target": "12",
+"sub": "b",
+"text": "12. § a)–c) vagy e) pontjában"
+},
+{
+"site": "301",
+"act": "self",
+"target": "12",
+"sub": "c",
+"text": "12. § a)–c) vagy e) pontjában"
+},
+{
+"site": "301",
+"act": "self",
+"target": "12",
+"sub": "e",
 "text": "12. § a)–c) vagy e) pontjában"
 },
 {
@@ -10100,7 +10465,7 @@
 "site": "304",
 "act": "self",
 "target": "308",
-"sub": "",
+"sub": "2",
 "text": "308. § (2) bekezdését"
 },
 {
@@ -10121,7 +10486,7 @@
 "site": "308",
 "act": "self",
 "target": "307",
-"sub": "",
+"sub": "1.c",
 "text": "307. § (1) bekezdés c) pontja"
 },
 {
@@ -10156,7 +10521,7 @@
 "site": "311",
 "act": "self",
 "target": "310",
-"sub": "",
+"sub": "c",
 "text": "310. § c) pontja"
 },
 {
@@ -10177,21 +10542,28 @@
 "site": "313",
 "act": "self",
 "target": "308",
-"sub": "",
+"sub": "2",
 "text": "308. § (2) bekezdését"
 },
 {
 "site": "314",
 "act": "self",
 "target": "304",
-"sub": "",
+"sub": "5",
 "text": "304. § (5) bekezdése"
 },
 {
 "site": "314",
 "act": "self",
 "target": "313",
-"sub": "",
+"sub": "2",
+"text": "313. § (2)–(3) bekezdése"
+},
+{
+"site": "314",
+"act": "self",
+"target": "313",
+"sub": "3",
 "text": "313. § (2)–(3) bekezdése"
 },
 {
@@ -10205,35 +10577,42 @@
 "site": "318",
 "act": "self",
 "target": "308",
-"sub": "",
+"sub": "4",
 "text": "308. § (4) bekezdése"
 },
 {
 "site": "318",
 "act": "self",
 "target": "307",
-"sub": "",
+"sub": "1.b",
+"text": "307. § (1) bekezdés b) és c) pontja"
+},
+{
+"site": "318",
+"act": "self",
+"target": "307",
+"sub": "1.c",
 "text": "307. § (1) bekezdés b) és c) pontja"
 },
 {
 "site": "318",
 "act": "self",
 "target": "313",
-"sub": "",
+"sub": "3",
 "text": "313. § (3) bekezdése"
 },
 {
 "site": "319",
 "act": "self",
 "target": "272",
-"sub": "",
+"sub": "1.d",
 "text": "272. § (1) bekezdés d) pontjában"
 },
 {
 "site": "322",
 "act": "self",
 "target": "272",
-"sub": "",
+"sub": "1.b",
 "text": "272. § (1) bekezdés b) pontja"
 },
 {
@@ -10254,21 +10633,21 @@
 "site": "326",
 "act": "self",
 "target": "325",
-"sub": "",
+"sub": "1",
 "text": "325. § (1) bekezdése"
 },
 {
 "site": "327",
 "act": "self",
 "target": "325",
-"sub": "",
+"sub": "1",
 "text": "325. § (1) bekezdés"
 },
 {
 "site": "330",
 "act": "self",
 "target": "289",
-"sub": "",
+"sub": "1.b",
 "text": "289. § (1) bekezdés b) pontjában"
 },
 {
@@ -10296,7 +10675,7 @@
 "site": "338",
 "act": "self",
 "target": "334",
-"sub": "",
+"sub": "a",
 "text": "334. § a) pontjában"
 },
 {
@@ -10394,7 +10773,14 @@
 "site": "355",
 "act": "self",
 "target": "365",
-"sub": "",
+"sub": "2.c",
+"text": "365. § (2) bekezdés c) és d) pontjában"
+},
+{
+"site": "355",
+"act": "self",
+"target": "365",
+"sub": "2.d",
 "text": "365. § (2) bekezdés c) és d) pontjában"
 },
 {
@@ -10422,7 +10808,7 @@
 "site": "358",
 "act": "self",
 "target": "37",
-"sub": "",
+"sub": "a",
 "text": "37. § a) pontja"
 },
 {
@@ -10450,7 +10836,28 @@
 "site": "363",
 "act": "self",
 "target": "362",
-"sub": "",
+"sub": "1.b",
+"text": "362. § (1) bekezdés b)–e) pontja"
+},
+{
+"site": "363",
+"act": "self",
+"target": "362",
+"sub": "1.c",
+"text": "362. § (1) bekezdés b)–e) pontja"
+},
+{
+"site": "363",
+"act": "self",
+"target": "362",
+"sub": "1.d",
+"text": "362. § (1) bekezdés b)–e) pontja"
+},
+{
+"site": "363",
+"act": "self",
+"target": "362",
+"sub": "1.e",
 "text": "362. § (1) bekezdés b)–e) pontja"
 },
 {
@@ -10464,14 +10871,35 @@
 "site": "370",
 "act": "self",
 "target": "371",
-"sub": "",
+"sub": "1.a",
+"text": "371. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "370",
+"act": "self",
+"target": "371",
+"sub": "1.b",
+"text": "371. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "370",
+"act": "self",
+"target": "371",
+"sub": "1.c",
+"text": "371. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "370",
+"act": "self",
+"target": "371",
+"sub": "1.d",
 "text": "371. § (1) bekezdés a)–d) pontjában"
 },
 {
 "site": "370",
 "act": "self",
 "target": "369",
-"sub": "",
+"sub": "4",
 "text": "369. § (4) bekezdésében"
 },
 {
@@ -10583,7 +11011,14 @@
 "site": "375",
 "act": "self",
 "target": "371",
-"sub": "",
+"sub": "1.c",
+"text": "371. § (1) bekezdés c) és d) pontja"
+},
+{
+"site": "375",
+"act": "self",
+"target": "371",
+"sub": "1.d",
 "text": "371. § (1) bekezdés c) és d) pontja"
 },
 {
@@ -10625,28 +11060,28 @@
 "site": "378",
 "act": "self",
 "target": "282",
-"sub": "",
+"sub": "2",
 "text": "282. § (2) bekezdése"
 },
 {
 "site": "379",
 "act": "self",
 "target": "240",
-"sub": "",
+"sub": "1",
 "text": "240. § (1) bekezdése"
 },
 {
 "site": "379",
 "act": "self",
 "target": "241",
-"sub": "",
+"sub": "1",
 "text": "241. § (1) bekezdése"
 },
 {
 "site": "384",
 "act": "self",
 "target": "369",
-"sub": "",
+"sub": "4",
 "text": "369. § (4) bekezdésében"
 },
 {
@@ -10688,42 +11123,42 @@
 "site": "394",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "a",
 "text": "393. § a) pontja"
 },
 {
 "site": "394",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "b",
 "text": "393. § b) pontja"
 },
 {
 "site": "394",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "e",
 "text": "393. § e) pontja"
 },
 {
 "site": "394",
 "act": "self",
 "target": "144",
-"sub": "",
+"sub": "2",
 "text": "144. § (2) bekezdésében"
 },
 {
 "site": "394",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "a",
 "text": "393. § a) pontja"
 },
 {
 "site": "395",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "c",
 "text": "393. § c) pontja"
 },
 {
@@ -10744,7 +11179,7 @@
 "site": "400",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "a",
 "text": "393. § a) pontjával"
 },
 {
@@ -10758,42 +11193,119 @@
 "site": "401",
 "act": "self",
 "target": "402",
-"sub": "",
+"sub": "4",
+"text": "402. § (4)–(6) bekezdésében"
+},
+{
+"site": "401",
+"act": "self",
+"target": "402",
+"sub": "5",
+"text": "402. § (4)–(6) bekezdésében"
+},
+{
+"site": "401",
+"act": "self",
+"target": "402",
+"sub": "6",
 "text": "402. § (4)–(6) bekezdésében"
 },
 {
 "site": "402",
 "act": "self",
 "target": "401",
-"sub": "",
+"sub": "2",
 "text": "401. § (2) bekezdését"
 },
 {
 "site": "403",
 "act": "self",
 "target": "393",
-"sub": "",
+"sub": "e",
 "text": "393. § e) pontjára"
 },
 {
 "site": "406",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.a",
 "text": "176. § (1) bekezdés a)–i) pontja"
 },
 {
 "site": "406",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.b",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.c",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.d",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.e",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.f",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.g",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.h",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "1.i",
+"text": "176. § (1) bekezdés a)–i) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "2.b",
+"text": "176. § (2) bekezdés b)–c) pontja"
+},
+{
+"site": "406",
+"act": "self",
+"target": "176",
+"sub": "2.c",
 "text": "176. § (2) bekezdés b)–c) pontja"
 },
 {
 "site": "406",
 "act": "self",
 "target": "240",
-"sub": "",
+"sub": "1",
 "text": "240. § (1) bekezdés"
 },
 {
@@ -10807,14 +11319,35 @@
 "site": "408",
 "act": "self",
 "target": "21",
-"sub": "",
+"sub": "1",
 "text": "21. § (1)–(4) bekezdése"
 },
 {
 "site": "408",
 "act": "self",
 "target": "21",
-"sub": "",
+"sub": "2",
+"text": "21. § (1)–(4) bekezdése"
+},
+{
+"site": "408",
+"act": "self",
+"target": "21",
+"sub": "3",
+"text": "21. § (1)–(4) bekezdése"
+},
+{
+"site": "408",
+"act": "self",
+"target": "21",
+"sub": "4",
+"text": "21. § (1)–(4) bekezdése"
+},
+{
+"site": "408",
+"act": "self",
+"target": "21",
+"sub": "5",
 "text": "21. § (5) bekezdésének"
 },
 {
@@ -10842,7 +11375,7 @@
 "site": "415",
 "act": "self",
 "target": "411",
-"sub": "",
+"sub": "3",
 "text": "411. § (3) bekezdésében"
 },
 {
@@ -10877,28 +11410,49 @@
 "site": "428",
 "act": "self",
 "target": "427",
-"sub": "",
+"sub": "2.a",
 "text": "427. § (2) bekezdés a) és b) pontjában"
 },
 {
 "site": "428",
 "act": "self",
 "target": "427",
-"sub": "",
+"sub": "2.b",
+"text": "427. § (2) bekezdés a) és b) pontjában"
+},
+{
+"site": "428",
+"act": "self",
+"target": "427",
+"sub": "2.c",
 "text": "427. § (2) bekezdés c) és d) pontjában"
 },
 {
 "site": "428",
 "act": "self",
 "target": "427",
-"sub": "",
+"sub": "2.d",
+"text": "427. § (2) bekezdés c) és d) pontjában"
+},
+{
+"site": "428",
+"act": "self",
+"target": "427",
+"sub": "2.c",
+"text": "427. § (2) bekezdés c) és d) pontjában"
+},
+{
+"site": "428",
+"act": "self",
+"target": "427",
+"sub": "2.d",
 "text": "427. § (2) bekezdés c) és d) pontjában"
 },
 {
 "site": "431",
 "act": "self",
 "target": "231",
-"sub": "",
+"sub": "2",
 "text": "231. § (2) bekezdésében"
 },
 {
@@ -10919,21 +11473,21 @@
 "site": "434",
 "act": "self",
 "target": "290",
-"sub": "",
+"sub": "1.a",
 "text": "290. § (1) bekezdés a) pontja"
 },
 {
 "site": "434",
 "act": "self",
 "target": "290",
-"sub": "",
+"sub": "1.c",
 "text": "290. § (1) bekezdés c) pontja"
 },
 {
 "site": "435",
 "act": "self",
 "target": "105",
-"sub": "",
+"sub": "1",
 "text": "105. § (1) bekezdésének"
 },
 {
@@ -10982,7 +11536,7 @@
 "site": "449",
 "act": "self",
 "target": "448",
-"sub": "",
+"sub": "1",
 "text": "448. § (1) bekezdésében"
 },
 {
@@ -10996,7 +11550,7 @@
 "site": "454",
 "act": "self",
 "target": "455",
-"sub": "",
+"sub": "1",
 "text": "455. § (1) bekezdése"
 },
 {
@@ -11031,14 +11585,21 @@
 "site": "458",
 "act": "self",
 "target": "121",
-"sub": "",
+"sub": "1.b",
 "text": "121. § (1) bekezdés b) pontja"
 },
 {
 "site": "459",
 "act": "ptk",
 "target": "4:21",
-"sub": "",
+"sub": "2",
+"text": "4:21. § (2) és (3) bekezdése"
+},
+{
+"site": "459",
+"act": "ptk",
+"target": "4:21",
+"sub": "3",
 "text": "4:21. § (2) és (3) bekezdése"
 },
 {
@@ -11101,14 +11662,14 @@
 "site": "500",
 "act": "self",
 "target": "496",
-"sub": "",
+"sub": "3",
 "text": "496. § (3) bekezdésben"
 },
 {
 "site": "500",
 "act": "self",
 "target": "121",
-"sub": "",
+"sub": "1",
 "text": "121. § (1) bekezdés"
 },
 {
@@ -11122,7 +11683,28 @@
 "site": "503",
 "act": "ptk",
 "target": "2:51",
-"sub": "",
+"sub": "1.a",
+"text": "2:51. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "503",
+"act": "ptk",
+"target": "2:51",
+"sub": "1.b",
+"text": "2:51. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "503",
+"act": "ptk",
+"target": "2:51",
+"sub": "1.c",
+"text": "2:51. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "503",
+"act": "ptk",
+"target": "2:51",
+"sub": "1.d",
 "text": "2:51. § (1) bekezdés a)–d) pontjában"
 },
 {
@@ -11136,7 +11718,28 @@
 "site": "503",
 "act": "ptk",
 "target": "2:51",
-"sub": "",
+"sub": "1.a",
+"text": "2:51. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "503",
+"act": "ptk",
+"target": "2:51",
+"sub": "1.b",
+"text": "2:51. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "503",
+"act": "ptk",
+"target": "2:51",
+"sub": "1.c",
+"text": "2:51. § (1) bekezdés a)–d) pontjában"
+},
+{
+"site": "503",
+"act": "ptk",
+"target": "2:51",
+"sub": "1.d",
 "text": "2:51. § (1) bekezdés a)–d) pontjában"
 },
 {
@@ -11157,7 +11760,7 @@
 "site": "505",
 "act": "ptk",
 "target": "2:54",
-"sub": "",
+"sub": "5",
 "text": "2:54. § (5) bekezdésében"
 },
 {
@@ -11206,7 +11809,7 @@
 "site": "519",
 "act": "self",
 "target": "103",
-"sub": "",
+"sub": "1.d",
 "text": "103. § (1) bekezdés d) pontjának"
 },
 {
@@ -11227,21 +11830,42 @@
 "site": "523",
 "act": "self",
 "target": "21",
-"sub": "",
+"sub": "1",
 "text": "21. § (1)–(4) bekezdése"
 },
 {
 "site": "523",
 "act": "self",
 "target": "21",
-"sub": "",
+"sub": "2",
+"text": "21. § (1)–(4) bekezdése"
+},
+{
+"site": "523",
+"act": "self",
+"target": "21",
+"sub": "3",
+"text": "21. § (1)–(4) bekezdése"
+},
+{
+"site": "523",
+"act": "self",
+"target": "21",
+"sub": "4",
+"text": "21. § (1)–(4) bekezdése"
+},
+{
+"site": "523",
+"act": "self",
+"target": "21",
+"sub": "5",
 "text": "21. § (5) bekezdésének"
 },
 {
 "site": "523",
 "act": "self",
 "target": "409",
-"sub": "",
+"sub": "2",
 "text": "409. § (2) bekezdésében"
 },
 {
@@ -11290,21 +11914,28 @@
 "site": "532",
 "act": "self",
 "target": "121",
-"sub": "",
+"sub": "1.a",
 "text": "121. § (1) bekezdés a) és b) pontjában"
 },
 {
 "site": "532",
 "act": "self",
 "target": "121",
-"sub": "",
+"sub": "1.b",
+"text": "121. § (1) bekezdés a) és b) pontjában"
+},
+{
+"site": "532",
+"act": "self",
+"target": "121",
+"sub": "1.b",
 "text": "121. § (1) bekezdés b) pontjában"
 },
 {
 "site": "532",
 "act": "self",
 "target": "121",
-"sub": "",
+"sub": "1",
 "text": "121. § (1) bekezdés"
 },
 {
@@ -11381,7 +12012,21 @@
 "site": "564",
 "act": "self",
 "target": "563",
-"sub": "",
+"sub": "1.a",
+"text": "563. § (1) bekezdés a)–c) pontjában"
+},
+{
+"site": "564",
+"act": "self",
+"target": "563",
+"sub": "1.b",
+"text": "563. § (1) bekezdés a)–c) pontjában"
+},
+{
+"site": "564",
+"act": "self",
+"target": "563",
+"sub": "1.c",
 "text": "563. § (1) bekezdés a)–c) pontjában"
 },
 {
@@ -11395,7 +12040,7 @@
 "site": "570",
 "act": "self",
 "target": "566",
-"sub": "",
+"sub": "4",
 "text": "566. § (4) bekezdésében"
 },
 {
@@ -11409,7 +12054,7 @@
 "site": "577",
 "act": "self",
 "target": "574",
-"sub": "",
+"sub": "1",
 "text": "574. § (1) bekezdésével"
 },
 {
@@ -11430,7 +12075,7 @@
 "site": "579",
 "act": "ptk",
 "target": "6:25",
-"sub": "",
+"sub": "1.c",
 "text": "6:25. § (1) bekezdés c) pontja"
 },
 {
@@ -11458,7 +12103,7 @@
 "site": "585",
 "act": "self",
 "target": "583",
-"sub": "",
+"sub": "2",
 "text": "583. § (2) bekezdése"
 },
 {
@@ -11493,7 +12138,7 @@
 "site": "591",
 "act": "self",
 "target": "578",
-"sub": "",
+"sub": "3",
 "text": "578. § (3) bekezdését"
 },
 {
@@ -11591,14 +12236,14 @@
 "site": "608",
 "act": "self",
 "target": "75",
-"sub": "",
+"sub": "1",
 "text": "75. § (1) bekezdésében"
 },
 {
 "site": "609",
 "act": "self",
 "target": "613",
-"sub": "",
+"sub": "3",
 "text": "613. § (3) bekezdésében"
 },
 {
@@ -11633,21 +12278,21 @@
 "site": "611",
 "act": "self",
 "target": "67",
-"sub": "",
+"sub": "3",
 "text": "67. § (3) bekezdésében"
 },
 {
 "site": "614",
 "act": "self",
 "target": "115",
-"sub": "",
+"sub": "2",
 "text": "115. § (2) bekezdésében"
 },
 {
 "site": "614",
 "act": "self",
 "target": "176",
-"sub": "",
+"sub": "1.k",
 "text": "176. § (1) bekezdés k) pontjában"
 },
 {
@@ -11675,7 +12320,7 @@
 "site": "626",
 "act": "self",
 "target": "624",
-"sub": "",
+"sub": "5",
 "text": "624. § (5) bekezdésében"
 },
 {
@@ -11696,7 +12341,7 @@
 "site": "630",
 "act": "self",
 "target": "159",
-"sub": "",
+"sub": "4",
 "text": "159. § (4) bekezdésében"
 }
 ],
