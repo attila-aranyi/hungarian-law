@@ -9,8 +9,26 @@ list of references that point at nothing.
 > contain errors. For the authoritative text, use the Magyar Közlöny and the
 > [Nemzeti Jogszabálytár](https://njt.jog.gov.hu).
 
-**Status: scaffold.** The library and one toy example build; no real law is in the
-repository yet. See [docs/plan.md](docs/plan.md) and [ROADMAP.md](ROADMAP.md).
+**Status: pilot.** The Ptk. (2013. évi V. törvény) *as promulgated* in Magyar Közlöny
+2013/31 is in: 8 könyv, 34 rész, 120 cím, 174 fejezet, 1,596 §, with their bekezdések and
+pontok. 228 internal references were extracted and the kernel proves that **all 228 resolve**
+(no dangling reference). See [Ptk. pilot](#ptk-pilot) for what that does and does not mean.
+
+## Ptk. pilot
+
+- Source: the official PDF of Magyar Közlöny 2013/31 (`tools/fetch.py`, SHA-256 checked),
+  parsed by `tools/parse_ptk.py`. This is the text as enacted in 2013, not the consolidated
+  text in force today.
+- The enacted Ptk. almost never cites its own §§ by number: apart from the § headings, the
+  form "6:8. §" does not occur in its body text. Its internal references are relative:
+  "az (1) bekezdés", "a (2) bekezdés b) pontja", meaning a bekezdés or pont of the same §.
+  All 228 found are of that kind, and all resolve.
+- Not checked yet: "e §" (6 times), "az előző §" (1), "e bekezdés" and the like, and
+  descriptive references ("a szerződésszegés általános szabályai").
+- One false positive was found by hand and fixed: in 8:6. § "a Szerződés 54. cikke (3)
+  bekezdésének g) pontja" cites an EU treaty article, not the Ptk.
+- A clean result is the expected outcome for a freshly enacted code. Dangling references
+  appear after amendments, which is why the consolidated text matters (see the roadmap).
 
 ## What it proves, and what it does not
 
@@ -29,15 +47,20 @@ it finds, and how many of its findings are real, is measured by hand on samples.
 |---|---|
 | `HuLaw/Basic.lean` | Hand-written types and checks (tree, nodes, references, fault lists) |
 | `HuLaw/Example/Toy.lean` | A toy act with made-up references, one dangling on purpose |
-| `HuLaw/D/`, `HuLaw/C/` | (planned) generated structure and check modules |
-| `tools/` | Python: source check now; fetch, generate, reference extraction planned |
+| `HuLaw/D/A2013_5.lean` | Generated: the Ptk.'s structure as a balanced tree |
+| `HuLaw/C/A2013_5.lean` | Generated: its internal references and the fault-list theorems |
+| `tools/fetch.py`, `tools/parse_ptk.py`, `tools/generate.py` | Download, parse, write Lean |
+| `results/ptk.json` | The parsed structure and references, for review |
 | `docs/plan.md` | Sources, scope and conventions |
 
 ## Build
 
 ```
-lake build
+python3 -I tools/fetch.py                                    # needs magyarkozlony.hu
+python3 -I tools/parse_ptk.py .cache/mk/2013-031.pdf results/ptk.json   # needs pdftotext
+python3 -I tools/generate.py results/ptk.json A2013_5
 python3 -I tools/check_lean_source.py
+lake build
 ```
 
 Lean `v4.36.0` (pinned in `lean-toolchain`), core Lean only: no Mathlib, no `native_decide`,

@@ -41,14 +41,14 @@ def T.at {α : Type} : T α → Nat → Option α
     - `parent`: heap code of the enclosing element, `0` = the act itself.
     - `live`: `false` when the element is repealed (`hatályon kívül helyezve`) but kept as a
       placeholder.
-    - `subs`: its bekezdések, pontok and alpontok as compact text, for example
-      `"1 2 2.a 2.b 3"`. The text itself is not stored in Lean. -/
+    - `subs`: its bekezdések, pontok and alpontok, for example `["1", "2", "2.a", "2.b", "3"]`.
+      The text itself is not stored in Lean. -/
 structure Node where
   kind : String
   nr : String
   parent : Nat
   live : Bool
-  subs : String
+  subs : List String
 
 /-- One act (jogszabály) in one consolidated state.
     `id` uses the NJT scheme, for example `"2013-5-00-00"` for the Ptk. -/
@@ -77,23 +77,30 @@ def hits (t : T Node) (kind nr : String) (w : List (String × String)) (pos : Na
   | none => none
   | some x => if x.kind == kind && x.nr == nr && within t 32 w x.parent then some x else none
 
-/-- A reference from an act to itself. `site` is the citing element (`"6:8. §"`); the target
+/-- A reference from an act to itself. `site` is the citing element (`"6:8"`); the target
     is the node of kind `kind` and number `nr`, inside containers `w`, claimed to be at heap
-    code `pos`. -/
+    code `pos`. `sub` is the bekezdés or pont named in the reference (`"2"`, `"2.a"`), `""` if
+    none; it must be among the target's `subs`. -/
 structure IRef where
   site : String
   kind : String
   nr : String
+  sub : String
   w : List (String × String)
   pos : Nat
 
-/-- Internal references that resolve to no node of the act. -/
-def intFaults (a : Act) : List IRef → List (String × String × String)
+/-- Does the node have this bekezdés or pont (`""` = the node itself)? -/
+def hasSub (x : Node) (sub : String) : Bool :=
+  sub == "" || x.subs.contains sub
+
+/-- Internal references that resolve to no node of the act, or to a node without the named
+    bekezdés or pont. Each fault is `(site, kind, nr, sub)`. -/
+def intFaults (a : Act) : List IRef → List (String × String × String × String)
   | [] => []
   | q :: qs =>
     match hits a.nodes q.kind q.nr q.w q.pos with
-    | some _ => intFaults a qs
-    | none => (q.site, q.kind, q.nr) :: intFaults a qs
+    | some x => if hasSub x q.sub then intFaults a qs else (q.site, q.kind, q.nr, q.sub) :: intFaults a qs
+    | none => (q.site, q.kind, q.nr, q.sub) :: intFaults a qs
 
 /-- Internal references that resolve, but to a repealed placeholder. -/
 def intRepealed (a : Act) : List IRef → List (String × String × String)

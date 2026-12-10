@@ -26,17 +26,20 @@ def toy : Act :=
   { id := "toy-ptk", kind := "törvény", title := "Toy act shaped like the Ptk.", state := "example",
     nodes :=
       .node
-        (.node (.node .leaf ⟨"könyv", "ELSŐ", 0, true, ""⟩ .leaf) ⟨"szakasz", "1:1", 4, true, ""⟩ .leaf)
-        ⟨"szakasz", "1:2", 4, true, "1 2"⟩
-        (.node .leaf ⟨"szakasz", "1:3", 4, false, ""⟩ .leaf) }
+        (.node (.node .leaf ⟨"könyv", "ELSŐ", 0, true, []⟩ .leaf) ⟨"szakasz", "1:1", 4, true, []⟩ .leaf)
+        ⟨"szakasz", "1:2", 4, true, ["1", "2"]⟩
+        (.node .leaf ⟨"szakasz", "1:3", 4, false, []⟩ .leaf) }
 
-/-- Made-up references: two resolve, one points at a § that does not exist. -/
+/-- Made-up references: two resolve, one names a bekezdés (3) that 1:2. § does not have, and
+    one points at a § that does not exist. -/
 def toyRefs : List IRef :=
-  [ ⟨"1:1. §", "szakasz", "1:2", [("könyv", "ELSŐ")], 1⟩,
-    ⟨"1:2. §", "szakasz", "1:3", [], 3⟩,
-    ⟨"1:3. §", "szakasz", "1:99", [], 0⟩ ]
+  [ ⟨"1:1", "szakasz", "1:2", "2", [("könyv", "ELSŐ")], 1⟩,
+    ⟨"1:2", "szakasz", "1:3", "", [], 3⟩,
+    ⟨"1:2", "szakasz", "1:2", "3", [], 1⟩,
+    ⟨"1:3", "szakasz", "1:99", "", [], 0⟩ ]
 
-theorem toy_faults : intFaults toy toyRefs = [("1:3. §", "szakasz", "1:99")] := by decide +kernel
-theorem toy_repealed : intRepealed toy toyRefs = [("1:2. §", "szakasz", "1:3")] := by decide +kernel
+theorem toy_faults :
+    intFaults toy toyRefs = [("1:2", "szakasz", "1:2", "3"), ("1:3", "szakasz", "1:99", "")] := by decide +kernel
+theorem toy_repealed : intRepealed toy toyRefs = [("1:2", "szakasz", "1:3")] := by decide +kernel
 
 end HuLaw.Example
