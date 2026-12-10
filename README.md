@@ -21,6 +21,13 @@ PDF, *as promulgated* (not the consolidated text in force today):
 The Lean kernel proves each fault list (`decide +kernel`). A reference counts as resolving
 when its §, and the bekezdés, pont or alpont it names, exist.
 
+### First real findings
+
+Checking every citation of the Btk. in the Magyar Közlöny since 2012 (2,842 citations, 274
+issues) turned up three citations of Btk. provisions that do not exist: one in an act of
+Parliament (2020. évi LXXXVI. törvény) and two in published court decisions. Details and
+limits: [results/btk-citations.md](results/btk-citations.md).
+
 ### Reading the zeros
 
 - Codes are checked carefully before promulgation, so an enacted text with no dangling
