@@ -111,26 +111,28 @@ def intRepealed (a : Act) : List IRef → List (String × String × String)
     | none => intRepealed a qs
 
 /-- A reference to another act. `target` is the cited act's data, `kind = ""` means the
-    reference names the whole act. -/
+    reference names the whole act. `sub` as in `IRef`. -/
 structure ERef where
   site : String
   actId : String
   target : Act
   kind : String
   nr : String
+  sub : String
   w : List (String × String)
   pos : Nat
 
-/-- External references that name a node the cited act does not have, or whose target data
-    is not the act they claim to cite. -/
+/-- External references that name a node (or a bekezdés or pont of it) the cited act does not
+    have, or whose target data is not the act they claim to cite.
+    Each fault is `(site, actId, nr, sub)`. -/
 def extFaults : List ERef → List (String × String × String × String)
   | [] => []
   | q :: qs =>
-    if q.target.id != q.actId then (q.site, q.actId, q.kind, q.nr) :: extFaults qs
+    if q.target.id != q.actId then (q.site, q.actId, q.nr, q.sub) :: extFaults qs
     else if q.kind == "" then extFaults qs
     else
       match hits q.target.nodes q.kind q.nr q.w q.pos with
-      | some _ => extFaults qs
-      | none => (q.site, q.actId, q.kind, q.nr) :: extFaults qs
+      | some x => if hasSub x q.sub then extFaults qs else (q.site, q.actId, q.nr, q.sub) :: extFaults qs
+      | none => (q.site, q.actId, q.nr, q.sub) :: extFaults qs
 
 end HuLaw

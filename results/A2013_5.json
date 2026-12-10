@@ -17083,1372 +17083,1650 @@
 "refs": [
 {
 "site": "2:28",
+"act": "self",
 "target": "2:28",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) és b) pontjában"
 },
 {
 "site": "2:28",
+"act": "self",
 "target": "2:28",
 "sub": "1.b",
 "text": "rel: (1) bekezdés a) és b) pontjában"
 },
 {
 "site": "2:30",
+"act": "self",
 "target": "2:30",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "2:31",
+"act": "self",
 "target": "2:31",
 "sub": "3",
 "text": "rel: (3)–(4) bekezdésben"
 },
 {
 "site": "2:31",
+"act": "self",
 "target": "2:31",
 "sub": "4",
 "text": "rel: (3)–(4) bekezdésben"
 },
 {
 "site": "2:32",
+"act": "self",
 "target": "2:32",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontja"
 },
 {
 "site": "2:32",
+"act": "self",
 "target": "2:32",
 "sub": "1.b",
 "text": "rel: (1) bekezdés b) pontja"
 },
 {
 "site": "2:51",
+"act": "self",
 "target": "2:51",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "2:51",
+"act": "self",
 "target": "2:51",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "2:54",
+"act": "self",
 "target": "2:54",
 "sub": "5",
 "text": "rel: (5) bekezdésben"
 },
 {
 "site": "3:4",
+"act": "self",
 "target": "3:4",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "3:15",
+"act": "self",
 "target": "3:15",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "3:41",
+"act": "self",
 "target": "3:41",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:42",
+"act": "self",
 "target": "3:42",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:42",
+"act": "self",
 "target": "3:42",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:58",
+"act": "self",
 "target": "3:58",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:61",
+"act": "self",
 "target": "3:61",
-"sub": "1",
-"text": "rel: (1) bekezdés"
+"sub": "1.a",
+"text": "rel: (1) bekezdés a)–c) pontja"
+},
+{
+"site": "3:61",
+"act": "self",
+"target": "3:61",
+"sub": "1.b",
+"text": "rel: (1) bekezdés a)–c) pontja"
+},
+{
+"site": "3:61",
+"act": "self",
+"target": "3:61",
+"sub": "1.c",
+"text": "rel: (1) bekezdés a)–c) pontja"
 },
 {
 "site": "3:81",
+"act": "self",
 "target": "3:81",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:99",
+"act": "self",
 "target": "3:99",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "3:101",
+"act": "self",
 "target": "3:101",
 "sub": "4",
 "text": "rel: (4) bekezdés"
 },
 {
 "site": "3:101",
+"act": "self",
 "target": "3:101",
 "sub": "4",
 "text": "rel: (4)–(5) bekezdésben"
 },
 {
 "site": "3:101",
+"act": "self",
 "target": "3:101",
 "sub": "5",
 "text": "rel: (4)–(5) bekezdésben"
 },
 {
 "site": "3:108",
+"act": "self",
 "target": "3:108",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:120",
+"act": "self",
 "target": "3:120",
 "sub": "1",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:120",
+"act": "self",
 "target": "3:120",
 "sub": "2",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:120",
+"act": "self",
 "target": "3:120",
 "sub": "3",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:130",
+"act": "self",
 "target": "3:130",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "3:139",
+"act": "self",
 "target": "3:139",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:162",
+"act": "self",
 "target": "3:162",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:167",
+"act": "self",
 "target": "3:167",
 "sub": "2",
 "text": "rel: (2)–(6) bekezdés"
 },
 {
 "site": "3:167",
+"act": "self",
 "target": "3:167",
 "sub": "3",
 "text": "rel: (2)–(6) bekezdés"
 },
 {
 "site": "3:167",
+"act": "self",
 "target": "3:167",
 "sub": "4",
 "text": "rel: (2)–(6) bekezdés"
 },
 {
 "site": "3:167",
+"act": "self",
 "target": "3:167",
 "sub": "5",
 "text": "rel: (2)–(6) bekezdés"
 },
 {
 "site": "3:167",
+"act": "self",
 "target": "3:167",
 "sub": "6",
 "text": "rel: (2)–(6) bekezdés"
 },
 {
 "site": "3:172",
+"act": "self",
 "target": "3:172",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:173",
+"act": "self",
 "target": "3:173",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "3:180",
+"act": "self",
 "target": "3:180",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:184",
+"act": "self",
 "target": "3:184",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:184",
+"act": "self",
 "target": "3:184",
 "sub": "1",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:184",
+"act": "self",
 "target": "3:184",
 "sub": "2",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:184",
+"act": "self",
 "target": "3:184",
 "sub": "3",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:189",
+"act": "self",
 "target": "3:189",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:189",
+"act": "self",
 "target": "3:189",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontja"
 },
 {
 "site": "3:204",
+"act": "self",
 "target": "3:204",
 "sub": "1.c",
 "text": "rel: (1) bekezdés c) pont"
 },
 {
 "site": "3:216",
+"act": "self",
 "target": "3:216",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:233",
+"act": "self",
 "target": "3:233",
 "sub": "1",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:233",
+"act": "self",
 "target": "3:233",
 "sub": "2",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:233",
+"act": "self",
 "target": "3:233",
 "sub": "3",
 "text": "rel: (1)–(3) bekezdésben"
 },
 {
 "site": "3:237",
+"act": "self",
 "target": "3:237",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "3:261",
+"act": "self",
 "target": "3:261",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:261",
+"act": "self",
 "target": "3:261",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:262",
+"act": "self",
 "target": "3:262",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:270",
+"act": "self",
 "target": "3:270",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:270",
+"act": "self",
 "target": "3:270",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:270",
+"act": "self",
 "target": "3:270",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontja"
 },
 {
 "site": "3:277",
+"act": "self",
 "target": "3:277",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:286",
+"act": "self",
 "target": "3:286",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "3:287",
+"act": "self",
 "target": "3:287",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "3:287",
+"act": "self",
 "target": "3:287",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "3:288",
+"act": "self",
 "target": "3:288",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:291",
+"act": "self",
 "target": "3:291",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "3:293",
+"act": "self",
 "target": "3:293",
 "sub": "2",
 "text": "rel: (2) bekezdésbe"
 },
 {
 "site": "3:305",
+"act": "self",
 "target": "3:305",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:308",
+"act": "self",
 "target": "3:308",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "3:313",
+"act": "self",
 "target": "3:313",
 "sub": "1.c",
 "text": "rel: (1) bekezdés c) pont"
 },
 {
 "site": "3:319",
+"act": "self",
 "target": "3:319",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontjában"
 },
 {
 "site": "3:319",
+"act": "self",
 "target": "3:319",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "3:320",
+"act": "self",
 "target": "3:320",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "3:361",
+"act": "self",
 "target": "3:361",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "3:372",
+"act": "self",
 "target": "3:372",
-"sub": "1",
-"text": "rel: (1) bekezdés"
+"sub": "1.f",
+"text": "rel: (1) bekezdés f)–g) és l)–m) pontjaiban"
 },
 {
 "site": "3:372",
+"act": "self",
+"target": "3:372",
+"sub": "1.g",
+"text": "rel: (1) bekezdés f)–g) és l)–m) pontjaiban"
+},
+{
+"site": "3:372",
+"act": "self",
+"target": "3:372",
+"sub": "1.l",
+"text": "rel: (1) bekezdés f)–g) és l)–m) pontjaiban"
+},
+{
+"site": "3:372",
+"act": "self",
+"target": "3:372",
+"sub": "1.m",
+"text": "rel: (1) bekezdés f)–g) és l)–m) pontjaiban"
+},
+{
+"site": "3:372",
+"act": "self",
 "target": "3:372",
 "sub": "3",
 "text": "rel: (3) bekezdés"
 },
 {
 "site": "3:376",
+"act": "self",
 "target": "3:376",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "3:376",
+"act": "self",
 "target": "3:376",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "3:394",
+"act": "self",
 "target": "3:394",
 "sub": "1",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "3:394",
+"act": "self",
 "target": "3:394",
 "sub": "2",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "3:394",
+"act": "self",
 "target": "3:394",
 "sub": "3",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "3:395",
+"act": "self",
 "target": "3:395",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "4:5",
+"act": "self",
 "target": "4:5",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:16",
+"act": "self",
 "target": "4:16",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "4:16",
+"act": "self",
 "target": "4:16",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "4:16",
+"act": "self",
 "target": "4:16",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdések"
 },
 {
 "site": "4:16",
+"act": "self",
 "target": "4:16",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdések"
 },
 {
 "site": "4:20",
+"act": "self",
 "target": "4:20",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontja"
 },
 {
 "site": "4:20",
+"act": "self",
 "target": "4:20",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "4:20",
+"act": "self",
 "target": "4:20",
 "sub": "1.b",
 "text": "rel: (1) bekezdés b) pontja"
 },
 {
 "site": "4:21",
+"act": "self",
 "target": "4:21",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:21",
+"act": "self",
 "target": "4:21",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
-"sub": "1",
-"text": "rel: (1) bekezdés"
+"sub": "1.b",
+"text": "rel: (1) bekezdés b)–d) pontjában"
 },
 {
 "site": "4:27",
+"act": "self",
+"target": "4:27",
+"sub": "1.c",
+"text": "rel: (1) bekezdés b)–d) pontjában"
+},
+{
+"site": "4:27",
+"act": "self",
+"target": "4:27",
+"sub": "1.d",
+"text": "rel: (1) bekezdés b)–d) pontjában"
+},
+{
+"site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "2.b",
 "text": "rel: (2) bekezdés b) pontjában"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "1",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "2",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "3",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "1.b",
 "text": "rel: (1) bekezdés b) vagy c) pontjában"
 },
 {
 "site": "4:27",
+"act": "self",
 "target": "4:27",
 "sub": "1.c",
 "text": "rel: (1) bekezdés b) vagy c) pontjában"
 },
 {
 "site": "4:36",
+"act": "self",
 "target": "4:36",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:36",
+"act": "self",
 "target": "4:36",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:43",
+"act": "self",
 "target": "4:43",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "4:43",
+"act": "self",
 "target": "4:43",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "4:44",
+"act": "self",
 "target": "4:44",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:47",
+"act": "self",
 "target": "4:47",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:60",
+"act": "self",
 "target": "4:60",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "4:61",
+"act": "self",
 "target": "4:61",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:70",
+"act": "self",
 "target": "4:70",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:70",
+"act": "self",
 "target": "4:70",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:79",
+"act": "self",
 "target": "4:79",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:83",
+"act": "self",
 "target": "4:83",
 "sub": "2",
 "text": "rel: (2)–(3) bekezdés"
 },
 {
 "site": "4:83",
+"act": "self",
 "target": "4:83",
 "sub": "3",
 "text": "rel: (2)–(3) bekezdés"
 },
 {
 "site": "4:85",
+"act": "self",
 "target": "4:85",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:94",
+"act": "self",
 "target": "4:94",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:94",
+"act": "self",
 "target": "4:94",
 "sub": "2",
 "text": "rel: (2)–(3) bekezdés"
 },
 {
 "site": "4:94",
+"act": "self",
 "target": "4:94",
 "sub": "3",
 "text": "rel: (2)–(3) bekezdés"
 },
 {
 "site": "4:95",
+"act": "self",
 "target": "4:95",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:100",
+"act": "self",
 "target": "4:100",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:101",
+"act": "self",
 "target": "4:101",
 "sub": "5",
 "text": "rel: (5) bekezdésben"
 },
 {
 "site": "4:111",
+"act": "self",
 "target": "4:111",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "4:111",
+"act": "self",
 "target": "4:111",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "4:113",
+"act": "self",
 "target": "4:113",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontja"
 },
 {
 "site": "4:114",
+"act": "self",
 "target": "4:114",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:114",
+"act": "self",
 "target": "4:114",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "4:121",
+"act": "self",
 "target": "4:121",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:124",
+"act": "self",
 "target": "4:124",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:124",
+"act": "self",
 "target": "4:124",
 "sub": "1.a",
 "text": "rel: (1) bekezdés a) pontja"
 },
 {
 "site": "4:126",
+"act": "self",
 "target": "4:126",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "4:128",
+"act": "self",
 "target": "4:128",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:135",
+"act": "self",
 "target": "4:135",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:145",
+"act": "self",
 "target": "4:145",
 "sub": "2",
 "text": "rel: (2)–(3) bekezdésben"
 },
 {
 "site": "4:145",
+"act": "self",
 "target": "4:145",
 "sub": "3",
 "text": "rel: (2)–(3) bekezdésben"
 },
 {
 "site": "4:163",
+"act": "self",
 "target": "4:163",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "4:165",
+"act": "self",
 "target": "4:165",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:169",
+"act": "self",
 "target": "4:169",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:171",
+"act": "self",
 "target": "4:171",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "4:175",
+"act": "self",
 "target": "4:175",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "4:178",
+"act": "self",
 "target": "4:178",
 "sub": "4",
 "text": "rel: (4) bekezdés"
 },
 {
 "site": "4:179",
+"act": "self",
 "target": "4:179",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:180",
+"act": "self",
 "target": "4:180",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:190",
+"act": "self",
 "target": "4:190",
 "sub": "3",
 "text": "rel: (3) bekezdés"
 },
 {
 "site": "4:199",
+"act": "self",
 "target": "4:199",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "4:211",
+"act": "self",
 "target": "4:211",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:215",
+"act": "self",
 "target": "4:215",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:217",
+"act": "self",
 "target": "4:217",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "4:220",
+"act": "self",
 "target": "4:220",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "4:231",
+"act": "self",
 "target": "4:231",
 "sub": "1.c",
 "text": "rel: (1) bekezdés c) pontjában"
 },
 {
 "site": "4:238",
+"act": "self",
 "target": "4:238",
 "sub": "2",
 "text": "rel: (2)–(3) bekezdésben"
 },
 {
 "site": "4:238",
+"act": "self",
 "target": "4:238",
 "sub": "3",
 "text": "rel: (2)–(3) bekezdésben"
 },
 {
 "site": "4:239",
+"act": "self",
 "target": "4:239",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "4:239",
+"act": "self",
 "target": "4:239",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdésben"
 },
 {
 "site": "5:28",
+"act": "self",
 "target": "5:28",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "5:29",
+"act": "self",
 "target": "5:29",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "5:39",
+"act": "self",
 "target": "5:39",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "5:64",
+"act": "self",
 "target": "5:64",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "5:95",
+"act": "self",
 "target": "5:95",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "5:95",
+"act": "self",
 "target": "5:95",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "5:95",
+"act": "self",
 "target": "5:95",
 "sub": "4",
 "text": "rel: (4) bekezdésben"
 },
 {
 "site": "5:95",
+"act": "self",
 "target": "5:95",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "5:111",
+"act": "self",
 "target": "5:111",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "5:111",
+"act": "self",
 "target": "5:111",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "5:137",
+"act": "self",
 "target": "5:137",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "5:171",
+"act": "self",
 "target": "5:171",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "5:174",
+"act": "self",
 "target": "5:174",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:20",
+"act": "self",
 "target": "6:20",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:24",
+"act": "self",
 "target": "6:24",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:35",
+"act": "self",
 "target": "6:35",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "6:35",
+"act": "self",
 "target": "6:35",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "6:41",
+"act": "self",
 "target": "6:41",
 "sub": "3",
 "text": "rel: (3) bekezdés"
 },
 {
 "site": "6:45",
+"act": "self",
 "target": "6:45",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:48",
+"act": "self",
 "target": "6:48",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:62",
+"act": "self",
 "target": "6:62",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:62",
+"act": "self",
 "target": "6:62",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:78",
+"act": "self",
 "target": "6:78",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:86",
+"act": "self",
 "target": "6:86",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:86",
+"act": "self",
 "target": "6:86",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "6:91",
+"act": "self",
 "target": "6:91",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:98",
+"act": "self",
 "target": "6:98",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:105",
+"act": "self",
 "target": "6:105",
 "sub": "3",
 "text": "rel: (3) bekezdés"
 },
 {
 "site": "6:105",
+"act": "self",
 "target": "6:105",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "6:106",
+"act": "self",
 "target": "6:106",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:106",
+"act": "self",
 "target": "6:106",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "6:121",
+"act": "self",
 "target": "6:121",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:123",
+"act": "self",
 "target": "6:123",
 "sub": "2.c",
 "text": "rel: (2) bekezdés c) pontjában"
 },
 {
 "site": "6:123",
+"act": "self",
 "target": "6:123",
 "sub": "1.c",
 "text": "rel: (1) bekezdés c) pontjának"
 },
 {
 "site": "6:156",
+"act": "self",
 "target": "6:156",
 "sub": "3",
 "text": "rel: (3) bekezdés"
 },
 {
 "site": "6:159",
+"act": "self",
 "target": "6:159",
 "sub": "4",
 "text": "rel: (4) bekezdés"
 },
 {
 "site": "6:195",
+"act": "self",
 "target": "6:195",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:197",
+"act": "self",
 "target": "6:197",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "6:198",
+"act": "self",
 "target": "6:198",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:232",
+"act": "self",
 "target": "6:232",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:258",
+"act": "self",
 "target": "6:258",
 "sub": "2.d",
 "text": "rel: (2) bekezdés d) pontjában"
 },
 {
 "site": "6:264",
+"act": "self",
 "target": "6:264",
 "sub": "2",
 "text": "rel: (2)–(4) bekezdést"
 },
 {
 "site": "6:264",
+"act": "self",
 "target": "6:264",
 "sub": "3",
 "text": "rel: (2)–(4) bekezdést"
 },
 {
 "site": "6:264",
+"act": "self",
 "target": "6:264",
 "sub": "4",
 "text": "rel: (2)–(4) bekezdést"
 },
 {
 "site": "6:265",
+"act": "self",
 "target": "6:265",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:293",
+"act": "self",
 "target": "6:293",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:295",
+"act": "self",
 "target": "6:295",
 "sub": "1",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "6:295",
+"act": "self",
 "target": "6:295",
 "sub": "2",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "6:295",
+"act": "self",
 "target": "6:295",
 "sub": "3",
 "text": "rel: (1)–(3) bekezdés"
 },
 {
 "site": "6:297",
+"act": "self",
 "target": "6:297",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:318",
+"act": "self",
 "target": "6:318",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:328",
+"act": "self",
 "target": "6:328",
 "sub": "1",
 "text": "rel: (1)–(4) bekezdésben"
 },
 {
 "site": "6:328",
+"act": "self",
 "target": "6:328",
 "sub": "2",
 "text": "rel: (1)–(4) bekezdésben"
 },
 {
 "site": "6:328",
+"act": "self",
 "target": "6:328",
 "sub": "3",
 "text": "rel: (1)–(4) bekezdésben"
 },
 {
 "site": "6:328",
+"act": "self",
 "target": "6:328",
 "sub": "4",
 "text": "rel: (1)–(4) bekezdésben"
 },
 {
 "site": "6:339",
+"act": "self",
 "target": "6:339",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:346",
+"act": "self",
 "target": "6:346",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "6:347",
+"act": "self",
 "target": "6:347",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:353",
+"act": "self",
 "target": "6:353",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:411",
+"act": "self",
 "target": "6:411",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:430",
+"act": "self",
 "target": "6:430",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:444",
+"act": "self",
 "target": "6:444",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:446",
+"act": "self",
 "target": "6:446",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:449",
+"act": "self",
 "target": "6:449",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:459",
+"act": "self",
 "target": "6:459",
 "sub": "2",
 "text": "rel: (2) bekezdésben"
 },
 {
 "site": "6:461",
+"act": "self",
 "target": "6:461",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:464",
+"act": "self",
 "target": "6:464",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:482",
+"act": "self",
 "target": "6:482",
 "sub": "2",
 "text": "rel: (2) bekezdés"
 },
 {
 "site": "6:514",
+"act": "self",
 "target": "6:514",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:528",
+"act": "self",
 "target": "6:528",
 "sub": "3",
 "text": "rel: (3) bekezdés"
 },
 {
 "site": "6:537",
+"act": "self",
 "target": "6:537",
 "sub": "1",
 "text": "rel: (1) bekezdés"
 },
 {
 "site": "6:555",
+"act": "self",
 "target": "6:555",
 "sub": "1.d",
 "text": "rel: (1) bekezdés d) pontjában"
 },
 {
 "site": "6:560",
+"act": "self",
 "target": "6:560",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "6:573",
+"act": "self",
 "target": "6:573",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "7:60",
+"act": "self",
 "target": "7:60",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "7:65",
+"act": "self",
 "target": "7:65",
 "sub": "4",
 "text": "rel: (4) bekezdés"
 },
 {
 "site": "7:65",
+"act": "self",
 "target": "7:65",
 "sub": "3",
 "text": "rel: (3) bekezdésben"
 },
 {
 "site": "7:73",
+"act": "self",
 "target": "7:73",
 "sub": "1",
 "text": "rel: (1) bekezdésben"
 },
 {
 "site": "8:2",
+"act": "self",
 "target": "8:2",
 "sub": "1",
 "text": "rel: (1)–(2) bekezdés"
 },
 {
 "site": "8:2",
+"act": "self",
 "target": "8:2",
 "sub": "2",
 "text": "rel: (1)–(2) bekezdés"
 }
 ],
-"other_act_citations": 0
+"amending_sections_skipped": 2,
+"citations_of_other_acts": 0
 }

@@ -1,0 +1,10920 @@
+{
+"act": {
+"id": "2012-100-00-00",
+"kind": "törvény",
+"title": "2012. évi C. törvény a Büntető Törvénykönyvről",
+"state": "as promulgated, Magyar Közlöny 2012/92 (2012-07-13)"
+},
+"nodes": [
+{
+"kind": "rész",
+"nr": "ÁLTALÁNOS",
+"parent": null,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "I",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "1",
+"parent": 1,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "II",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "2",
+"parent": 3,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "3",
+"parent": 3,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.a.aa",
+"2.a.ab",
+"2.a.ac",
+"2.b",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "III",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "4",
+"parent": 6,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "5",
+"parent": 6,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "6",
+"parent": 6,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "7",
+"parent": 6,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "8",
+"parent": 6,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "9",
+"parent": 6,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "10",
+"parent": 6,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "11",
+"parent": 6,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "12",
+"parent": 6,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "13",
+"parent": 6,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "14",
+"parent": 6,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "IV",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "15",
+"parent": 18,
+"subs": [
+"a",
+"b",
+"c",
+"d",
+"e",
+"f",
+"g",
+"h"
+]
+},
+{
+"kind": "szakasz",
+"nr": "16",
+"parent": 18,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "17",
+"parent": 18,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "18",
+"parent": 18,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "19",
+"parent": 18,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "20",
+"parent": 18,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "21",
+"parent": 18,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "22",
+"parent": 18,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.a.aa",
+"2.a.ab",
+"2.a.ac",
+"2.a.ad",
+"2.b",
+"2.b.ba",
+"2.b.bb",
+"2.b.bc",
+"2.b.bd",
+"2.c",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "23",
+"parent": 18,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "24",
+"parent": 18,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "V",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "25",
+"parent": 29,
+"subs": [
+"a",
+"b",
+"c",
+"d",
+"e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "26",
+"parent": 29,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "27",
+"parent": 29,
+"subs": [
+"a",
+"b",
+"c",
+"d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "28",
+"parent": 29,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "29",
+"parent": 29,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"3.e"
+]
+},
+{
+"kind": "fejezet",
+"nr": "VI",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "30",
+"parent": 35,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "31",
+"parent": 35,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "32",
+"parent": 35,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "VII",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "33",
+"parent": 39,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"2",
+"3",
+"4",
+"5",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "34",
+"parent": 39,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "35",
+"parent": 39,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "36",
+"parent": 39,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "37",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.a.aa",
+"3.a.ab",
+"3.a.ac",
+"3.a.ad",
+"3.b",
+"3.b.ba",
+"3.b.bb"
+]
+},
+{
+"kind": "szakasz",
+"nr": "38",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"4.d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "39",
+"parent": 39,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "40",
+"parent": 39,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"4",
+"4.a",
+"4.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "41",
+"parent": 39,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "42",
+"parent": 39,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "43",
+"parent": 39,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "44",
+"parent": 39,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"1.j",
+"1.k",
+"1.l",
+"1.m",
+"1.n",
+"1.o",
+"1.p",
+"1.q",
+"1.r",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "45",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7",
+"8"
+]
+},
+{
+"kind": "szakasz",
+"nr": "46",
+"parent": 39,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "47",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "48",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "49",
+"parent": 39,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "50",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "51",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "52",
+"parent": 39,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "53",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "54",
+"parent": 39,
+"subs": [
+"a",
+"b",
+"c",
+"d",
+"e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "55",
+"parent": 39,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "56",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "57",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "58",
+"parent": 39,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "59",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "60",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "61",
+"parent": 39,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"2.f",
+"2.g",
+"2.h",
+"2.i",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "62",
+"parent": 39,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "VIII",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "63",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "64",
+"parent": 70,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "65",
+"parent": 70,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "66",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "67",
+"parent": 70,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "68",
+"parent": 70,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "69",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "70",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "71",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"2.f",
+"2.g",
+"2.h",
+"2.i",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "72",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+]
+},
+{
+"kind": "szakasz",
+"nr": "73",
+"parent": 70,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "74",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"5.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "75",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "76",
+"parent": 70,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "77",
+"parent": 70,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "78",
+"parent": 70,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "IX",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "79",
+"parent": 87,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "80",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "81",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "82",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "83",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "84",
+"parent": 87,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "85",
+"parent": 87,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "86",
+"parent": 87,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "87",
+"parent": 87,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "88",
+"parent": 87,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "89",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "90",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "91",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "92",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "93",
+"parent": 87,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "94",
+"parent": 87,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "95",
+"parent": 87,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "96",
+"parent": 87,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "X",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "97",
+"parent": 106,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "98",
+"parent": 106,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "99",
+"parent": 106,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "100",
+"parent": 106,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "101",
+"parent": 106,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "102",
+"parent": 106,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "103",
+"parent": 106,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "104",
+"parent": 106,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XI",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "105",
+"parent": 115,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "106",
+"parent": 115,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "107",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "108",
+"parent": 115,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "109",
+"parent": 115,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "110",
+"parent": 115,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "111",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "112",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "113",
+"parent": 115,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "114",
+"parent": 115,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "115",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "116",
+"parent": 115,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "117",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "118",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "119",
+"parent": 115,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "120",
+"parent": 115,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "121",
+"parent": 115,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "122",
+"parent": 115,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "123",
+"parent": 115,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "124",
+"parent": 115,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "125",
+"parent": 115,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "126",
+"parent": 115,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XII",
+"parent": 0,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "127",
+"parent": 138,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "128",
+"parent": 138,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "129",
+"parent": 138,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "130",
+"parent": 138,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "131",
+"parent": 138,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "132",
+"parent": 138,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "133",
+"parent": 138,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "134",
+"parent": 138,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "135",
+"parent": 138,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "136",
+"parent": 138,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "137",
+"parent": 138,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "138",
+"parent": 138,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "139",
+"parent": 138,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "140",
+"parent": 138,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "141",
+"parent": 138,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "rész",
+"nr": "KÜLÖNÖS",
+"parent": null,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "142",
+"parent": 155,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "143",
+"parent": 155,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "144",
+"parent": 155,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "145",
+"parent": 155,
+"subs": [
+"a",
+"b",
+"b.ba",
+"b.bb",
+"b.bc"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XIV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "146",
+"parent": 160,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "147",
+"parent": 160,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "148",
+"parent": 160,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "149",
+"parent": 160,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "150",
+"parent": 160,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "151",
+"parent": 160,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "152",
+"parent": 160,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "153",
+"parent": 160,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"5.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "154",
+"parent": 160,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "155",
+"parent": 160,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "156",
+"parent": 160,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "157",
+"parent": 160,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "158",
+"parent": 160,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "159",
+"parent": 160,
+"subs": [
+"a",
+"b",
+"b.ba",
+"b.bb",
+"b.bc"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "160",
+"parent": 175,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"2.f",
+"2.g",
+"2.h",
+"2.i",
+"2.j",
+"2.k",
+"3",
+"4",
+"5",
+"6",
+"6.a",
+"6.b",
+"6.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "161",
+"parent": 175,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "162",
+"parent": 175,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "163",
+"parent": 175,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "164",
+"parent": 175,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"6",
+"6.a",
+"6.b",
+"6.c",
+"6.d",
+"6.e",
+"7",
+"8",
+"9",
+"9.a",
+"9.b",
+"9.c",
+"10"
+]
+},
+{
+"kind": "szakasz",
+"nr": "165",
+"parent": 175,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "166",
+"parent": 175,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "167",
+"parent": 175,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XVI",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "168",
+"parent": 184,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "169",
+"parent": 184,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "170",
+"parent": 184,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "171",
+"parent": 184,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "172",
+"parent": 184,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"2.f",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "173",
+"parent": 184,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "174",
+"parent": 184,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "175",
+"parent": 184,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XVII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "176",
+"parent": 193,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "177",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.c.ca",
+"1.c.cb",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "178",
+"parent": 193,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.a.aa",
+"2.a.ab",
+"2.a.ac",
+"2.b",
+"2.c",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "179",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.a.aa",
+"3.a.ab",
+"3.a.ac",
+"3.b",
+"3.c",
+"4",
+"5",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "180",
+"parent": 193,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "181",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "182",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "183",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"3.e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "184",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "185",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "186",
+"parent": 193,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5",
+"5.a",
+"5.b",
+"5.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "187",
+"parent": 193,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "188",
+"parent": 193,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "189",
+"parent": 193,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XVIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "190",
+"parent": 208,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "191",
+"parent": 208,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "192",
+"parent": 208,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"3.e",
+"3.f",
+"3.g",
+"3.h",
+"3.i",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"5.a",
+"5.b",
+"5.c",
+"5.d",
+"6",
+"6.a",
+"6.b",
+"6.c",
+"7",
+"8"
+]
+},
+{
+"kind": "szakasz",
+"nr": "193",
+"parent": 208,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "194",
+"parent": 208,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"2.f",
+"2.g",
+"2.h",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "195",
+"parent": 208,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XIX",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "196",
+"parent": 215,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "197",
+"parent": 215,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"4.a",
+"4.b",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "198",
+"parent": 215,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "199",
+"parent": 215,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "200",
+"parent": 215,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "201",
+"parent": 215,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "202",
+"parent": 215,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "203",
+"parent": 215,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "204",
+"parent": 215,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"5.c",
+"6",
+"7",
+"7.a",
+"7.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "205",
+"parent": 215,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "206",
+"parent": 215,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "207",
+"parent": 215,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XX",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "208",
+"parent": 228,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "209",
+"parent": 228,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "210",
+"parent": 228,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "211",
+"parent": 228,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "212",
+"parent": 228,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "213",
+"parent": 228,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "214",
+"parent": 228,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXI",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "215",
+"parent": 236,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "216",
+"parent": 236,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"3.e",
+"3.f",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "217",
+"parent": 236,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "218",
+"parent": 236,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "219",
+"parent": 236,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "220",
+"parent": 236,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "221",
+"parent": 236,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"3.a",
+"3.b",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "222",
+"parent": 236,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"3.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "223",
+"parent": 236,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "224",
+"parent": 236,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "225",
+"parent": 236,
+"subs": [
+"1",
+"2",
+"2.a",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "226",
+"parent": 236,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "227",
+"parent": 236,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "228",
+"parent": 236,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "229",
+"parent": 236,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "230",
+"parent": 236,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "231",
+"parent": 236,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "232",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "233",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "234",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "235",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "236",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "237",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "238",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "239",
+"parent": 254,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "240",
+"parent": 254,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "241",
+"parent": 264,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "242",
+"parent": 264,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "243",
+"parent": 264,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "244",
+"parent": 264,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "245",
+"parent": 264,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "246",
+"parent": 264,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "247",
+"parent": 264,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "248",
+"parent": 264,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"4",
+"4.a",
+"4.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "249",
+"parent": 264,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "250",
+"parent": 264,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "251",
+"parent": 264,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "252",
+"parent": 264,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "253",
+"parent": 264,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXIV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "254",
+"parent": 278,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "255",
+"parent": 278,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "256",
+"parent": 278,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "257",
+"parent": 278,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "258",
+"parent": 278,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "259",
+"parent": 278,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "260",
+"parent": 278,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "261",
+"parent": 278,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "262",
+"parent": 278,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "263",
+"parent": 278,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "264",
+"parent": 278,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "265",
+"parent": 290,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "266",
+"parent": 290,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "267",
+"parent": 290,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXVI",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "268",
+"parent": 294,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "269",
+"parent": 294,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "270",
+"parent": 294,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "271",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "272",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "273",
+"parent": 294,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "274",
+"parent": 294,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "275",
+"parent": 294,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "276",
+"parent": 294,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "277",
+"parent": 294,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "278",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "279",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "280",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "281",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.a.aa",
+"4.a.ab",
+"4.a.ac",
+"4.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "282",
+"parent": 294,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "283",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "284",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "285",
+"parent": 294,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "286",
+"parent": 294,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "287",
+"parent": 294,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "288",
+"parent": 294,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "289",
+"parent": 294,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXVII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "290",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "291",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "292",
+"parent": 317,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "293",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "294",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.a.aa",
+"3.a.ab",
+"3.a.ac",
+"3.b",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "295",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "296",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "297",
+"parent": 317,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "298",
+"parent": 317,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "299",
+"parent": 317,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "300",
+"parent": 317,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXVIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "301",
+"parent": 329,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "302",
+"parent": 329,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "303",
+"parent": 329,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "304",
+"parent": 329,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "305",
+"parent": 329,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "306",
+"parent": 329,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "307",
+"parent": 329,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "308",
+"parent": 329,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "309",
+"parent": 329,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXIX",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "310",
+"parent": 339,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"4",
+"5",
+"6",
+"7"
+]
+},
+{
+"kind": "szakasz",
+"nr": "311",
+"parent": 339,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "312",
+"parent": 339,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "313",
+"parent": 339,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXX",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "314",
+"parent": 344,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"4.d",
+"4.e",
+"4.f",
+"4.g",
+"4.h",
+"4.i"
+]
+},
+{
+"kind": "szakasz",
+"nr": "315",
+"parent": 344,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "316",
+"parent": 344,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "317",
+"parent": 344,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "318",
+"parent": 344,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "319",
+"parent": 344,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "320",
+"parent": 344,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "321",
+"parent": 344,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "322",
+"parent": 344,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "323",
+"parent": 344,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "324",
+"parent": 344,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "325",
+"parent": 344,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXXI",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "326",
+"parent": 357,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"5.a",
+"5.b",
+"6",
+"7"
+]
+},
+{
+"kind": "szakasz",
+"nr": "327",
+"parent": 357,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"5",
+"5.a",
+"5.b",
+"5.c",
+"5.d",
+"5.e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "328",
+"parent": 357,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "329",
+"parent": 357,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"5.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "330",
+"parent": 357,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXXII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "331",
+"parent": 363,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "332",
+"parent": 363,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "333",
+"parent": 363,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "334",
+"parent": 363,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "335",
+"parent": 363,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "336",
+"parent": 363,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "337",
+"parent": 363,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "338",
+"parent": 363,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "339",
+"parent": 363,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "340",
+"parent": 363,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"4.d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "341",
+"parent": 363,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXXIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "342",
+"parent": 375,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "343",
+"parent": 375,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "344",
+"parent": 375,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "345",
+"parent": 375,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "346",
+"parent": 375,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "347",
+"parent": 375,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "348",
+"parent": 375,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "349",
+"parent": 375,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXXIV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "350",
+"parent": 384,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "351",
+"parent": 384,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "352",
+"parent": 384,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "353",
+"parent": 384,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"3.e",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "354",
+"parent": 384,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "355",
+"parent": 384,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "356",
+"parent": 384,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "357",
+"parent": 384,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "358",
+"parent": 384,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "359",
+"parent": 384,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.a.aa",
+"2.a.ab",
+"2.b",
+"2.b.ba",
+"2.b.bb",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "360",
+"parent": 384,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "361",
+"parent": 384,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "362",
+"parent": 384,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "363",
+"parent": 384,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "364",
+"parent": 384,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXXV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "365",
+"parent": 400,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"3.e",
+"3.f",
+"3.g",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "366",
+"parent": 400,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"3.a",
+"3.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "367",
+"parent": 400,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "368",
+"parent": 400,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "369",
+"parent": 400,
+"subs": []
+},
+{
+"kind": "fejezet",
+"nr": "XXXVI",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "370",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.b.ba",
+"2.b.bb",
+"2.b.bc",
+"2.b.bd",
+"2.b.be",
+"2.b.bf",
+"2.b.bg",
+"2.b.bh",
+"2.b.bi",
+"3",
+"3.a",
+"3.b",
+"3.b.ba",
+"3.b.bb",
+"3.b.bc",
+"3.b.bd",
+"3.b.be",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "371",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.b.ba",
+"2.b.bb",
+"3",
+"3.a",
+"3.b",
+"3.b.ba",
+"3.b.bb",
+"3.b.bc",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"6",
+"7"
+]
+},
+{
+"kind": "szakasz",
+"nr": "372",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.b.ba",
+"2.b.bb",
+"2.b.bc",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "373",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.b.ba",
+"2.b.bb",
+"2.b.bc",
+"2.b.bd",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b",
+"7"
+]
+},
+{
+"kind": "szakasz",
+"nr": "374",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.b.ba",
+"3.b.bb",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "375",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "376",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "377",
+"parent": 406,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "378",
+"parent": 406,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "379",
+"parent": 406,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"3.d",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "380",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "381",
+"parent": 406,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "382",
+"parent": 406,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "383",
+"parent": 406,
+"subs": [
+"a",
+"b",
+"c",
+"d",
+"d.da",
+"d.db",
+"d.dc"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXXVII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "384",
+"parent": 421,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"2.f"
+]
+},
+{
+"kind": "szakasz",
+"nr": "385",
+"parent": 421,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "386",
+"parent": 421,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "387",
+"parent": 421,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "388",
+"parent": 421,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"3.c",
+"4",
+"4.a",
+"4.a.aa",
+"4.a.ab",
+"4.a.ac",
+"4.a.ad",
+"4.a.ae",
+"4.a.af",
+"4.a.ag",
+"4.a.ah",
+"4.b"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXXVIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "389",
+"parent": 427,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"5.c",
+"5.d",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "390",
+"parent": 427,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "391",
+"parent": 427,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"5",
+"5.a",
+"5.a.aa",
+"5.a.ab",
+"5.a.ac",
+"5.a.ad",
+"5.a.ae",
+"5.a.af",
+"5.b",
+"5.c",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "392",
+"parent": 427,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "393",
+"parent": 427,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "394",
+"parent": 427,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XXXIX",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "395",
+"parent": 434,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "396",
+"parent": 434,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"5",
+"5.a",
+"5.b",
+"6",
+"7",
+"8",
+"9",
+"9.a",
+"9.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "397",
+"parent": 434,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "398",
+"parent": 434,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"3.a",
+"3.a.aa",
+"3.a.ab",
+"3.a.ac",
+"3.a.ad",
+"3.a.ae",
+"3.a.af",
+"3.b"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XL",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "399",
+"parent": 439,
+"subs": [
+"1",
+"1.a",
+"1.a.aa",
+"1.a.ab",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"4.d",
+"4.e",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "400",
+"parent": 439,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "401",
+"parent": 439,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "402",
+"parent": 439,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XLI",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "403",
+"parent": 444,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "404",
+"parent": 444,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"3",
+"3.a",
+"3.b",
+"4",
+"5",
+"5.a",
+"5.b",
+"5.c",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "405",
+"parent": 444,
+"subs": [
+"1",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "406",
+"parent": 444,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "407",
+"parent": 444,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "408",
+"parent": 444,
+"subs": [
+"a",
+"b",
+"c",
+"d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "409",
+"parent": 444,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "410",
+"parent": 444,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "411",
+"parent": 444,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "412",
+"parent": 444,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "413",
+"parent": 444,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "414",
+"parent": 444,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b",
+"2.c"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XLII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "415",
+"parent": 457,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "416",
+"parent": 457,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "417",
+"parent": 457,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.a.aa",
+"4.a.ab",
+"4.a.ac",
+"4.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "418",
+"parent": 457,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "419",
+"parent": 457,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "420",
+"parent": 457,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"5",
+"6"
+]
+},
+{
+"kind": "szakasz",
+"nr": "421",
+"parent": 457,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XLIII",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "422",
+"parent": 465,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c",
+"4.d"
+]
+},
+{
+"kind": "szakasz",
+"nr": "423",
+"parent": 465,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "424",
+"parent": 465,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XLIV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "425",
+"parent": 469,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "426",
+"parent": 469,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "427",
+"parent": 469,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "428",
+"parent": 469,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "429",
+"parent": 469,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "430",
+"parent": 469,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "431",
+"parent": 469,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "432",
+"parent": 469,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "433",
+"parent": 469,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "fejezet",
+"nr": "XLV",
+"parent": 154,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "434",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.e",
+"3",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "435",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "436",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"3",
+"4",
+"4.a",
+"4.b",
+"4.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "437",
+"parent": 479,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "438",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"4"
+]
+},
+{
+"kind": "szakasz",
+"nr": "439",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "440",
+"parent": 479,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "441",
+"parent": 479,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "442",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"6",
+"7",
+"8"
+]
+},
+{
+"kind": "szakasz",
+"nr": "443",
+"parent": 479,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "444",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"5"
+]
+},
+{
+"kind": "szakasz",
+"nr": "445",
+"parent": 479,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b",
+"6.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "446",
+"parent": 479,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "447",
+"parent": 479,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "448",
+"parent": 479,
+"subs": [
+"1",
+"2"
+]
+},
+{
+"kind": "szakasz",
+"nr": "449",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "450",
+"parent": 479,
+"subs": [
+"a",
+"b",
+"c",
+"d",
+"e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "451",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "452",
+"parent": 479,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "453",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "454",
+"parent": 479,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "455",
+"parent": 479,
+"subs": [
+"a",
+"b",
+"c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "456",
+"parent": 479,
+"subs": [
+"a",
+"b",
+"c",
+"d",
+"e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "457",
+"parent": 479,
+"subs": [
+"1",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "458",
+"parent": 479,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "rész",
+"nr": "ZÁRÓ",
+"parent": null,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "459",
+"parent": 505,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"1.j",
+"1.k",
+"1.l",
+"1.m",
+"1.n",
+"1.o",
+"2",
+"3",
+"4",
+"5",
+"5.a",
+"5.b",
+"6",
+"6.a",
+"6.b",
+"6.c",
+"6.d",
+"6.e"
+]
+},
+{
+"kind": "szakasz",
+"nr": "460",
+"parent": 505,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"1.c",
+"2",
+"2.a",
+"2.b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "461",
+"parent": 505,
+"subs": [
+"1",
+"1.a",
+"1.a.aa",
+"1.a.ab",
+"1.a.ac",
+"1.a.ad",
+"1.a.ae",
+"1.a.af",
+"1.a.ag",
+"1.a.ah",
+"1.a.ai",
+"1.a.aj",
+"1.a.ak",
+"1.b",
+"1.c",
+"2",
+"3",
+"3.a",
+"3.b",
+"4",
+"4.a",
+"4.b",
+"4.c"
+]
+},
+{
+"kind": "szakasz",
+"nr": "462",
+"parent": 505,
+"subs": [
+"1",
+"1.a",
+"1.b",
+"2",
+"2.a",
+"2.b",
+"2.c",
+"2.d",
+"2.d.da",
+"2.d.db",
+"2.e",
+"2.f",
+"3"
+]
+},
+{
+"kind": "szakasz",
+"nr": "463",
+"parent": 505,
+"subs": []
+},
+{
+"kind": "szakasz",
+"nr": "464",
+"parent": 505,
+"subs": [
+"a",
+"b"
+]
+},
+{
+"kind": "szakasz",
+"nr": "465",
+"parent": 505,
+"subs": [
+"1",
+"1.a",
+"1.a.aa",
+"1.a.ab",
+"1.b",
+"1.c",
+"1.d",
+"1.e",
+"1.f",
+"1.g",
+"1.h",
+"1.i",
+"2",
+"2.a",
+"2.a.aa",
+"2.a.ab",
+"2.b",
+"2.c",
+"2.c.ca",
+"2.c.cb"
+]
+}
+],
+"refs": [
+{
+"site": "1",
+"act": "self",
+"target": "2",
+"sub": "",
+"text": "2. § (2) bekezdés"
+},
+{
+"site": "2",
+"act": "self",
+"target": "2",
+"sub": "2",
+"text": "rel: (2)–(3) bekezdésben"
+},
+{
+"site": "2",
+"act": "self",
+"target": "2",
+"sub": "3",
+"text": "rel: (2)–(3) bekezdésben"
+},
+{
+"site": "3",
+"act": "self",
+"target": "3",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "10",
+"act": "self",
+"target": "10",
+"sub": "4",
+"text": "rel: (4) bekezdésben"
+},
+{
+"site": "11",
+"act": "self",
+"target": "11",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "16",
+"act": "self",
+"target": "160",
+"sub": "",
+"text": "160. § (1)–(2) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "161",
+"sub": "",
+"text": "161. §"
+},
+{
+"site": "16",
+"act": "self",
+"target": "164",
+"sub": "",
+"text": "164. § (8) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "365",
+"sub": "",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "16",
+"act": "self",
+"target": "366",
+"sub": "",
+"text": "366. § (2)–(3) bekezdés"
+},
+{
+"site": "18",
+"act": "self",
+"target": "17",
+"sub": "",
+"text": "17. §"
+},
+{
+"site": "26",
+"act": "self",
+"target": "26",
+"sub": "2",
+"text": "rel: (2)–(3) bekezdésben"
+},
+{
+"site": "26",
+"act": "self",
+"target": "26",
+"sub": "3",
+"text": "rel: (2)–(3) bekezdésben"
+},
+{
+"site": "29",
+"act": "self",
+"target": "29",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "29",
+"act": "self",
+"target": "29",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "29",
+"act": "self",
+"target": "29",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "29",
+"act": "self",
+"target": "29",
+"sub": "1",
+"text": "rel: (1) vagy (2) bekezdést"
+},
+{
+"site": "29",
+"act": "self",
+"target": "29",
+"sub": "2",
+"text": "rel: (1) vagy (2) bekezdést"
+},
+{
+"site": "33",
+"act": "self",
+"target": "33",
+"sub": "5",
+"text": "rel: (5) és (6) bekezdésben"
+},
+{
+"site": "33",
+"act": "self",
+"target": "33",
+"sub": "6",
+"text": "rel: (5) és (6) bekezdésben"
+},
+{
+"site": "35",
+"act": "self",
+"target": "44",
+"sub": "",
+"text": "44. § (1)–(2) bekezdése"
+},
+{
+"site": "35",
+"act": "self",
+"target": "90",
+"sub": "",
+"text": "90. § (2) bekezdése"
+},
+{
+"site": "37",
+"act": "self",
+"target": "314",
+"sub": "",
+"text": "314. § (1)–(2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "315",
+"sub": "",
+"text": "315–316. §"
+},
+{
+"site": "37",
+"act": "self",
+"target": "316",
+"sub": "",
+"text": "315–316. §"
+},
+{
+"site": "37",
+"act": "self",
+"target": "318",
+"sub": "",
+"text": "318. § (1)–(2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "320",
+"sub": "",
+"text": "320. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "321",
+"sub": "",
+"text": "321. § (1) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "324",
+"sub": "",
+"text": "324. §"
+},
+{
+"site": "37",
+"act": "self",
+"target": "325",
+"sub": "",
+"text": "325. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "326",
+"sub": "",
+"text": "326. § (1)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "329",
+"sub": "",
+"text": "329. § (1)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "330",
+"sub": "",
+"text": "330. § (1)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "160",
+"sub": "",
+"text": "160. § (2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "176",
+"sub": "",
+"text": "176. § (2)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "177",
+"sub": "",
+"text": "177. § (1)–(2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "178",
+"sub": "",
+"text": "178. § (2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "179",
+"sub": "",
+"text": "179. § (2) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "190",
+"sub": "",
+"text": "190. § (2)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "192",
+"sub": "",
+"text": "192. § (2)–(6) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "197",
+"sub": "",
+"text": "197. § (2)–(4) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "322",
+"sub": "",
+"text": "322. § (2)–(3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "327",
+"sub": "",
+"text": "327. § (3) bekezdés"
+},
+{
+"site": "37",
+"act": "self",
+"target": "365",
+"sub": "",
+"text": "365. § (3)–(4) bekezdés"
+},
+{
+"site": "38",
+"act": "self",
+"target": "38",
+"sub": "4",
+"text": "rel: (4) bekezdésben"
+},
+{
+"site": "39",
+"act": "self",
+"target": "38",
+"sub": "",
+"text": "38. § (3) bekezdés"
+},
+{
+"site": "40",
+"act": "self",
+"target": "40",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "41",
+"act": "self",
+"target": "81",
+"sub": "",
+"text": "81. § (4) bekezdése"
+},
+{
+"site": "41",
+"act": "self",
+"target": "90",
+"sub": "",
+"text": "90. § (2) bekezdése"
+},
+{
+"site": "44",
+"act": "self",
+"target": "142",
+"sub": "",
+"text": "142. § (1) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "143",
+"sub": "",
+"text": "143. § (1) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "144",
+"sub": "",
+"text": "144. § (1) és (3) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "148",
+"sub": "",
+"text": "148. § (2) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "149",
+"sub": "",
+"text": "149. § (1)–(2) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "155",
+"sub": "",
+"text": "155. § (1) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "158",
+"sub": "",
+"text": "158. §"
+},
+{
+"site": "44",
+"act": "self",
+"target": "160",
+"sub": "",
+"text": "160. § (2) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "190",
+"sub": "",
+"text": "190. § (3)–(4) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "192",
+"sub": "",
+"text": "192. § (6) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "254",
+"sub": "",
+"text": "254. § (1) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "257",
+"sub": "",
+"text": "257. § (2) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "284",
+"sub": "",
+"text": "284. § (4) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "314",
+"sub": "",
+"text": "314. § (1) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "320",
+"sub": "",
+"text": "320. § (2) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "322",
+"sub": "",
+"text": "322. § (3) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "442",
+"sub": "",
+"text": "442. § (4) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "445",
+"sub": "",
+"text": "445. § (5) bekezdés"
+},
+{
+"site": "44",
+"act": "self",
+"target": "44",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "45",
+"act": "self",
+"target": "45",
+"sub": "1",
+"text": "rel: (1), (2), (4) és (5) bekezdés"
+},
+{
+"site": "45",
+"act": "self",
+"target": "45",
+"sub": "2",
+"text": "rel: (1), (2), (4) és (5) bekezdés"
+},
+{
+"site": "45",
+"act": "self",
+"target": "45",
+"sub": "4",
+"text": "rel: (1), (2), (4) és (5) bekezdés"
+},
+{
+"site": "45",
+"act": "self",
+"target": "45",
+"sub": "5",
+"text": "rel: (1), (2), (4) és (5) bekezdés"
+},
+{
+"site": "52",
+"act": "self",
+"target": "52",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontja"
+},
+{
+"site": "61",
+"act": "self",
+"target": "61",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "66",
+"act": "self",
+"target": "66",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "70",
+"act": "self",
+"target": "69",
+"sub": "",
+"text": "69. § (1) bekezdés"
+},
+{
+"site": "71",
+"act": "self",
+"target": "71",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "72",
+"act": "self",
+"target": "72",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) és c) pontja"
+},
+{
+"site": "72",
+"act": "self",
+"target": "72",
+"sub": "1.c",
+"text": "rel: (1) bekezdés a) és c) pontja"
+},
+{
+"site": "73",
+"act": "self",
+"target": "72",
+"sub": "",
+"text": "72. § (1) bekezdés a) és c) pontjában"
+},
+{
+"site": "74",
+"act": "self",
+"target": "74",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "74",
+"act": "self",
+"target": "74",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "74",
+"act": "self",
+"target": "74",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b) pontja"
+},
+{
+"site": "74",
+"act": "self",
+"target": "74",
+"sub": "1.c",
+"text": "rel: (1) bekezdés c) pontja"
+},
+{
+"site": "74",
+"act": "self",
+"target": "74",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b) és c) pontja"
+},
+{
+"site": "74",
+"act": "self",
+"target": "74",
+"sub": "1.c",
+"text": "rel: (1) bekezdés b) és c) pontja"
+},
+{
+"site": "75",
+"act": "self",
+"target": "74",
+"sub": "",
+"text": "74. § (1) bekezdése"
+},
+{
+"site": "75",
+"act": "self",
+"target": "74",
+"sub": "",
+"text": "74. § (5) bekezdés b) pontjában"
+},
+{
+"site": "80",
+"act": "self",
+"target": "80",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "81",
+"act": "self",
+"target": "81",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "82",
+"act": "self",
+"target": "82",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "82",
+"act": "self",
+"target": "82",
+"sub": "2.d",
+"text": "rel: (2) bekezdés d) pontja"
+},
+{
+"site": "82",
+"act": "self",
+"target": "82",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "82",
+"act": "self",
+"target": "82",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "83",
+"act": "self",
+"target": "82",
+"sub": "",
+"text": "82. §"
+},
+{
+"site": "83",
+"act": "self",
+"target": "83",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "84",
+"act": "self",
+"target": "83",
+"sub": "",
+"text": "83. § (1)–(2) bekezdés"
+},
+{
+"site": "86",
+"act": "self",
+"target": "86",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "86",
+"act": "self",
+"target": "86",
+"sub": "2",
+"text": "rel: (2) és (3) bekezdés"
+},
+{
+"site": "86",
+"act": "self",
+"target": "86",
+"sub": "3",
+"text": "rel: (2) és (3) bekezdés"
+},
+{
+"site": "87",
+"act": "self",
+"target": "86",
+"sub": "",
+"text": "86. § (1) bekezdésében"
+},
+{
+"site": "89",
+"act": "self",
+"target": "81",
+"sub": "",
+"text": "81. § (3) bekezdése"
+},
+{
+"site": "89",
+"act": "self",
+"target": "83",
+"sub": "",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "89",
+"act": "self",
+"target": "82",
+"sub": "",
+"text": "82. § (1) bekezdése"
+},
+{
+"site": "89",
+"act": "self",
+"target": "89",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "90",
+"act": "self",
+"target": "33",
+"sub": "",
+"text": "33. § (4) bekezdése"
+},
+{
+"site": "90",
+"act": "self",
+"target": "82",
+"sub": "",
+"text": "82. § (1) bekezdése"
+},
+{
+"site": "91",
+"act": "self",
+"target": "81",
+"sub": "",
+"text": "81. § (3) bekezdése"
+},
+{
+"site": "91",
+"act": "self",
+"target": "83",
+"sub": "",
+"text": "83. § (1)–(2) bekezdése"
+},
+{
+"site": "92",
+"act": "self",
+"target": "92",
+"sub": "2",
+"text": "rel: (2) és (3) bekezdés"
+},
+{
+"site": "92",
+"act": "self",
+"target": "92",
+"sub": "3",
+"text": "rel: (2) és (3) bekezdés"
+},
+{
+"site": "95",
+"act": "self",
+"target": "95",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "101",
+"act": "self",
+"target": "100",
+"sub": "",
+"text": "100. § (1) bekezdés f)–i) pontjaiban"
+},
+{
+"site": "107",
+"act": "self",
+"target": "29",
+"sub": "",
+"text": "29. § (1) bekezdésében"
+},
+{
+"site": "109",
+"act": "self",
+"target": "109",
+"sub": "2",
+"text": "rel: (2)–(3) bekezdésben"
+},
+{
+"site": "109",
+"act": "self",
+"target": "109",
+"sub": "3",
+"text": "rel: (2)–(3) bekezdésben"
+},
+{
+"site": "110",
+"act": "self",
+"target": "110",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "113",
+"act": "self",
+"target": "112",
+"sub": "",
+"text": "112. §"
+},
+{
+"site": "116",
+"act": "self",
+"target": "66",
+"sub": "",
+"text": "66. § (1) bekezdésében"
+},
+{
+"site": "121",
+"act": "self",
+"target": "122",
+"sub": "",
+"text": "122. §-ban"
+},
+{
+"site": "123",
+"act": "self",
+"target": "109",
+"sub": "",
+"text": "109. § (3) bekezdés a) pontja"
+},
+{
+"site": "123",
+"act": "self",
+"target": "109",
+"sub": "",
+"text": "109. § (2) bekezdés a) pontja"
+},
+{
+"site": "123",
+"act": "self",
+"target": "109",
+"sub": "",
+"text": "109. § (2) bekezdés b) pontja"
+},
+{
+"site": "123",
+"act": "self",
+"target": "81",
+"sub": "",
+"text": "81. § (4) bekezdése"
+},
+{
+"site": "123",
+"act": "self",
+"target": "90",
+"sub": "",
+"text": "90. § (2) bekezdése"
+},
+{
+"site": "123",
+"act": "self",
+"target": "106",
+"sub": "",
+"text": "106. §-ban"
+},
+{
+"site": "123",
+"act": "self",
+"target": "109",
+"sub": "3.b",
+"text": "cont: (3) bekezdés b) pontja"
+},
+{
+"site": "123",
+"act": "self",
+"target": "109",
+"sub": "3.c",
+"text": "cont: (3) bekezdés c) pontja"
+},
+{
+"site": "123",
+"act": "self",
+"target": "123",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) és b) pontjában"
+},
+{
+"site": "123",
+"act": "self",
+"target": "123",
+"sub": "1.b",
+"text": "rel: (1) bekezdés a) és b) pontjában"
+},
+{
+"site": "128",
+"act": "self",
+"target": "128",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjának"
+},
+{
+"site": "128",
+"act": "self",
+"target": "128",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b) pontjának"
+},
+{
+"site": "131",
+"act": "self",
+"target": "66",
+"sub": "",
+"text": "66. § (1) bekezdésben"
+},
+{
+"site": "133",
+"act": "self",
+"target": "132",
+"sub": "",
+"text": "132. §"
+},
+{
+"site": "143",
+"act": "self",
+"target": "143",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "144",
+"act": "self",
+"target": "144",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "144",
+"act": "self",
+"target": "144",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "144",
+"act": "self",
+"target": "144",
+"sub": "2",
+"text": "rel: (2)–(3) bekezdés"
+},
+{
+"site": "144",
+"act": "self",
+"target": "144",
+"sub": "3",
+"text": "rel: (2)–(3) bekezdés"
+},
+{
+"site": "146",
+"act": "self",
+"target": "146",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "149",
+"act": "self",
+"target": "149",
+"sub": "1",
+"text": "rel: (1) vagy (2) bekezdésben"
+},
+{
+"site": "149",
+"act": "self",
+"target": "149",
+"sub": "2",
+"text": "rel: (1) vagy (2) bekezdésben"
+},
+{
+"site": "151",
+"act": "self",
+"target": "151",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "152",
+"act": "self",
+"target": "152",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "153",
+"act": "self",
+"target": "153",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "153",
+"act": "self",
+"target": "153",
+"sub": "2.b",
+"text": "rel: (2) bekezdés b) pontjában"
+},
+{
+"site": "153",
+"act": "self",
+"target": "153",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "155",
+"act": "self",
+"target": "155",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "160",
+"act": "self",
+"target": "142",
+"sub": "",
+"text": "142. § (1) bekezdés a) pont"
+},
+{
+"site": "160",
+"act": "self",
+"target": "161",
+"sub": "",
+"text": "161. §"
+},
+{
+"site": "160",
+"act": "self",
+"target": "190",
+"sub": "",
+"text": "190. § (4) bekezdés"
+},
+{
+"site": "160",
+"act": "self",
+"target": "445",
+"sub": "",
+"text": "445. § (5) bekezdés a) pont"
+},
+{
+"site": "160",
+"act": "self",
+"target": "314",
+"sub": "",
+"text": "314. § (1) bekezdés"
+},
+{
+"site": "160",
+"act": "self",
+"target": "320",
+"sub": "",
+"text": "320. § (2) bekezdés"
+},
+{
+"site": "160",
+"act": "self",
+"target": "442",
+"sub": "",
+"text": "442. § (4) bekezdés"
+},
+{
+"site": "160",
+"act": "self",
+"target": "160",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "160",
+"act": "self",
+"target": "160",
+"sub": "2.h",
+"text": "rel: (2) bekezdés h) pontja"
+},
+{
+"site": "164",
+"act": "self",
+"target": "164",
+"sub": "3",
+"text": "rel: (3) vagy (6) bekezdésben"
+},
+{
+"site": "164",
+"act": "self",
+"target": "164",
+"sub": "6",
+"text": "rel: (3) vagy (6) bekezdésben"
+},
+{
+"site": "164",
+"act": "self",
+"target": "164",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "164",
+"act": "self",
+"target": "164",
+"sub": "6.b",
+"text": "rel: (6) bekezdés b)–c) pontjában"
+},
+{
+"site": "164",
+"act": "self",
+"target": "164",
+"sub": "6.c",
+"text": "rel: (6) bekezdés b)–c) pontjában"
+},
+{
+"site": "164",
+"act": "self",
+"target": "164",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "165",
+"act": "self",
+"target": "165",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "165",
+"act": "self",
+"target": "165",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "166",
+"act": "self",
+"target": "166",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "166",
+"act": "self",
+"target": "166",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "166",
+"act": "self",
+"target": "166",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "168",
+"act": "self",
+"target": "168",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "172",
+"act": "self",
+"target": "172",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "173",
+"act": "self",
+"target": "173",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "174",
+"act": "self",
+"target": "174",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "175",
+"act": "self",
+"target": "175",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "175",
+"act": "self",
+"target": "175",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "175",
+"act": "self",
+"target": "175",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "175",
+"act": "self",
+"target": "175",
+"sub": "2",
+"text": "rel: (2) és (3) bekezdésben"
+},
+{
+"site": "175",
+"act": "self",
+"target": "175",
+"sub": "3",
+"text": "rel: (2) és (3) bekezdésben"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "2.b",
+"text": "rel: (2) bekezdés b)–c) pontjában"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "2.c",
+"text": "rel: (2) bekezdés b)–c) pontjában"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "176",
+"act": "self",
+"target": "176",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "177",
+"act": "self",
+"target": "177",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "177",
+"act": "self",
+"target": "177",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "177",
+"act": "self",
+"target": "177",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "177",
+"act": "self",
+"target": "177",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "178",
+"act": "self",
+"target": "178",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "178",
+"act": "self",
+"target": "178",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "178",
+"act": "self",
+"target": "178",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "178",
+"act": "self",
+"target": "178",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "178",
+"act": "self",
+"target": "178",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "178",
+"act": "self",
+"target": "178",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "1",
+"text": "rel: (1) és (2) bekezdésben"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "2",
+"text": "rel: (1) és (2) bekezdésben"
+},
+{
+"site": "179",
+"act": "self",
+"target": "179",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "178",
+"sub": "",
+"text": "178. § (1) és (5)–(6) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "179",
+"sub": "",
+"text": "179. § (1)–(2) és (6) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "180",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "180",
+"act": "self",
+"target": "180",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "181",
+"act": "self",
+"target": "181",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "182",
+"act": "self",
+"target": "182",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "182",
+"act": "self",
+"target": "182",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "182",
+"act": "self",
+"target": "182",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjában"
+},
+{
+"site": "182",
+"act": "self",
+"target": "182",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "185",
+"act": "self",
+"target": "185",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) vagy b) pontjában"
+},
+{
+"site": "185",
+"act": "self",
+"target": "185",
+"sub": "1.b",
+"text": "rel: (1) bekezdés a) vagy b) pontjában"
+},
+{
+"site": "185",
+"act": "self",
+"target": "185",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "185",
+"act": "self",
+"target": "185",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "185",
+"act": "self",
+"target": "185",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "186",
+"act": "self",
+"target": "186",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) és b) pontjaiban"
+},
+{
+"site": "186",
+"act": "self",
+"target": "186",
+"sub": "1.b",
+"text": "rel: (1) bekezdés a) és b) pontjaiban"
+},
+{
+"site": "186",
+"act": "self",
+"target": "186",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "186",
+"act": "self",
+"target": "186",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "186",
+"act": "self",
+"target": "186",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b) vagy d) pontjában"
+},
+{
+"site": "186",
+"act": "self",
+"target": "186",
+"sub": "1.d",
+"text": "rel: (1) bekezdés b) vagy d) pontjában"
+},
+{
+"site": "189",
+"act": "self",
+"target": "189",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "189",
+"act": "self",
+"target": "189",
+"sub": "1",
+"text": "rel: (1) és (4) bekezdésben"
+},
+{
+"site": "189",
+"act": "self",
+"target": "189",
+"sub": "4",
+"text": "rel: (1) és (4) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.b",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.c",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.d",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.e",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.f",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.g",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.h",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3.i",
+"text": "rel: (3) bekezdés b)–i) pontjaiban"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "192",
+"act": "self",
+"target": "192",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "194",
+"act": "self",
+"target": "194",
+"sub": "2.b",
+"text": "rel: (2) bekezdés b) vagy c) pontja"
+},
+{
+"site": "194",
+"act": "self",
+"target": "194",
+"sub": "2.c",
+"text": "rel: (2) bekezdés b) vagy c) pontja"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjában"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "3.b",
+"text": "rel: (3) bekezdés b) vagy c) pontjában"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "3.c",
+"text": "rel: (3) bekezdés b) vagy c) pontjában"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "3.a",
+"text": "rel: (3) bekezdés a) pontjában"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "3.b",
+"text": "rel: (3) bekezdés b) vagy c) pontja"
+},
+{
+"site": "197",
+"act": "self",
+"target": "197",
+"sub": "3.c",
+"text": "rel: (3) bekezdés b) vagy c) pontja"
+},
+{
+"site": "198",
+"act": "self",
+"target": "198",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "198",
+"act": "self",
+"target": "198",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "199",
+"act": "self",
+"target": "199",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "200",
+"act": "self",
+"target": "200",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "200",
+"act": "self",
+"target": "200",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "200",
+"act": "self",
+"target": "200",
+"sub": "4.a",
+"text": "rel: (4) bekezdés a) vagy b) pontjában"
+},
+{
+"site": "200",
+"act": "self",
+"target": "200",
+"sub": "4.b",
+"text": "rel: (4) bekezdés a) vagy b) pontjában"
+},
+{
+"site": "203",
+"act": "self",
+"target": "203",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "204",
+"act": "self",
+"target": "204",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b) pontjában"
+},
+{
+"site": "204",
+"act": "self",
+"target": "204",
+"sub": "1.c",
+"text": "rel: (1) bekezdés c) pontjában"
+},
+{
+"site": "205",
+"act": "self",
+"target": "205",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "207",
+"act": "self",
+"target": "196",
+"sub": "",
+"text": "196. § (1) bekezdésében"
+},
+{
+"site": "207",
+"act": "self",
+"target": "197",
+"sub": "",
+"text": "197. § (1) bekezdés a) pontjában"
+},
+{
+"site": "207",
+"act": "self",
+"target": "205",
+"sub": "",
+"text": "205. § (3) bekezdésében"
+},
+{
+"site": "208",
+"act": "self",
+"target": "208",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "211",
+"act": "self",
+"target": "211",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "212",
+"act": "self",
+"target": "212",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "212",
+"act": "self",
+"target": "212",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "218",
+"act": "self",
+"target": "218",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "218",
+"act": "self",
+"target": "218",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "219",
+"act": "self",
+"target": "219",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "221",
+"act": "self",
+"target": "221",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "221",
+"act": "self",
+"target": "221",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "221",
+"act": "self",
+"target": "221",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "221",
+"act": "self",
+"target": "221",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "221",
+"act": "self",
+"target": "221",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "221",
+"act": "self",
+"target": "221",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "222",
+"act": "self",
+"target": "222",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "222",
+"act": "self",
+"target": "222",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "224",
+"act": "self",
+"target": "224",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "224",
+"act": "self",
+"target": "224",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "224",
+"act": "self",
+"target": "224",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "225",
+"act": "self",
+"target": "225",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "227",
+"act": "self",
+"target": "226",
+"sub": "",
+"text": "226. §-ban"
+},
+{
+"site": "227",
+"act": "self",
+"target": "227",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "228",
+"act": "self",
+"target": "227",
+"sub": "",
+"text": "227. §-ban"
+},
+{
+"site": "229",
+"act": "self",
+"target": "226",
+"sub": "",
+"text": "226–228. §-ban"
+},
+{
+"site": "229",
+"act": "self",
+"target": "227",
+"sub": "",
+"text": "226–228. §-ban"
+},
+{
+"site": "229",
+"act": "self",
+"target": "228",
+"sub": "",
+"text": "226–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "218",
+"sub": "",
+"text": "218. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "218",
+"sub": "",
+"text": "218. § (2) bekezdése"
+},
+{
+"site": "231",
+"act": "self",
+"target": "221",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "222",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "223",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "224",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "225",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "226",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "227",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "228",
+"sub": "",
+"text": "221–228. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "227",
+"sub": "",
+"text": "227. §-ban"
+},
+{
+"site": "231",
+"act": "self",
+"target": "228",
+"sub": "",
+"text": "228. §"
+},
+{
+"site": "232",
+"act": "self",
+"target": "232",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "232",
+"act": "self",
+"target": "232",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "232",
+"act": "self",
+"target": "232",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "233",
+"act": "self",
+"target": "233",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "233",
+"act": "self",
+"target": "233",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "236",
+"act": "self",
+"target": "236",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "237",
+"act": "self",
+"target": "237",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "240",
+"act": "self",
+"target": "233",
+"sub": "",
+"text": "233–235. §"
+},
+{
+"site": "240",
+"act": "self",
+"target": "234",
+"sub": "",
+"text": "233–235. §"
+},
+{
+"site": "240",
+"act": "self",
+"target": "235",
+"sub": "",
+"text": "233–235. §"
+},
+{
+"site": "240",
+"act": "self",
+"target": "238",
+"sub": "",
+"text": "238. §"
+},
+{
+"site": "241",
+"act": "self",
+"target": "241",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontja"
+},
+{
+"site": "241",
+"act": "self",
+"target": "241",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjában"
+},
+{
+"site": "241",
+"act": "self",
+"target": "241",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "241",
+"act": "self",
+"target": "241",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b) pontja"
+},
+{
+"site": "242",
+"act": "self",
+"target": "242",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) vagy b) pontja"
+},
+{
+"site": "242",
+"act": "self",
+"target": "242",
+"sub": "1.b",
+"text": "rel: (1) bekezdés a) vagy b) pontja"
+},
+{
+"site": "242",
+"act": "self",
+"target": "242",
+"sub": "1.c",
+"text": "rel: (1) bekezdés c) pontja"
+},
+{
+"site": "242",
+"act": "self",
+"target": "242",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "243",
+"act": "self",
+"target": "243",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "248",
+"act": "self",
+"target": "248",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "248",
+"act": "self",
+"target": "248",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "248",
+"act": "self",
+"target": "248",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "250",
+"act": "self",
+"target": "250",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjában"
+},
+{
+"site": "251",
+"act": "self",
+"target": "251",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "255",
+"act": "self",
+"target": "255",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "256",
+"act": "self",
+"target": "256",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "261",
+"act": "self",
+"target": "261",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "262",
+"act": "self",
+"target": "261",
+"sub": "",
+"text": "261. §"
+},
+{
+"site": "265",
+"act": "self",
+"target": "265",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "265",
+"act": "self",
+"target": "265",
+"sub": "2.c",
+"text": "rel: (2) bekezdés c)–d) pontjaiban"
+},
+{
+"site": "265",
+"act": "self",
+"target": "265",
+"sub": "2.d",
+"text": "rel: (2) bekezdés c)–d) pontjaiban"
+},
+{
+"site": "265",
+"act": "self",
+"target": "265",
+"sub": "2.c",
+"text": "rel: (2) bekezdés c)–d) pontjaiban"
+},
+{
+"site": "265",
+"act": "self",
+"target": "265",
+"sub": "2.d",
+"text": "rel: (2) bekezdés c)–d) pontjaiban"
+},
+{
+"site": "265",
+"act": "self",
+"target": "265",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "271",
+"act": "self",
+"target": "268",
+"sub": "",
+"text": "268. §"
+},
+{
+"site": "271",
+"act": "self",
+"target": "269",
+"sub": "",
+"text": "269. §"
+},
+{
+"site": "271",
+"act": "self",
+"target": "269",
+"sub": "",
+"text": "269. §"
+},
+{
+"site": "272",
+"act": "self",
+"target": "268",
+"sub": "",
+"text": "268. § (1) bekezdésének b) pontja"
+},
+{
+"site": "272",
+"act": "self",
+"target": "272",
+"sub": "2.c",
+"text": "rel: (2) bekezdés c) pontja"
+},
+{
+"site": "276",
+"act": "self",
+"target": "276",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "279",
+"act": "self",
+"target": "279",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "279",
+"act": "self",
+"target": "279",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "280",
+"act": "self",
+"target": "280",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "280",
+"act": "self",
+"target": "280",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "263",
+"sub": "",
+"text": "263. § (1) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "160",
+"sub": "",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "190",
+"sub": "",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "192",
+"sub": "",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "314",
+"sub": "",
+"text": "314. § (1)–(2) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "318",
+"sub": "",
+"text": "318. § (1)–(2) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "320",
+"sub": "",
+"text": "320. § (1)–(2) bekezdés"
+},
+{
+"site": "282",
+"act": "self",
+"target": "282",
+"sub": "2",
+"text": "rel: (2) bekezdést"
+},
+{
+"site": "282",
+"act": "self",
+"target": "282",
+"sub": "3.d",
+"text": "rel: (3) bekezdés d) pontját"
+},
+{
+"site": "282",
+"act": "self",
+"target": "282",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjában"
+},
+{
+"site": "284",
+"act": "self",
+"target": "284",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "287",
+"act": "self",
+"target": "287",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "289",
+"act": "self",
+"target": "268",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "269",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "270",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "271",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "272",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "273",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "274",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "275",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "276",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "277",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "278",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "279",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "280",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "281",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "289",
+"act": "self",
+"target": "282",
+"sub": "",
+"text": "268–282. §"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "290",
+"act": "self",
+"target": "290",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "2.a",
+"text": "rel: (2) bekezdés a) pontjában"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "2.b",
+"text": "rel: (2) bekezdés b) pontjában"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "291",
+"act": "self",
+"target": "291",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "292",
+"act": "self",
+"target": "290",
+"sub": "",
+"text": "290–291. §"
+},
+{
+"site": "292",
+"act": "self",
+"target": "291",
+"sub": "",
+"text": "290–291. §"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "4",
+"text": "rel: (4) bekezdésben"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "1",
+"text": "rel: (1) és (2) bekezdésben"
+},
+{
+"site": "293",
+"act": "self",
+"target": "293",
+"sub": "2",
+"text": "rel: (1) és (2) bekezdésben"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdés"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "1",
+"text": "rel: (1) és (2) bekezdésben"
+},
+{
+"site": "294",
+"act": "self",
+"target": "294",
+"sub": "2",
+"text": "rel: (1) és (2) bekezdésben"
+},
+{
+"site": "295",
+"act": "self",
+"target": "295",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "295",
+"act": "self",
+"target": "295",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "295",
+"act": "self",
+"target": "295",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "296",
+"act": "self",
+"target": "296",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "296",
+"act": "self",
+"target": "296",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "296",
+"act": "self",
+"target": "296",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "298",
+"act": "self",
+"target": "298",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "298",
+"act": "self",
+"target": "298",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "299",
+"act": "self",
+"target": "299",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "299",
+"act": "self",
+"target": "299",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "300",
+"act": "self",
+"target": "299",
+"sub": "",
+"text": "299. § (1) bekezdésében"
+},
+{
+"site": "300",
+"act": "self",
+"target": "300",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "301",
+"act": "self",
+"target": "301",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "301",
+"act": "self",
+"target": "301",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "302",
+"act": "self",
+"target": "302",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "302",
+"act": "self",
+"target": "302",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "303",
+"act": "self",
+"target": "303",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "303",
+"act": "self",
+"target": "303",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "307",
+"act": "self",
+"target": "307",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "307",
+"act": "self",
+"target": "307",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "307",
+"act": "self",
+"target": "307",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "308",
+"act": "self",
+"target": "308",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "308",
+"act": "self",
+"target": "308",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "308",
+"act": "self",
+"target": "308",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "310",
+"act": "self",
+"target": "310",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "310",
+"act": "self",
+"target": "310",
+"sub": "1",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "310",
+"act": "self",
+"target": "310",
+"sub": "2",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "310",
+"act": "self",
+"target": "310",
+"sub": "3",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "310",
+"act": "self",
+"target": "310",
+"sub": "4",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "310",
+"act": "self",
+"target": "310",
+"sub": "4",
+"text": "rel: (4) bekezdés"
+},
+{
+"site": "311",
+"act": "self",
+"target": "310",
+"sub": "",
+"text": "310. §"
+},
+{
+"site": "312",
+"act": "self",
+"target": "310",
+"sub": "",
+"text": "310. §"
+},
+{
+"site": "313",
+"act": "self",
+"target": "313",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "314",
+"act": "self",
+"target": "160",
+"sub": "",
+"text": "160. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "164",
+"sub": "",
+"text": "164. § (2)–(6) és (8) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "165",
+"sub": "",
+"text": "165. § (3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "190",
+"sub": "",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "194",
+"sub": "",
+"text": "194. §"
+},
+{
+"site": "314",
+"act": "self",
+"target": "232",
+"sub": "",
+"text": "232. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "233",
+"sub": "",
+"text": "233. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "250",
+"sub": "",
+"text": "250. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "310",
+"sub": "",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "311",
+"sub": "",
+"text": "311. §"
+},
+{
+"site": "314",
+"act": "self",
+"target": "312",
+"sub": "",
+"text": "312. §"
+},
+{
+"site": "314",
+"act": "self",
+"target": "313",
+"sub": "",
+"text": "313. § (1) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "320",
+"sub": "",
+"text": "320. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "322",
+"sub": "",
+"text": "322. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "323",
+"sub": "",
+"text": "323. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "324",
+"sub": "",
+"text": "324. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "325",
+"sub": "",
+"text": "325. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "326",
+"sub": "",
+"text": "326. § (1)–(5) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "329",
+"sub": "",
+"text": "329. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "330",
+"sub": "",
+"text": "330. § (1)–(2) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "365",
+"sub": "",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "371",
+"sub": "",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "423",
+"sub": "",
+"text": "423. § (1)–(3) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "314",
+"sub": "4",
+"text": "rel: (4) bekezdésben"
+},
+{
+"site": "314",
+"act": "self",
+"target": "314",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "314",
+"act": "self",
+"target": "314",
+"sub": "1",
+"text": "rel: (1) vagy (2) bekezdésében"
+},
+{
+"site": "314",
+"act": "self",
+"target": "314",
+"sub": "2",
+"text": "rel: (1) vagy (2) bekezdésében"
+},
+{
+"site": "315",
+"act": "self",
+"target": "315",
+"sub": "1",
+"text": "rel: (1) vagy (2) bekezdésben"
+},
+{
+"site": "315",
+"act": "self",
+"target": "315",
+"sub": "2",
+"text": "rel: (1) vagy (2) bekezdésben"
+},
+{
+"site": "318",
+"act": "self",
+"target": "318",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "319",
+"act": "self",
+"target": "318",
+"sub": "",
+"text": "318. §"
+},
+{
+"site": "325",
+"act": "self",
+"target": "325",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "325",
+"act": "self",
+"target": "325",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "325",
+"act": "self",
+"target": "325",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "325",
+"act": "self",
+"target": "325",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "326",
+"act": "self",
+"target": "326",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "326",
+"act": "self",
+"target": "326",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "326",
+"act": "self",
+"target": "326",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "326",
+"act": "self",
+"target": "326",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "326",
+"act": "self",
+"target": "326",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "326",
+"act": "self",
+"target": "326",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "329",
+"act": "self",
+"target": "329",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "329",
+"act": "self",
+"target": "329",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "330",
+"act": "self",
+"target": "330",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "335",
+"act": "self",
+"target": "335",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "335",
+"act": "self",
+"target": "335",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "164",
+"sub": "",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "310",
+"sub": "",
+"text": "310. § (1)–(5) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "311",
+"sub": "",
+"text": "311. §"
+},
+{
+"site": "340",
+"act": "self",
+"target": "312",
+"sub": "",
+"text": "312. §"
+},
+{
+"site": "340",
+"act": "self",
+"target": "339",
+"sub": "",
+"text": "339. §"
+},
+{
+"site": "340",
+"act": "self",
+"target": "371",
+"sub": "",
+"text": "371. § (1)–(6) bekezdés"
+},
+{
+"site": "340",
+"act": "self",
+"target": "340",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "342",
+"act": "self",
+"target": "342",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) vagy b) pontjában"
+},
+{
+"site": "342",
+"act": "self",
+"target": "342",
+"sub": "1.b",
+"text": "rel: (1) bekezdés a) vagy b) pontjában"
+},
+{
+"site": "342",
+"act": "self",
+"target": "342",
+"sub": "1.c",
+"text": "rel: (1) bekezdés c) pontjában"
+},
+{
+"site": "346",
+"act": "self",
+"target": "346",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "346",
+"act": "self",
+"target": "346",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "347",
+"act": "self",
+"target": "347",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "349",
+"act": "self",
+"target": "349",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "349",
+"act": "self",
+"target": "349",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "349",
+"act": "self",
+"target": "349",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "350",
+"act": "self",
+"target": "350",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "354",
+"act": "self",
+"target": "354",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "358",
+"act": "self",
+"target": "358",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "359",
+"act": "self",
+"target": "359",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "363",
+"act": "self",
+"target": "363",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "363",
+"act": "self",
+"target": "363",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.a",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.b",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.c",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.d",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.a",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.b",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.c",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "365",
+"act": "self",
+"target": "365",
+"sub": "3.d",
+"text": "rel: (3) bekezdés a)–d) pontjában"
+},
+{
+"site": "370",
+"act": "self",
+"target": "370",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "370",
+"act": "self",
+"target": "370",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "370",
+"act": "self",
+"target": "370",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "370",
+"act": "self",
+"target": "370",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "371",
+"act": "self",
+"target": "371",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "372",
+"act": "self",
+"target": "372",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "372",
+"act": "self",
+"target": "372",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "372",
+"act": "self",
+"target": "372",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "372",
+"act": "self",
+"target": "372",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "373",
+"act": "self",
+"target": "373",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "373",
+"act": "self",
+"target": "373",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "373",
+"act": "self",
+"target": "373",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "373",
+"act": "self",
+"target": "373",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "374",
+"act": "self",
+"target": "374",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "374",
+"act": "self",
+"target": "374",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "374",
+"act": "self",
+"target": "374",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "375",
+"act": "self",
+"target": "375",
+"sub": "1",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "375",
+"act": "self",
+"target": "375",
+"sub": "2",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "375",
+"act": "self",
+"target": "375",
+"sub": "3",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "375",
+"act": "self",
+"target": "375",
+"sub": "4",
+"text": "rel: (1)–(4) bekezdés"
+},
+{
+"site": "375",
+"act": "self",
+"target": "375",
+"sub": "5",
+"text": "rel: (5) bekezdés"
+},
+{
+"site": "380",
+"act": "self",
+"target": "380",
+"sub": "2.a",
+"text": "rel: (2) bekezdés a) pontjában"
+},
+{
+"site": "385",
+"act": "self",
+"target": "385",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "385",
+"act": "self",
+"target": "385",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "386",
+"act": "self",
+"target": "386",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "391",
+"act": "self",
+"target": "391",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "394",
+"act": "self",
+"target": "394",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "1",
+"text": "rel: (1)–(5) bekezdés"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "2",
+"text": "rel: (1)–(5) bekezdés"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "3",
+"text": "rel: (1)–(5) bekezdés"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "4",
+"text": "rel: (1)–(5) bekezdés"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "5",
+"text": "rel: (1)–(5) bekezdés"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "1",
+"text": "rel: (1)–(6) bekezdésében"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "2",
+"text": "rel: (1)–(6) bekezdésében"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "3",
+"text": "rel: (1)–(6) bekezdésében"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "4",
+"text": "rel: (1)–(6) bekezdésében"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "5",
+"text": "rel: (1)–(6) bekezdésében"
+},
+{
+"site": "396",
+"act": "self",
+"target": "396",
+"sub": "6",
+"text": "rel: (1)–(6) bekezdésében"
+},
+{
+"site": "398",
+"act": "self",
+"target": "398",
+"sub": "2.b",
+"text": "rel: (2) bekezdés b) pontja"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "1",
+"text": "rel: (1)–(4) bekezdésben"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "2",
+"text": "rel: (1)–(4) bekezdésben"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "3",
+"text": "rel: (1)–(4) bekezdésben"
+},
+{
+"site": "399",
+"act": "self",
+"target": "399",
+"sub": "4",
+"text": "rel: (1)–(4) bekezdésben"
+},
+{
+"site": "400",
+"act": "self",
+"target": "400",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "400",
+"act": "self",
+"target": "400",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "400",
+"act": "self",
+"target": "400",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "402",
+"act": "self",
+"target": "399",
+"sub": "",
+"text": "399–400. §"
+},
+{
+"site": "402",
+"act": "self",
+"target": "400",
+"sub": "",
+"text": "399–400. §"
+},
+{
+"site": "402",
+"act": "self",
+"target": "399",
+"sub": "",
+"text": "399–400. §"
+},
+{
+"site": "402",
+"act": "self",
+"target": "400",
+"sub": "",
+"text": "399–400. §"
+},
+{
+"site": "403",
+"act": "self",
+"target": "403",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "403",
+"act": "self",
+"target": "403",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "404",
+"act": "self",
+"target": "404",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "404",
+"act": "self",
+"target": "404",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "404",
+"act": "self",
+"target": "404",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "404",
+"act": "self",
+"target": "404",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésében"
+},
+{
+"site": "404",
+"act": "self",
+"target": "404",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésében"
+},
+{
+"site": "404",
+"act": "self",
+"target": "404",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésében"
+},
+{
+"site": "405",
+"act": "self",
+"target": "405",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "405",
+"act": "self",
+"target": "405",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "414",
+"act": "self",
+"target": "411",
+"sub": "",
+"text": "411. §"
+},
+{
+"site": "414",
+"act": "self",
+"target": "411",
+"sub": "",
+"text": "411. §"
+},
+{
+"site": "415",
+"act": "self",
+"target": "415",
+"sub": "4",
+"text": "rel: (4) bekezdésében"
+},
+{
+"site": "417",
+"act": "self",
+"target": "417",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "1",
+"text": "rel: (1) vagy (2) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "2",
+"text": "rel: (1) vagy (2) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "420",
+"act": "self",
+"target": "420",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "1",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "2",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "422",
+"act": "self",
+"target": "422",
+"sub": "3",
+"text": "rel: (1)–(3) bekezdésben"
+},
+{
+"site": "423",
+"act": "self",
+"target": "423",
+"sub": "1.b",
+"text": "rel: (1) bekezdés b)–c) pontjában"
+},
+{
+"site": "423",
+"act": "self",
+"target": "423",
+"sub": "1.c",
+"text": "rel: (1) bekezdés b)–c) pontjában"
+},
+{
+"site": "424",
+"act": "self",
+"target": "423",
+"sub": "",
+"text": "423. §-ban"
+},
+{
+"site": "424",
+"act": "self",
+"target": "424",
+"sub": "1.a",
+"text": "rel: (1) bekezdés a) pontjában"
+},
+{
+"site": "428",
+"act": "self",
+"target": "425",
+"sub": "",
+"text": "425. §-ban"
+},
+{
+"site": "428",
+"act": "self",
+"target": "426",
+"sub": "",
+"text": "426. §-ban"
+},
+{
+"site": "429",
+"act": "self",
+"target": "429",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "433",
+"act": "self",
+"target": "433",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "434",
+"act": "self",
+"target": "434",
+"sub": "2.a",
+"text": "rel: (2) bekezdés a)–c) pontjában"
+},
+{
+"site": "434",
+"act": "self",
+"target": "434",
+"sub": "2.b",
+"text": "rel: (2) bekezdés a)–c) pontjában"
+},
+{
+"site": "434",
+"act": "self",
+"target": "434",
+"sub": "2.c",
+"text": "rel: (2) bekezdés a)–c) pontjában"
+},
+{
+"site": "434",
+"act": "self",
+"target": "434",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "434",
+"act": "self",
+"target": "434",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "435",
+"act": "self",
+"target": "435",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "435",
+"act": "self",
+"target": "435",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "436",
+"act": "self",
+"target": "436",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "436",
+"act": "self",
+"target": "436",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "436",
+"act": "self",
+"target": "436",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "436",
+"act": "self",
+"target": "436",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "438",
+"act": "self",
+"target": "438",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "438",
+"act": "self",
+"target": "438",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "438",
+"act": "self",
+"target": "438",
+"sub": "3",
+"text": "rel: (3) bekezdés"
+},
+{
+"site": "439",
+"act": "self",
+"target": "439",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "439",
+"act": "self",
+"target": "439",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "440",
+"act": "self",
+"target": "440",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "442",
+"act": "self",
+"target": "442",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "442",
+"act": "self",
+"target": "442",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "442",
+"act": "self",
+"target": "442",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "442",
+"act": "self",
+"target": "442",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "442",
+"act": "self",
+"target": "442",
+"sub": "1",
+"text": "rel: (1) bekezdésében"
+},
+{
+"site": "443",
+"act": "self",
+"target": "443",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "444",
+"act": "self",
+"target": "444",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "445",
+"act": "self",
+"target": "445",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "445",
+"act": "self",
+"target": "445",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "445",
+"act": "self",
+"target": "445",
+"sub": "3",
+"text": "rel: (3) bekezdésben"
+},
+{
+"site": "446",
+"act": "self",
+"target": "445",
+"sub": "",
+"text": "445. §"
+},
+{
+"site": "451",
+"act": "self",
+"target": "451",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "451",
+"act": "self",
+"target": "451",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "452",
+"act": "self",
+"target": "452",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "452",
+"act": "self",
+"target": "452",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "453",
+"act": "self",
+"target": "453",
+"sub": "1",
+"text": "rel: (1) bekezdésben"
+},
+{
+"site": "453",
+"act": "self",
+"target": "453",
+"sub": "2",
+"text": "rel: (2) bekezdésben"
+},
+{
+"site": "454",
+"act": "self",
+"target": "454",
+"sub": "1",
+"text": "rel: (1) bekezdés"
+},
+{
+"site": "454",
+"act": "self",
+"target": "454",
+"sub": "2",
+"text": "rel: (2) bekezdés"
+},
+{
+"site": "458",
+"act": "self",
+"target": "127",
+"sub": "",
+"text": "127. § (1) bekezdésében"
+},
+{
+"site": "459",
+"act": "self",
+"target": "142",
+"sub": "",
+"text": "142. § (1) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "143",
+"sub": "",
+"text": "143. § (1) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "144",
+"sub": "",
+"text": "144. § (1)–(3) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "148",
+"sub": "",
+"text": "148. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "149",
+"sub": "",
+"text": "149. § (1)–(2) és (4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "158",
+"sub": "",
+"text": "158. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "160",
+"sub": "",
+"text": "160. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "161",
+"sub": "",
+"text": "161. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "164",
+"sub": "",
+"text": "164. § (3)–(6) és (8) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "190",
+"sub": "",
+"text": "190. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "192",
+"sub": "",
+"text": "192. § (1)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "193",
+"sub": "",
+"text": "193. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "194",
+"sub": "",
+"text": "194. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "195",
+"sub": "",
+"text": "195. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "196",
+"sub": "",
+"text": "196. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "197",
+"sub": "",
+"text": "197. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "215",
+"sub": "",
+"text": "215. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "216",
+"sub": "",
+"text": "216. § (2)–(3) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "217",
+"sub": "",
+"text": "217. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "254",
+"sub": "",
+"text": "254. § (1) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "256",
+"sub": "",
+"text": "256. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "301",
+"sub": "",
+"text": "301. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "302",
+"sub": "",
+"text": "302. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "303",
+"sub": "",
+"text": "303. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "304",
+"sub": "",
+"text": "304. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "310",
+"sub": "",
+"text": "310. § (1)–(3) és (5) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "311",
+"sub": "",
+"text": "311. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "312",
+"sub": "",
+"text": "312. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "313",
+"sub": "",
+"text": "313. § (1) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "314",
+"sub": "",
+"text": "314. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "320",
+"sub": "",
+"text": "320. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "365",
+"sub": "",
+"text": "365. § (1)–(4) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "367",
+"sub": "",
+"text": "367. §"
+},
+{
+"site": "459",
+"act": "self",
+"target": "368",
+"sub": "",
+"text": "368. § (1)–(2) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "442",
+"sub": "",
+"text": "442. § (2)–(6) bekezdés"
+},
+{
+"site": "459",
+"act": "self",
+"target": "445",
+"sub": "",
+"text": "445. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "176",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "177",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "178",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "179",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "180",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "176",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "177",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "178",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "179",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "180",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "176",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "177",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "178",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "179",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "180",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "176",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "177",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "178",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "179",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "180",
+"sub": "",
+"text": "176–180. §"
+},
+{
+"site": "461",
+"act": "self",
+"target": "461",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "461",
+"act": "self",
+"target": "461",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdés"
+},
+{
+"site": "461",
+"act": "self",
+"target": "461",
+"sub": "1",
+"text": "rel: (1)–(2) bekezdésben"
+},
+{
+"site": "461",
+"act": "self",
+"target": "461",
+"sub": "2",
+"text": "rel: (1)–(2) bekezdésben"
+}
+],
+"amending_sections_skipped": 2,
+"citations_of_other_acts": 0
+}
