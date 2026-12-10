@@ -1,0 +1,576 @@
+{
+ "checked": 2842,
+ "issues": 274,
+ "in_quotes_skipped": 2198,
+ "without_bekezdes": 3,
+ "faults": [
+  {
+   "issue": "2017-11-13_184.txt",
+   "date": "2017-11-13",
+   "target": "318/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "k. 282. §), a Btk. XXVII. Fejezetében meghatározott bűncselekmények, a terrorcselekmény (Btk. 314–316/A. §), a terrorcselekmény feljelentésének elmulasztása (Btk. 317. §), terrorizmus finanszírozása (Btk. 318–318/A. §), a jármű hatalomba kerítése (Btk. 320. §), a bűnszervezetben részvétel (Btk. 3"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "biometrikus adatok nyilvántartásáról szóló 2009. évi XLVII. törvény 44. § (1) bekezdés b) pont bc) alpontjában a „(Btk. 185. §), egészségügyi” szövegrész helyébe a „(Btk. 185. §), gyógyszerhamisítás (Btk. 185/A. §), egészségügyi” szöveg lép. 29. § A szabálysértésekről, a szabálysértési eljárá"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "1",
+   "kind": "no such §",
+   "context": "kezdése, 184/B. § (1)–(3) bekezdése, 184/C. § (1)–(3) bekezdése] 2.10. teljesítményfokozó szerrel visszaélés [Btk. 185. § (1) bekezdés a) és b) pontja, (2 és (3) bekezdése], 2.11. gyógyszerhamisítás [Btk. 185/A. § (1)–(6) bekezdése] 2.12. egészségügyi termék hamisítása [Btk. 186. § (1)–(4) bekezdése], 2.13. em"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "2",
+   "kind": "no such §",
+   "context": "kezdése, 184/B. § (1)–(3) bekezdése, 184/C. § (1)–(3) bekezdése] 2.10. teljesítményfokozó szerrel visszaélés [Btk. 185. § (1) bekezdés a) és b) pontja, (2 és (3) bekezdése], 2.11. gyógyszerhamisítás [Btk. 185/A. § (1)–(6) bekezdése] 2.12. egészségügyi termék hamisítása [Btk. 186. § (1)–(4) bekezdése], 2.13. em"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "3",
+   "kind": "no such §",
+   "context": "kezdése, 184/B. § (1)–(3) bekezdése, 184/C. § (1)–(3) bekezdése] 2.10. teljesítményfokozó szerrel visszaélés [Btk. 185. § (1) bekezdés a) és b) pontja, (2 és (3) bekezdése], 2.11. gyógyszerhamisítás [Btk. 185/A. § (1)–(6) bekezdése] 2.12. egészségügyi termék hamisítása [Btk. 186. § (1)–(4) bekezdése], 2.13. em"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "4",
+   "kind": "no such §",
+   "context": "kezdése, 184/B. § (1)–(3) bekezdése, 184/C. § (1)–(3) bekezdése] 2.10. teljesítményfokozó szerrel visszaélés [Btk. 185. § (1) bekezdés a) és b) pontja, (2 és (3) bekezdése], 2.11. gyógyszerhamisítás [Btk. 185/A. § (1)–(6) bekezdése] 2.12. egészségügyi termék hamisítása [Btk. 186. § (1)–(4) bekezdése], 2.13. em"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "5",
+   "kind": "no such §",
+   "context": "kezdése, 184/B. § (1)–(3) bekezdése, 184/C. § (1)–(3) bekezdése] 2.10. teljesítményfokozó szerrel visszaélés [Btk. 185. § (1) bekezdés a) és b) pontja, (2 és (3) bekezdése], 2.11. gyógyszerhamisítás [Btk. 185/A. § (1)–(6) bekezdése] 2.12. egészségügyi termék hamisítása [Btk. 186. § (1)–(4) bekezdése], 2.13. em"
+  },
+  {
+   "issue": "2018-12-20_207.txt",
+   "date": "2018-12-20",
+   "target": "185/A",
+   "sub": "6",
+   "kind": "no such §",
+   "context": "kezdése, 184/B. § (1)–(3) bekezdése, 184/C. § (1)–(3) bekezdése] 2.10. teljesítményfokozó szerrel visszaélés [Btk. 185. § (1) bekezdés a) és b) pontja, (2 és (3) bekezdése], 2.11. gyógyszerhamisítás [Btk. 185/A. § (1)–(6) bekezdése] 2.12. egészségügyi termék hamisítása [Btk. 186. § (1)–(4) bekezdése], 2.13. em"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": ", hogy lehetséges-e egy jogállamban a szólásszabadság és az egyesülési jog korlátozása büntetőjogi eszközökkel a migráció témakörében, és annak mik az alkotmányos határai. [7] 2.1. A panasz szerint a Btk. 353/A. §-a nem büntetőjogi norma, az alkotmányos büntetőjog egyik elemének sem felel meg. "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": " alapjául nem szolgálhat. A „hálózatot épít vagy működtet” kifejezés sem világos, nem lehet tudni, hogy pontosan milyen hálózat és milyen építésére gondolt a jogalkotó. [9] 2.2. A panasz értelmében a Btk. 353/A. §-a nem felel meg a büntetőjog ultima ratio-jellegének sem. A szándékosan homályos "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "ratio jellegéből, stigmatizáló, és más jogviszonyokra azonnal kiterjedő hatásából adódóan nem várható el, hogy egy ilyen tilalom esetén az érintett személy vállalja a büntetés kockázatát. [36] 1.3. A Btk. 353/A. §-a büntető anyagi jogi tényállás. Büntetni rendeli a jogellenes bevándorlás előseg"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "sai cselekményeként – olyan tevékenységek folytatására jött létre, amelyek az új tényállás eredményeként tiltottá, büntetéssel fenyegetetté válhatnak. Az Alkotmánybíróság tehát megállapította, hogy a Btk. 353/A. §-a az indítványozó szervezet tevékenységét végző magánszemélyek vonatkozásában köz"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "ta, hogy a Btk. 353/A. §-a az indítványozó szervezet tevékenységét végző magánszemélyek vonatkozásában közvetlenül hatályosulhat, ami a kivételesség feltételének fennállását alátámasztja. [37] 1.4. A Btk. 353/A. §-a címzettje ugyanakkor a természetes személy. Elkövetője lehet, „aki” a tényállás"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "rzési kötelezettségének teljesítése a bűncselekmény elkövetését megakadályozhatta volna. [39] Ezeknek a feltételeknek a fennállását általában a jogalkalmazás során lehet vizsgálni és észlelni. [40] A Btk. 353/A. §-a ugyanakkor új jogszabály. Nincs az egyes tényállási elemeinek értelmezéséhez ta"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "ányban, melynek célja, hogy a menekülőket emberségesebb körülmények között fogadják és olyan globális rendszer alakuljon ki, ahol minden ország arányosan részt vállal a feladatok ellátásából.” [42] A Btk. 353/A. §-a szervező tevékenységre vonatkozik és büntetendővé nyilvánítja azt is, aki a bűn"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "t feltételek fennállást – ebben a szabályozási környezetben – a panasz megfelelő mértékben igazolja. A jogi személy, az adott esetben az egyesület szervezője vagy vezetője magatartására figyelemmel a Btk. 353/A. §-ának a hatóköre – értelmezéstől függően – a jogi személy indítványozót közvetlenül, "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "elentőségű kérdést vessen fel. [48] Az alapvető alkotmányjogi jelentőségű kérdés a panasz alapján az, hogy a nem megengedett bevándorláshoz kapcsolódó szervező tevékenység büntetendővé nyilvánítása a Btk. 353/A. §-a szerint a nullum crimen sine lege elve, továbbá a véleményszabadság és az egyes"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "kezdés], kivéve, ha a tagállam úgy határozott, hogy nemzeti jogszabályait és gyakorlatát alkalmazza azokban az esetekben, amikor e magatartás célja humanitárius segítségnyújtás. [60] Az Irányelv és a Btk. 353/A. §-ának viszonyát a jelen eljárásban nem szükséges részletesen meghatározni. Elég annyi"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "is jogellenes, függetlenül attól, hogy az államhatáron van-e ellenőrzés, vagy nincs. Vagyis ez utóbbiaknál alapcselekmény vagy legalább a megkísérlése, előkészítése nélkül nincs bűncselekmény sem). A Btk. 353/A. §-ának alapesete megvalósulhat hasonló alapcselekmény nélkül; alapesetének elkövetési "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "ozza meg. Valamennyi schengeni tagállam külső határán ugyanazok a belépés feltételei. „A külső határokat csak a határátkelőhelyeknél és azok hivatalos nyitvatartási ideje alatt lehet átlépni.” [63] A Btk. 353/A. §-a a gondatlan elkövetést nem bünteti. A bűncselekmény csak szándékosan követhető "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "1.a",
+   "kind": "no such §",
+   "context": "ékenységnek minősül, ha „az (1) bekezdésben meghatározott célból” szerveznek a schengeni külső határ határhatárvonalon vagy határjelénél határmegfigyelést, vagy készítenek információs anyagot. [64] A Btk. 353/A. § (1) bekezdés a) pontja vonatkozásában nem annak van jelentősége, hogy a bűncselekményt elkövető személ"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "1.b",
+   "kind": "no such §",
+   "context": "etén kíván letelepedni, de ehhez nem rendelkezik engedéllyel), vagy a közvetlen üldözéstől való félelme nem megalapozott. E tudomás fennállását pedig a nyomozó hatóságoknak kell bizonyítaniuk. [65] A Btk. 353/A. § (1) bekezdés b) pontja vonatkozásában az elkövető tudatának át kell fognia a törvényi tényállás alapjá"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "a jogellenes bevándorlás elősegítése, támogatása megvalósulhat a törvényhozó szerint információs anyagok felhasználásával vagy emberek kizsákmányolására szolgáló hálózatok fenntartásával. [72] 1.2. A Btk. 353/A. §-a a célzatos szervező tevékenység körében tartalmaz előírásokat. A közéleti viták"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": " nem tartalmaz korlátozást. Az Alaptörvény a véleménynyilvánítás szabadságát a sajtó szabadságához, sokszínűségéhez, a demokratikus közvélemény kialakulásához szükséges szabad tájékoztatáshoz köti. A Btk. 353/A. §-a önmagában az olyan véleménynek a hangoztatását sem tiltja, amely a jogellenes b"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "alás arról a jelenségről, amit általánosságban migrációnak neveznek. Véleményt lehet nyilvánítani arról is, hogy a közbeszédben migránsoknak nevezett személyekhez hogyan kívánatos viszonyulni. [73] A Btk. 353/A. §-a nem önmagában ezt, hanem a szervező tevékenység körében megnyilvánuló olyan tar"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "orlátozásának indoka a közigazgatás rendjének védelme, közvetve az illegális migráció visszaszorításához fűződő társadalmi érdek, a közrend védelme, a szervezett bűnözés elleni harc eredményessége. A Btk. 353/A. §-a az embercsempészéshez, a jogellenes tartózkodás elősegítéséhez kapcsolódó, célz"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "dság a szavakat (beszédet) védi elsősorban, az egyéb cselekményekre, így az olyan célzatos szervező tevékenységre, amely a jogellenes bevándorlást elősegíti, támogatja, lehet tiltó szabályt alkotni a Btk. 353/A. §-ában meghatározott módon. A Btk. 353/A. § (5) bekezdése szervező tevékenységnek minő"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "5",
+   "kind": "no such §",
+   "context": ", az egyéb cselekményekre, így az olyan célzatos szervező tevékenységre, amely a jogellenes bevándorlást elősegíti, támogatja, lehet tiltó szabályt alkotni a Btk. 353/A. §-ában meghatározott módon. A Btk. 353/A. § (5) bekezdése szervező tevékenységnek minősíti, ha az (1) bekezdésben meghatározott célból (v"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "ég nincs semmilyen gyakorlata, a véleményszabadságot szükségtelenül vagy aránytalanul korlátozza. Az Alkotmánybíróság alkotmányjogi panasz eljárásban, indítvány alapján felülvizsgálhatja majd, hogy a Btk. 353/A. §-a konkrét tényállásra alkalmazása összhangban van-e az Alaptörvénnyel. [76] 1.3. "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "nak és szabadságának sérelmével. Az egyesülési jog alapján szervezet minden olyan tevékenység végzése céljából alapítható, amely összhangban áll az Alaptörvénnyel, és amelyet törvény nem tilt. [77] A Btk. 353/A. §-a nem szervezetek létrehozását vagy a szervezetekhez csatlakozás jogát tiltja, ha"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": " tükrében, sem az alkalmazott tényállási elemek indítványban állított határozatlansága miatt, sem a tényállás legitim céljának az állított hiánya miatt; továbbá nem alaptörvény-ellenesen korlátozza a Btk. 353/A. §-a a véleményszabadságot. Minthogy az egyesülési jognak a védelmi köre nem terjed "
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "köre nem terjed ki az olyan tevékenység végzésére, amelyet törvény tilt, és a jelen esetben ez a tilalom nem ütközik az Alaptörvénybe, a támadott szabály nem ellentétes az egyesüléshez való joggal. A Btk. 353/A. §-a nem zárja ki, hogy természetes személyek és szervezetek arra törekedjenek, hogy"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "1",
+   "kind": "no such §",
+   "context": "esítő, önzetlen szervező tevékenységet. A vizsgált tényállás szövege erre nem utal, és az Alaptörvényben megkövetelt észszerű értelmezés mellett bíróság nem is juthat ilyen következtetésre. [81] 3. A Btk. 353/A. §-a (1) bekezdése vizsgálatának eredményeként az Alkotmánybíróság megállapította, hogy az indítvá"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "gy szabálysértési tényállások megalkotása esetén a tevékenységükben, illetve alapjoggyakorlásukban érintett személyek által ilyen módon azok is megtámadhatóak lesznek. [93] A jelen ügyben vizsgált, a Btk. 353/A. §-ával kapcsolatos indítvány elutasítása szempontjából megítélésem szerint döntő körül"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": "ntettel egyetértettem a többségi határozattal abban, hogy nem lehetett megállapítani, hogy az új szabály, amelynek még nincs alkalmazási gyakorlata, kétséget kizáróan alaptörvény- ellenes lenne. Ha a Btk. 353/A. §-ának alkalmazásával a későbbiekben egyedi ügyekben ítéletek születnek, akkor az Abtv"
+  },
+  {
+   "issue": "2019-03-07_36.txt",
+   "date": "2019-03-07",
+   "target": "353/A",
+   "sub": "5",
+   "kind": "no such §",
+   "context": "zatos bűncselekményt foglal magába, sőt a jogalkotó – ha úgy tetszik – „megkettőzte” a célzatot azzal, hogy az elkövetési magatartáshoz kapcsolódó értelmező rendelkezésnél ismét utal a célzatra [lásd Btk. 353/A. § (5) bekezdés]. [98] Márpedig egy cselekmény csak akkor minősülhet bűncselekménynek, ha a viz"
+  },
+  {
+   "issue": "2020-05-29_129.txt",
+   "date": "2020-05-29",
+   "target": "184/A",
+   "sub": "2",
+   "kind": "no such bekezdés/pont",
+   "context": " Btk. 184. §-a a következő (2a) bekezdéssel egészül ki: „(2a) A büntetés öt évtől tíz évig terjedő szabadságvesztés, ha a bűncselekményt jelentős mennyiségű új pszichoaktív anyagra követik el.” (2) A Btk. 184/A. § (2) bekezdése a következő c) ponttal egészül ki: (A büntetés öt évtől tíz évig terjedő szabad"
+  },
+  {
+   "issue": "2020-07-14_168.txt",
+   "date": "2020-07-14",
+   "target": "434",
+   "sub": "a",
+   "kind": "no such bekezdés/pont",
+   "context": "lásával elkövetett csalás (Btk. 375. §), orgazdaság (Btk. 379. §), jármű önkényes elvétele (Btk. 380. §), pénzhamisítás [Btk. 389. § (1)–(2) bekezdés], fogyasztók megtévesztése (Btk. 417. §), szökés (Btk. 434. § a) és d) pont), zendülés [Btk. 442. § (2)–(4) bekezdés], elöljáró vagy szolgálati közeg ellen"
+  },
+  {
+   "issue": "2020-07-14_168.txt",
+   "date": "2020-07-14",
+   "target": "434",
+   "sub": "d",
+   "kind": "no such bekezdés/pont",
+   "context": "lásával elkövetett csalás (Btk. 375. §), orgazdaság (Btk. 379. §), jármű önkényes elvétele (Btk. 380. §), pénzhamisítás [Btk. 389. § (1)–(2) bekezdés], fogyasztók megtévesztése (Btk. 417. §), szökés (Btk. 434. § a) és d) pont), zendülés [Btk. 442. § (2)–(4) bekezdés], elöljáró vagy szolgálati közeg ellen"
+  },
+  {
+   "issue": "2020-07-14_168.txt",
+   "date": "2020-07-14",
+   "target": "434",
+   "sub": "a",
+   "kind": "no such bekezdés/pont",
+   "context": "lásával elkövetett csalás (Btk. 375. §), orgazdaság (Btk. 379. §), jármű önkényes elvétele (Btk. 380. §), pénzhamisítás [Btk. 389. § (1)–(2) bekezdés], fogyasztók megtévesztése (Btk. 417. §), szökés [Btk. 434. § a) és d) pont], zendülés [Btk. 442. § (2)–(4) bekezdés], elöljáró vagy szolgálati közeg ellen"
+  },
+  {
+   "issue": "2020-07-14_168.txt",
+   "date": "2020-07-14",
+   "target": "434",
+   "sub": "d",
+   "kind": "no such bekezdés/pont",
+   "context": "lásával elkövetett csalás (Btk. 375. §), orgazdaság (Btk. 379. §), jármű önkényes elvétele (Btk. 380. §), pénzhamisítás [Btk. 389. § (1)–(2) bekezdés], fogyasztók megtévesztése (Btk. 417. §), szökés [Btk. 434. § a) és d) pont], zendülés [Btk. 442. § (2)–(4) bekezdés], elöljáró vagy szolgálati közeg ellen"
+  },
+  {
+   "issue": "2021-05-21_94.txt",
+   "date": "2021-05-21",
+   "target": "318/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": ") terrorcselekmény [a Büntető Törvénykönyvről szóló 2012. évi C. törvény (a továbbiakban: Btk.) 314–316/A. §], terrorcselekmény feljelentésének elmulasztása (Btk. 317. §), terrorizmus finanszírozása (Btk. 318–318/A. §) vagy háborús uszítás (Btk. 331. §), sikkasztás (Btk. 372. §), csalás (Btk. 373"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "5] Az Alkotmánybíróság – a 15/2020. (VII. 8.) AB határozatában foglaltakhoz hasonlóan – az Abtv. 26. § (2) bekezdésében foglalt feltételek teljesülésének vizsgálatakor figyelembe vette azt is, hogy a Btk. 187. § (1) bekezdés b) pontja korábban nem tiltott magatartásokat rendel büntetni, ezért a Btk. támadott rend"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "gálatakor figyelembe vette azt is, hogy a Btk. 187. § (1) bekezdés b) pontja korábban nem tiltott magatartásokat rendel büntetni, ezért a Btk. támadott rendelkezése közvetlenül hatályosulhat. Mivel a Btk. 187. § (1) bekezdés b) pontja viszonylag új jogszabály, nincs még az egyes tényállás elemeit együttesen értel"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "Abtv. 26. § (2) bekezdés és 27. §], valamint az Alaptörvény sérülni vélt rendelkezéseit [B) cikk (1) bekezdés, XII. cikk (1) bekezdés, XXVIII. cikk (4) bekezdés], a támadott jogszabályi rendelkezést [Btk. 187. § (1) bekezdés b) pontja]. Az indítványozó indokát adta az eljárás megindításának, kifejtette az Alaptör"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "ködése során, többek között azzal, hogy a jogalanyok számára kiszámíthatatlan és követhetetlen állapotot teremt. [39] 2.2. Jelen ügyben az Alkotmánybíróságnak azt kellett vizsgálnia, hogy a kuruzslás Btk. 187. § (1) bekezdés b) pontjában szabályozott esete megfelel-e a normatartalommal szemben az Alaptörvény XXVIII."
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": " pszichoterápiás eljárás fogalmat, hanem a „pszichoterápiás gyakorlat” fordulatot tartalmazza. Az Alkotmánybíróság álláspontja szerint kifogásolt Btk. tényállás nem határozza meg egyértelműen, hogy a Btk. 187. § (1) bekezdés b) pontjában alkalmazott „pszichoterápiás gyakorlat” maradéktalanul megfeleltethető-e az Eüt"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "tdiszpozíciónak kell pontosabbnak és egyértelműbbnek lennie ahhoz, hogy a büntetőjogi norma megfeleljen a határozottság követelményének. [46] 3. Az Alkotmánybíróság összegzésként megállapítja, hogy a Btk. 187. § (1) bekezdés b) pontjával összefüggésben nem teljesülnek az Alaptörvény XXVIII. cikk (4) bekezdésében meg"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "ta, hogy az Alaptörvény XXVII. cikk (4) bekezdésének sérelmét okozó alaptörvény-ellenes helyzet keletkezett azáltal, hogy az Országgyűlés elmulasztotta azon rendelkezések megállapítását, amelyekből a Btk. 187. § (1) bekezdés b) pontjának alkalmazásakor a bűncselekmény elkövetési magatartása a normavilágosság követel"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "választásának jogát vagy a vállalkozóvá válás jogát meghatározatlan időre teljes egészében elvonja.” {3076/2017. (IV. 28.) AB határozat, Indokolás [56]} [52] Az Alkotmánybíróság álláspontja szerint a Btk. 187. § (1) bekezdés b) pontjában foglalt tényállás elkövetési magatartásának pontosításával, a pszichoterápiás g"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "az Alaptörvény XII. cikke. [53] 6. Az Alkotmánybíróság úgy ítélte meg, hogy a jogalkotói mulasztás megállapításával és a jogalkotónak címzett felhívással megteremthető az összhang az Alaptörvény és a Btk. 187. § (1) bekezdés b) pontja között. Erre tekintettel az Alkotmánybíróság a Btk. 187. § (1) bekezdés b) pont"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "lkotói mulasztás megállapításával és a jogalkotónak címzett felhívással megteremthető az összhang az Alaptörvény és a Btk. 187. § (1) bekezdés b) pontja között. Erre tekintettel az Alkotmánybíróság a Btk. 187. § (1) bekezdés b) pontja alaptörvény-ellenességének megállapítására és megsemmisítésére irányuló alkotmá"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.a",
+   "kind": "no such bekezdés/pont",
+   "context": "ak gyakorlásával. Álláspontja szerint a büntetőnorma „bizonytalansága” miatt olyanok is minősülhetnek kuruzslónak, akik megfelelő képzettséggel és gyakorlattal rendelkeznek. [63] Véleményem szerint a Btk. 187. § (1) bekezdés a), b) és c) pontjában – az indítványozó álláspontjával ellentétesen – teljesen egyértelműen fogalmaz."
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "ak gyakorlásával. Álláspontja szerint a büntetőnorma „bizonytalansága” miatt olyanok is minősülhetnek kuruzslónak, akik megfelelő képzettséggel és gyakorlattal rendelkeznek. [63] Véleményem szerint a Btk. 187. § (1) bekezdés a), b) és c) pontjában – az indítványozó álláspontjával ellentétesen – teljesen egyértelműen fogalmaz."
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.c",
+   "kind": "no such bekezdés/pont",
+   "context": "ak gyakorlásával. Álláspontja szerint a büntetőnorma „bizonytalansága” miatt olyanok is minősülhetnek kuruzslónak, akik megfelelő képzettséggel és gyakorlattal rendelkeznek. [63] Véleményem szerint a Btk. 187. § (1) bekezdés a), b) és c) pontjában – az indítványozó álláspontjával ellentétesen – teljesen egyértelműen fogalmaz."
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.a",
+   "kind": "no such bekezdés/pont",
+   "context": "az, hogy sem jogszabályi engedélye, sem kötelmi jogviszonyból eredő jogosultsága nincs a tevékenység végzésére, így azt nem végezheti. Jogosulatlanul fejti ki a tevékenységet jelen ügy kapcsán, aki a Btk. 187. § (1) bekezdés a)–c) pontjaiban felsorolt jogosultak közé azért nem tartozik, mert a) nincs orvosi diplomája, v"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "az, hogy sem jogszabályi engedélye, sem kötelmi jogviszonyból eredő jogosultsága nincs a tevékenység végzésére, így azt nem végezheti. Jogosulatlanul fejti ki a tevékenységet jelen ügy kapcsán, aki a Btk. 187. § (1) bekezdés a)–c) pontjaiban felsorolt jogosultak közé azért nem tartozik, mert a) nincs orvosi diplomája, v"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.c",
+   "kind": "no such bekezdés/pont",
+   "context": "az, hogy sem jogszabályi engedélye, sem kötelmi jogviszonyból eredő jogosultsága nincs a tevékenység végzésére, így azt nem végezheti. Jogosulatlanul fejti ki a tevékenységet jelen ügy kapcsán, aki a Btk. 187. § (1) bekezdés a)–c) pontjaiban felsorolt jogosultak közé azért nem tartozik, mert a) nincs orvosi diplomája, v"
+  },
+  {
+   "issue": "2021-07-21_138.txt",
+   "date": "2021-07-21",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": ". A határozat hivatalból megállapítja, hogy az Országgyűlés az Alaptörvény XXVIII. cikk (4) bekezdésének sérelmét okozó mulasztásban megnyilvánuló alaptörvény-ellenességet idézett elő azáltal, hogy a Btk. 187. § (1) bekezdés b) pontjával összefüggésben nem a normavilágosság alkotmányos követelményének megfelelően sz"
+  },
+  {
+   "issue": "2021-12-01_218.txt",
+   "date": "2021-12-01",
+   "target": "286/A",
+   "sub": "2",
+   "kind": "no such §",
+   "context": " amit külön jogszabály kábítószernek nyilvánít.” (Indokolás a 282. §-hoz) A régi Btk. ezen eredeti szabályozása nem is tartalmazott a kábítószer fogalmát meghatározó értelmező rendelkezést, illetve a Btk. 286/A. § (2) bekezdésének az 1993. május 15-től hatályos szövege annyit rögzített, hogy a 282. és a 282/A"
+  },
+  {
+   "issue": "2021-12-01_218.txt",
+   "date": "2021-12-01",
+   "target": "286/A",
+   "sub": "2",
+   "kind": "no such §",
+   "context": "hozzájuk kapcsolódó egyes törvények módosításáról szóló 2003. évi II. törvény (a továbbiakban: 2003. évi II. törvény). A normaszöveg-javaslathoz fűződő jogalkotói indokolás értelmében az új szabály a Btk. 286/A. § (2) bekezdésének módosításával, meghatározott jogszabályra történő utalással pontosabban határoz"
+  },
+  {
+   "issue": "2021-12-01_218.txt",
+   "date": "2021-12-01",
+   "target": "286/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": ". évi II. törvénnyel megállapított, kábítószerrel való visszaéléssel kapcsolatos rendelkezéseit. [39] A módosítás jelen ügy szempontjából releváns előzménye, hogy az Abh. 2005. május 31-i hatállyal a Btk. 286/A. §-ában foglalt kábítószer-fogalmat is megsemmisítette. Nem tartotta ugyanis a jogbizto"
+  },
+  {
+   "issue": "2022-12-19_209.txt",
+   "date": "2022-12-19",
+   "target": "187",
+   "sub": "1.b",
+   "kind": "no such bekezdés/pont",
+   "context": "ben a „készpénzhelyesítő” szövegrész helyébe a „készpénz-helyettesítő” szöveg, e) 459. § (1) bekezdés 29. pontjában a „tekintetni” szövegrész helyébe a „tekinteni” szöveg lép. 47. § Hatályát veszti a Btk. 187. § (1) bekezdés b) pontja. 13. Az Európai Unió tagállamaival folytatott bűnügyi együttműködésről szóló 20"
+  },
+  {
+   "issue": "2023-07-06_100.txt",
+   "date": "2023-07-06",
+   "target": "204/A",
+   "sub": "",
+   "kind": "no such §",
+   "context": " prostitúció elősegítése [Btk. 201. § 2020. június 30-ig hatályban volt (1) bekezdés c) pont, (2) bekezdés és (4) bekezdés b) pont], gyermekprostitúció kihasználása (Btk. 203. §), gyermekpornográfia (Btk. 204.–204/A. §), szeméremsértés [Btk. 205. § (2) bekezdés], kiskorú veszélyeztetése (Btk. 208."
+  },
+  {
+   "issue": "2023-12-21_185.txt",
+   "date": "2023-12-21",
+   "target": "185/A",
+   "sub": "1",
+   "kind": "no such bekezdés/pont",
+   "context": " internet elérésével végzett tevékenységének ellenőrzését a párfogó felügyelőnek az előre be nem jelentett felhívására folyamatos kép- és hangfelvétel továbbításával köteles biztosítani.” 15. § (1) A Btk. 185/A. § (1) bekezdése a következő f ) ponttal egészül ki: (Aki) „f ) olyan gyógyszert, állatgyógyásza"
+  },
+  {
+   "issue": "2025-01-13_2.txt",
+   "date": "2025-01-13",
+   "target": "615",
+   "sub": "3.b",
+   "kind": "no such §",
+   "context": "ció törvényességének vizsgálata a – másodfellebbezésben sérelmezett és nem sérelmezett bűncselekmény miatt kiszabott – halmazati büntetés esetén is a harmadfokú felülbírálat része. [86] Összegezve: a Btk. 615. § (3) bekezdés b) pontja szerinti, kizárólag az ellentétes döntéssel összefüggő felülbírálatból eredő, a"
+  },
+  {
+   "issue": "2026-06-15_70.txt",
+   "date": "2026-06-15",
+   "target": "6",
+   "sub": "3",
+   "kind": "no such bekezdés/pont",
+   "context": "állósága mellett érvelt, amelynek értelmében költségvetési csalásnál a vádemelés időpontja zárja le a bűncselekmény-egységet. Külön nyomatékot tulajdonított annak, hogy a Kúria idézett álláspontját a Btk. 6. § (3) bekezdésének 2022. március 1. napján történt törvénybe iktatását megelőzően jogerőre emelked"
+  },
+  {
+   "issue": "2026-10-08_148.txt",
+   "date": "2026-10-08",
+   "target": "104",
+   "sub": "3",
+   "kind": "no such bekezdés/pont",
+   "context": "eg azon, a gyermek sérelmére elkövetett szándékos bűncselekmények körét, amelyek tekintetében a köztársasági elnök az egyéni kegyelmezés jogát nem gyakorolhatja. Ez a sarkalatos törvény a Btk. [54] A Btk. 104. § (3) bekezdése rögzíti, hogy: „A köztársasági elnök az egyéni kegyelmezési jogát nem gyakorolh"
+  },
+  {
+   "issue": "2026-10-08_148.txt",
+   "date": "2026-10-08",
+   "target": "226",
+   "sub": "3",
+   "kind": "no such bekezdés/pont",
+   "context": "ndelkezések mögött lévő alkotmányos összefüggéseket felismerje és mérlegelje (Alaptörvény 28. cikk). A törvényhozói mérlegelés jelenik meg például a rágalmazás törvényi tényállásának szabályozásában [Btk. 226. § (3) bekezdés]. [113] A véleménynyilvánítás szabadsága [IX. cikk (1) bekezdés] és a sajtószab"
+  },
+  {
+   "issue": "2026-11-16_172.txt",
+   "date": "2026-11-16",
+   "target": "226",
+   "sub": "3",
+   "kind": "no such bekezdés/pont",
+   "context": "(Alaptörvény 28. cikk), és fellelje azokat a jogszabályi helyeket, amik a mérlegelésnek teret adnak. A törvényhozói mérlegelés jelenik meg például a rágalmazás törvényi tényállásának szabályozásában [Btk. 226. § (3) bekezdés]. [88] Amikor az Alkotmánybíróság valamely bírósági döntés – legyen az akár egy"
+  },
+  {
+   "issue": "2026-11-16_172.txt",
+   "date": "2026-11-16",
+   "target": "371",
+   "sub": "1.a",
+   "kind": "no such bekezdés/pont",
+   "context": "artotta a törvényszék büntetést kiszabó ítéletét. A terheltek nyilvános helyen elhelyezett óriásplakátokat festettek le, amellyel 137 655 forint kárt okoztak. Az elsőfokú bíróság rongálás vétségében [Btk. 371. § (1) bekezdés a) pont] bűnösnek mondta ki a terhelteket és mindkettőjüket egy év próbára bocsátotta. "
+  }
+ ]
+}
